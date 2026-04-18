@@ -1,0 +1,119 @@
+{
+  "title": "Fintech Credit Model Redesign: SMB Lender in a Rising Loss Environment",
+  "type": "strategy",
+  "domain": "fintech",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the Chief Credit Officer at a Series C SMB lender ($1.8B cumulative originations, $720M outstanding portfolio). Your product is working capital loans ($25K-$500K, 6-24 month terms) to SMBs across retail, services, light manufacturing, and restaurants. Your charge-off rate has risen from 4.8% (baseline) to 9.2% over 18 months as the SMB environment has weakened, particularly in restaurants and discretionary retail. Growth is slowing as you tighten credit.\n\nBoard pressure is mounting: LPs want improved unit economics, but demanding too much too fast will kill origination volume needed to keep your securitization facility efficient. The specific challenge: rebuild the credit model in a world of higher default rates and less predictive historical data.\n\nCurrent credit model challenges:\n\n1. **Historical data is stale**: Your model was trained primarily on 2019-2022 SMB data. The post-2023 SMB environment looks structurally different: labor costs, commercial rents, consumer spending patterns. Historical patterns are less predictive.\n\n2. **Alternative data quality degrading**: Key signals (bank transaction data, card processing data) are showing weaker predictive power. Some vendor data sources have had quality issues in recent quarters.\n\n3. **Vertical concentration**: Your losses are concentrated in restaurants (27% of charge-offs on 18% of portfolio) and discretionary retail (24% of charge-offs on 16% of portfolio). Vertical-specific underwriting is a gap.\n\n4. **Model governance**: Your current models require regulatory justification for decisions; new AI/LLM-based approaches face compliance uncertainty.\n\nThree strategic approaches:\n\n1. **Traditional credit model refresh**: Rebuild your gradient-boosted credit model with recent data, vertical-specific features, and tighter cutoffs. 3-4 months to rebuild, 6-9 months to see impact.\n\n2. **Vertical-specific underwriting overlay**: Build underwriting overlays for high-risk verticals (restaurants, discretionary retail) with more conservative terms, richer data requirements, and human review.\n\n3. **LLM-assisted manual underwriting**: Deploy LLM tools for manual underwriting of larger loans ($250K+) that incorporate unstructured context (news, review sites, competitive intel). Smaller volume but potentially better quality.\n\nYour deliverable is a credit model redesign plan with explicit cost-benefit, risk appetite, and implementation timeline. The CEO wants you to recommend specifically what to do in the next 6 months before 2026 securitization season.",
+  "materials": [
+    {
+      "label": "Loss Curve Analysis: Vintage, Vertical, Geography",
+      "url": "https://internal.lender.com/credit/loss-curve-analysis"
+    },
+    {
+      "label": "Current Model Performance: AUC, KS, Stability Reports",
+      "url": "https://internal.lender.com/credit/model-performance"
+    },
+    {
+      "label": "Alternative Data Vendor Assessment: Performance Degradation Analysis",
+      "url": "https://internal.lender.com/data/vendor-assessment"
+    },
+    {
+      "label": "Vertical Analytics: Restaurant, Retail, Services Deep Dive",
+      "url": "https://internal.lender.com/credit/vertical-analytics"
+    },
+    {
+      "label": "Regulatory Framework: Model Governance, AI/ML Compliance Landscape",
+      "url": "https://internal.lender.com/risk/regulatory-framework"
+    },
+    {
+      "label": "Securitization Facility Terms and Performance Covenants",
+      "url": "https://internal.lender.com/treasury/securitization-analysis"
+    },
+    {
+      "label": "Peer Lender Performance: OnDeck, Bluevine, Lendio Comparison",
+      "url": "https://internal.lender.com/research/peer-performance"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "model_strategy",
+        "label": "Credit Model Strategy",
+        "type": "enum",
+        "options": [
+          "Traditional credit model refresh",
+          "Vertical-specific overlay",
+          "LLM-assisted manual underwriting",
+          "Integrated combination (specify)"
+        ],
+        "required": true
+      },
+      {
+        "key": "risk_appetite",
+        "label": "Revised risk appetite: target charge-off rate, volume tradeoff",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "model_architecture",
+        "label": "Specific model architecture: features, validation, monitoring",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "vertical_strategy",
+        "label": "Vertical strategy: which to restrict, which to build specific models for",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "alt_data_strategy",
+        "label": "Alternative data strategy as vendor signals degrade",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "llm_compliance",
+        "label": "How you address regulatory/model governance for LLM-assisted decisions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "volume_impact",
+        "label": "Origination volume impact and securitization facility coverage",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "six_month_plan",
+        "label": "6-month plan leading to 2026 securitization season",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "monitoring_framework",
+        "label": "Monitoring framework to catch model degradation early",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "contingency",
+        "label": "Contingency if charge-off rates continue rising",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Model strategy reflects understanding that SMB credit in 2026 is not the same environment as 2022",
+    "Risk appetite is quantitatively specific and ties to unit economics",
+    "Model architecture shows credit modeling sophistication: features, calibration, stability",
+    "Vertical strategy is specific about which verticals get which treatment and why",
+    "Alt data strategy is honest about vendor quality degradation and mitigation",
+    "LLM compliance treatment shows awareness of model governance expectations",
+    "Volume impact reconciles with securitization facility requirements",
+    "6-month plan is sequenced and resource-loaded, not a Gantt chart of hopes",
+    "Monitoring framework catches drift meaningfully, not just dashboarding"
+  ]
+}

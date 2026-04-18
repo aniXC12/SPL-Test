@@ -1,0 +1,107 @@
+{
+  "title": "Product Operations: Instrumenting a Conversational AI Product for Quality at Scale",
+  "type": "strategy",
+  "domain": "product",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are a Senior PM at a Series C conversational AI company ($62M ARR) whose product is an AI customer support agent deployed across 340 mid-market and enterprise customers. Customer success teams at your customers are raising concerns about quality: hallucinations, inappropriate tone, and handoffs-to-human that either happen too late or too aggressively. Your NPS among end-users has dropped 11 points over 4 months.\n\nThe CEO wants you to design a quality instrumentation and improvement program in 4 weeks. Current state of measurement is weak: CSAT is collected post-conversation but response rate is 12%; your internal 'AI quality score' is a heuristic that correlates poorly with customer complaints; human review covers <1% of conversations; no systematic way to detect emerging failure modes before they produce customer escalations.\n\nThree approaches are being debated internally:\n\n1. **Human-in-the-loop at scale**: Hire 20+ reviewers to sample and score 5% of all conversations. Expensive ($2M+ annual) but creates ground truth dataset and catches emerging issues.\n\n2. **Automated evaluation harness**: Build LLM-as-judge evaluation running on 20% of conversations, with a gold-standard eval set updated weekly. Lower cost, faster iteration, but quality of LLM-as-judge is itself uncertain.\n\n3. **Behavioral canaries**: Deploy passive signal monitoring: conversation length, handoff rates, re-contact rates, sentiment drift, topic novelty. Cheapest, but indirect proxy for quality.\n\nComplications: (1) enterprise customers are increasingly demanding SLAs and evidence of quality, some are asking for ISO 42001 or similar certifications, (2) your models are updated every 2 weeks, making static eval sets decay quickly, (3) customer conversations are highly variable by vertical (retail vs financial services vs healthcare), making a single quality metric insufficient.\n\nYour deliverable is a quality program design. The CEO has asked that it be 'defensible to a skeptical enterprise buyer' and also 'not so expensive we can't ship it'.",
+  "materials": [
+    {
+      "label": "Current Quality Metrics and Customer Complaint Data",
+      "url": "https://internal.company.com/quality/current-metrics"
+    },
+    {
+      "label": "Conversation Data Sample: 500 Conversations Tagged by CSM Team",
+      "url": "https://internal.company.com/quality/conversation-sample"
+    },
+    {
+      "label": "Customer Complaint Patterns: Root Cause Analysis",
+      "url": "https://internal.company.com/quality/complaint-rca"
+    },
+    {
+      "label": "Industry AI Quality Frameworks: ISO 42001, NIST AI RMF",
+      "url": "https://internal.company.com/research/ai-quality-standards"
+    },
+    {
+      "label": "Vendor Evaluation: Braintrust, LangSmith, Humanloop, Patronus",
+      "url": "https://internal.company.com/vendors/eval-tooling-evaluation"
+    },
+    {
+      "label": "Customer Enterprise Buyer Requirements: RFP Questions on AI Quality",
+      "url": "https://internal.company.com/sales/enterprise-rfp-patterns"
+    },
+    {
+      "label": "Eng Capacity: Current Roadmap and Team Allocation",
+      "url": "https://internal.company.com/eng/roadmap-capacity"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "quality_program",
+        "label": "Recommended quality program architecture (combination of approaches)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "metric_hierarchy",
+        "label": "Quality metric hierarchy: what you measure and why",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "eval_stack",
+        "label": "Specific eval stack: tools, frequency, ownership",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "human_review_design",
+        "label": "Human review: sampling strategy, staffing, workflow",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_facing",
+        "label": "What metrics and artifacts are exposed to enterprise customers",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cost_envelope",
+        "label": "Annual cost with justified ROI, tied to retention and deal size",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "model_update_cadence",
+        "label": "How the quality program keeps pace with 2-week model updates",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "vertical_variation",
+        "label": "How you handle quality differently across verticals",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "four_week_plan",
+        "label": "4-week build plan: what ships, what's deferred",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Program architecture combines approaches intelligently rather than picking just one",
+    "Metric hierarchy shows hierarchy of importance (proxy metrics vs outcome metrics)",
+    "Eval stack choices are justified by specific tool capabilities, not brand recognition",
+    "Human review design is statistically sound (sampling frame, power)",
+    "Customer-facing metrics are defensible under enterprise scrutiny, not vanity numbers",
+    "Cost envelope ties to business outcomes (retention impact, deal velocity)",
+    "Accounts for model update cadence as a real operational constraint",
+    "Vertical variation engages with specific examples, not abstract framework",
+    "4-week plan is actually buildable by described team"
+  ]
+}

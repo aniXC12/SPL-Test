@@ -1,0 +1,96 @@
+{
+  "title": "Data Science: Attribution Model Rebuild at a DTC Brand Post-iOS Privacy Changes",
+  "type": "strategy",
+  "domain": "data_science",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are the lead data scientist at a $180M revenue DTC beauty brand. Your marketing analytics has been broken for two years. Post-iOS ATT and cookie deprecation, your last-touch and even MTA models have become increasingly unreliable. Meta and TikTok attribution reports conflict with GA4, and your MMM (built in 2022) hasn't been rebuilt since.\n\nThe CMO is making $85M in paid media allocation decisions this year based on models you don't trust. Recent discrepancies have been material: Meta's reported ROAS is 4.2x; GA4 last-touch is 2.1x; your MMM says 3.0x. CFO has started pushing back on media investment, and the CMO is asking for a unified attribution framework that leadership can actually act on.\n\nYour proposed path:\n\n1. Rebuild MMM with weekly granularity and proper saturation curves (8-10 weeks)\n2. Implement geo-based incrementality testing for top 4 channels (3-6 months for reliable results per channel)\n3. Build a lift-calibrated platform for daily optimization, reconciled weekly to MMM\n\nConstraints: (1) you have one analytics engineer and one marketing analyst, (2) vendor proposals from Recast, Haus, and building-in-house vary wildly in cost ($180K to $950K annual), (3) the CMO wants 'trust' in numbers by end of Q2 which is 12 weeks away, (4) there's organizational history of analytics teams promising rigor and shipping dashboards that don't change decisions.\n\nYour deliverable is a rebuild plan that addresses the technical, organizational, and political realities. The CFO will be in the room when you present.",
+  "materials": [
+    {
+      "label": "Current Media Mix and ROAS Reports: Platform vs GA4 vs MMM",
+      "url": "https://internal.brand.com/analytics/current-attribution-reports"
+    },
+    {
+      "label": "2022 MMM Documentation and Code Repository",
+      "url": "https://internal.brand.com/analytics/legacy-mmm-docs"
+    },
+    {
+      "label": "Weekly Marketing Spend and Conversion Data (156 weeks)",
+      "url": "https://internal.brand.com/data/marketing-time-series"
+    },
+    {
+      "label": "Vendor Proposals: Recast, Haus, Rockerbox, Build-in-House Estimate",
+      "url": "https://internal.brand.com/vendor-eval/attribution-proposals"
+    },
+    {
+      "label": "Historical Geo Test Results (3 Prior Tests, Inconsistent Quality)",
+      "url": "https://internal.brand.com/analytics/historical-geo-tests"
+    },
+    {
+      "label": "Executive Team Analytics Trust Survey",
+      "url": "https://internal.brand.com/leadership/analytics-trust-survey"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "framework_architecture",
+        "label": "Unified attribution framework design (MMM + lift + platform optimization)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "build_vs_buy",
+        "label": "Build-vs-buy decision with TCO analysis",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "twelve_week_plan",
+        "label": "Week-by-week plan for the 12-week deliverable",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "mmm_rebuild_spec",
+        "label": "MMM technical spec: granularity, priors, saturation form, validation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "incrementality_testing_plan",
+        "label": "Geo incrementality testing plan with power analysis",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "organizational_approach",
+        "label": "How you rebuild trust with CMO and CFO simultaneously",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_changes",
+        "label": "Specific media allocation decisions that will change as a result",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "honest_limitations",
+        "label": "What this framework won't tell you, stated up front",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "MMM spec demonstrates technical depth: priors, saturation functions, validation strategy",
+    "Build-vs-buy analysis is honest about team capacity, not 'we can do it cheaper in-house'",
+    "12-week plan is realistic for a 2-person team, not a wishlist",
+    "Incrementality testing plan includes actual power analysis, not just 'we'll run geo tests'",
+    "Organizational approach addresses the political reality of trust rebuilding",
+    "'What changes' section forces accountability: if nothing changes, the work is wasted",
+    "Limitations section signals intellectual honesty, which is the thing CFO actually wants",
+    "Does not promise unified truth that statistically cannot exist"
+  ]
+}

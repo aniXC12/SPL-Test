@@ -1,0 +1,118 @@
+{
+  "title": "Growth Equity: Underwriting a Defense Tech Investment in a Geopolitical Crosswind",
+  "type": "strategy",
+  "domain": "venture_capital",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a partner at a growth equity fund considering a $200M primary investment in a defense tech Series D at $2.4B pre-money. The company builds autonomous maritime systems (ASVs + sensor fusion) for US Navy and allied navies. Key stats: $140M revenue run rate (up from $52M 18 months ago), $310M funded contract backlog, growing into a $900M+ pipeline. The company has won against both primes (Lockheed, RTX) and startups (Saronic, Anduril) in recent competitive bids.\n\nThe investment thesis:\n\n1. DoD budget for autonomous maritime systems has grown from ~$200M (2023) to an expected ~$3.5B (2028)\n2. Company's technical moat is real: 4+ years ahead on long-duration autonomy per expert interviews\n3. International demand (Japan, Australia, UK, Nordics) represents 40%+ expansion potential\n4. Path to $1B+ revenue by 2029 looks credible at current win rates\n\nRisks that matter:\n\n1. **Program of record concentration**: 62% of backlog is on two major programs. Program restructuring is a known DoD pattern.\n\n2. **Geopolitical whiplash**: US defense spending priorities can shift between administrations. Autonomy allocations have broad bipartisan support now, but specific programs are vulnerable.\n\n3. **Anduril premium risk**: Your fund is invested in Anduril at $27B. This investment creates a competitive overlap; existing LP Anduril relationships complicate dynamics.\n\n4. **Capital intensity underestimated**: Hardware defense tech requires working capital that many growth investors underprice.\n\n5. **Exit path ambiguity**: IPO is path-dependent (defense tech IPO precedent is thin), M&A to primes is possible but anti-trust sensitive.\n\nYour IC wants a recommendation with conviction. Pass-rate for their fund at this stage is ~90%. If this is one of the 10%, your case needs to be airtight. The MD has instructed you to specifically not to produce a 'safe' memo that could be reused for any deal.",
+  "materials": [
+    {
+      "label": "Target Financials, Contract Backlog, Pipeline Detail",
+      "url": "https://dataroom.target.com/defense-financials-2026"
+    },
+    {
+      "label": "Technical Diligence: Autonomy Capability Benchmarking",
+      "url": "https://internal.fund.com/diligence/autonomy-tech-assessment"
+    },
+    {
+      "label": "DoD Budget and Program Analysis: Autonomous Maritime Systems",
+      "url": "https://internal.fund.com/research/dod-autonomous-maritime"
+    },
+    {
+      "label": "Competitive Landscape: Anduril, Saronic, Shield AI, Epirus, Primes",
+      "url": "https://internal.fund.com/research/defense-tech-landscape"
+    },
+    {
+      "label": "International Markets Analysis: AUKUS, Japan, Nordic Opportunities",
+      "url": "https://internal.fund.com/research/international-defense-markets"
+    },
+    {
+      "label": "Defense Tech Exit Comps: Anduril, Palantir, Shield AI Private Valuations",
+      "url": "https://internal.fund.com/comps/defense-tech-exits"
+    },
+    {
+      "label": "Working Capital Analysis: Defense Hardware Co. Benchmarks",
+      "url": "https://internal.fund.com/research/defense-working-capital"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "IC Recommendation",
+        "type": "enum",
+        "options": [
+          "Lead at ask",
+          "Lead with structural concessions",
+          "Co-lead with partner firm",
+          "Pass"
+        ],
+        "required": true
+      },
+      {
+        "key": "underwriting_case",
+        "label": "Underwriting case: revenue, margin, and valuation at exit in bull/base/bear",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "moat_validation",
+        "label": "What specifically makes the 4-year tech lead sustainable?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "program_concentration",
+        "label": "How you underwrite 62% backlog concentration in two programs",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "anduril_conflict",
+        "label": "How the fund handles the Anduril LP/competitive conflict",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "geopolitical_scenarios",
+        "label": "3 political scenarios and impact on underwriting",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_path",
+        "label": "Realistic exit path with named potential acquirers and IPO comps",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "working_capital",
+        "label": "Working capital trajectory and follow-on capital requirements",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "moic_irr",
+        "label": "Target MOIC / IRR with probability-weighted outcomes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_kills_it",
+        "label": "Single biggest risk and how you'd know it's materializing",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Underwriting case is specific and numerate across all scenarios, not a directional story",
+    "Moat validation engages with the technical claims rather than taking them at face value",
+    "Program concentration analysis shows understanding of DoD contract dynamics",
+    "Anduril conflict is addressed directly, including LP-level implications",
+    "Geopolitical scenarios are distinct and policy-literate, not macro hand-waving",
+    "Exit analysis includes defense-sector-specific constraints (FOCI, antitrust)",
+    "Working capital projections reflect defense hardware realities, not SaaS analogs",
+    "Recommendation would hold up to grilling from an IC that rejects 90% of deals"
+  ]
+}

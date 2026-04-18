@@ -1,0 +1,107 @@
+{
+  "title": "Growth Equity Diligence: Ramp Series E Opportunity",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 240,
+  "brief": "You are a principal at a $12B growth equity fund. Ramp has approached your firm about leading a $500M Series E at a $16B post-money valuation, a flat round from their 2022 mark. The round is being structured with a 1x non-participating preference and a 25% ratchet if the next round prices below $14B.\n\nThe opportunity is contested. Two of your partners are split. Partner A argues Ramp has achieved best-in-class net revenue retention (>180%) and is taking share from both Brex and legacy Concur/SAP Ariba buyers, with a credible path to $1B+ ARR within 24 months. Partner B argues that the entire spend management category is being commoditized by AI-native entrants, that Ramp's interchange-dependent revenue model is fragile if the Durbin amendment is extended to credit cards, and that a flat round signals the company couldn't clear a higher price with better-informed insiders.\n\nThe IC meeting is in 72 hours. You need to deliver a recommendation that accounts for: (1) unit economics durability in a compressing interchange environment, (2) the AI-native competitive threat (both from startups and from incumbents like Microsoft/Navan), (3) the actual quality of the $1B ARR trajectory given that ~35% of revenue is float income which will compress as rates normalize, and (4) whether the preference/ratchet structure adequately protects downside.\n\nAssume you cannot talk to management again before IC. You have the data room and your own channel checks.",
+  "materials": [
+    {
+      "label": "Ramp Data Room: Financials, Cohorts, Customer Concentration",
+      "url": "https://dataroom.ramp.com/gp-access/financials-2026"
+    },
+    {
+      "label": "Internal Channel Checks: 8 Ramp Customers, 3 Churned Accounts",
+      "url": "https://internal.gp.com/research/ramp-channel-checks-2026"
+    },
+    {
+      "label": "Interchange Regulation Outlook: Mayer Brown Legal Memo",
+      "url": "https://mayerbrown.com/publications/durbin-credit-card-extension-2026"
+    },
+    {
+      "label": "Competitive Landscape: Brex, Navan, Airbase, Mercury, Rippling Spend",
+      "url": "https://internal.gp.com/research/spend-mgmt-landscape-2026"
+    },
+    {
+      "label": "Interest Rate Forward Curve and Float Income Sensitivity Model",
+      "url": "https://internal.gp.com/models/ramp-float-sensitivity"
+    },
+    {
+      "label": "Comparable Transactions: Bill.com, Coupa Take-Private, Expensify",
+      "url": "https://internal.gp.com/comps/spend-mgmt-transactions"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "ic_recommendation",
+        "label": "IC Recommendation",
+        "type": "enum",
+        "options": [
+          "Lead the round",
+          "Participate as follower",
+          "Pass",
+          "Pass but re-engage on structural concessions"
+        ],
+        "required": true
+      },
+      {
+        "key": "check_size",
+        "label": "Recommended check size ($M)",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "target_irr",
+        "label": "Target gross IRR",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "revenue_quality_analysis",
+        "label": "Revenue quality: breakdown of durable vs at-risk revenue with 3-year projection",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitive_moat",
+        "label": "Honest assessment of the moat against AI-native entrants",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "interchange_downside",
+        "label": "P&L impact if credit card interchange is capped at debit levels",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "structural_requests",
+        "label": "What terms would you demand beyond what's on offer? Rank by importance.",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_scenarios",
+        "label": "Three exit scenarios (bull/base/bear) with entry/exit multiples and MOIC",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "flat_round_interpretation",
+        "label": "What does the flat round actually signal? Be direct.",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Separates signal from narrative on the flat round question",
+    "Revenue quality analysis explicitly decomposes float income from core subscription/interchange",
+    "Competitive moat discussion goes beyond feature parity to address distribution and switching costs",
+    "Interchange scenario modeling uses realistic assumptions not worst-case theater",
+    "Structural requests are prioritized and reflect actual negotiating leverage at this stage",
+    "MOIC math is internally consistent with stated exit multiples and ARR trajectory",
+    "Recommendation accounts for fund construction, not just asset quality in isolation"
+  ]
+}

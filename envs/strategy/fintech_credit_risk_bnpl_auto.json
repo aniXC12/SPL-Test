@@ -1,0 +1,106 @@
+{
+  "title": "Fintech Credit Risk: Expanding a BNPL Platform into Prime Auto Financing",
+  "type": "strategy",
+  "domain": "fintech",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the Chief Risk Officer at a BNPL company ($2.1B GMV, 4.8M active users, strong in split-pay and short-term installment). The CEO wants to expand into auto financing: 24-60 month auto loans for prime and near-prime customers. The strategic thesis is that your customer base has leveled up in credit quality over 3 years, you have proprietary alternative data that could improve underwriting, and the economics of auto lending are attractive in a stable rate environment.\n\nYour assessment is less sanguine. Auto lending is structurally different from BNPL in ways that matter:\n\n1. **Loss curves are longer and deeper**: BNPL losses crystallize in 30-90 days. Auto losses emerge over 18-36 months. Your models have no data on this horizon.\n\n2. **Collateral changes everything**: Auto is secured, which changes workout mechanics, requires repo infrastructure, and creates regulatory obligations (state-by-state titling, dealer partnerships) you don't have.\n\n3. **Unit economics require scale**: Profitable auto lending needs $3B+ in originations to support infrastructure. Ramping there from zero while maintaining credit discipline is hard.\n\n4. **Funding model mismatch**: Your current warehouse facilities are priced for short-duration receivables. Auto requires term-funded ABS or bank partnerships, neither of which your treasury team has executed.\n\nThe CEO has floated three paths:\n\n- **Full de novo build**: Build auto lending in-house, hire talent, raise warehouse. 18-24 months to meaningful origination.\n\n- **Partnership with an incumbent**: White-label auto lending through a bank partner, take economics share but limit risk exposure. Lower upside, lower risk.\n\n- **Acquisition of a small auto lender**: Buy a regional sub-prime/near-prime auto lender, convert platform to your underwriting models. $180-220M potential transaction.\n\nYou are expected to recommend one path and lay out the risk framework. The CEO has asked specifically: 'don't tell me why we can't do this, tell me how we do it safely or explain what exactly would kill us.'",
+  "materials": [
+    {
+      "label": "Current Portfolio Performance: BNPL Loss Curves, Vintages, Cohort Behavior",
+      "url": "https://internal.fintech.com/risk/bnpl-portfolio-performance"
+    },
+    {
+      "label": "Customer Base Credit Quality Evolution: 3-Year Trend",
+      "url": "https://internal.fintech.com/risk/customer-credit-evolution"
+    },
+    {
+      "label": "Auto Lending Industry Benchmarks: Loss Rates, ROA by Credit Tier",
+      "url": "https://internal.fintech.com/research/auto-lending-benchmarks"
+    },
+    {
+      "label": "Warehouse and ABS Funding Market Conditions",
+      "url": "https://internal.fintech.com/treasury/funding-markets-2026"
+    },
+    {
+      "label": "Acquisition Target Profile: Regional Auto Lender M&A Opportunity",
+      "url": "https://internal.fintech.com/strategy/auto-ma-targets"
+    },
+    {
+      "label": "Regulatory Landscape: State Licensing, CFPB Auto Focus, Section 1071",
+      "url": "https://internal.fintech.com/regulatory/auto-lending-landscape"
+    },
+    {
+      "label": "Peer Expansion Case Studies: Affirm-Amazon, Klarna-Airbnb, SoFi-Galileo",
+      "url": "https://internal.fintech.com/research/fintech-expansion-cases"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Full de novo build",
+          "Partnership with incumbent",
+          "Acquisition of auto lender",
+          "Do not expand into auto"
+        ],
+        "required": true
+      },
+      {
+        "key": "risk_framework",
+        "label": "Risk framework: credit, operational, liquidity, regulatory with mitigations",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "model_readiness",
+        "label": "Honest assessment of underwriting model readiness for auto",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "funding_strategy",
+        "label": "Funding strategy with warehouse/ABS structure and costs",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "three_year_plan",
+        "label": "Origination volume, loss curve, and P&L plan over 3 years",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "kill_scenarios",
+        "label": "Specific scenarios that would kill the business and leading indicators",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "governance",
+        "label": "Risk governance structure: limits, escalation, board reporting",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_framing",
+        "label": "How you frame this to the CEO without sounding like a NO function",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Risk framework is specific with quantified limits, not conceptual",
+    "Model readiness assessment is honest about what your current data cannot tell you about 36-month auto loans",
+    "Funding strategy reflects actual market conditions and structure costs",
+    "3-year plan has credible early-year volumes that don't assume you solve distribution instantly",
+    "Kill scenarios are named specifically (e.g., 'loss curves 30% worse than expected at month 18')",
+    "Governance is substantive, not a committee-naming exercise",
+    "CEO framing demonstrates senior judgment: CRO who enables with discipline, not blocks",
+    "Recommendation is defensible whether auto loans grow or shrink as a category"
+  ]
+}

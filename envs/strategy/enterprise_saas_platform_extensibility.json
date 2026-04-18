@@ -1,0 +1,120 @@
+{
+  "title": "Enterprise SaaS: Platform Extensibility Strategy for a Vertical SaaS Leader",
+  "type": "strategy",
+  "domain": "enterprise_saas",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the VP of Platform at a vertical SaaS leader in construction software ($620M ARR, 45% market share in mid-market general contractors, highly sticky deployment). Your flagship product is the system of record for bid management, project management, and financial workflows. Customer feedback consistently cites desire for more integrations and customizations; competitors are marketing 'open platforms' more aggressively. The CEO has asked you to propose a platform extensibility strategy.\n\nFour options are being debated:\n\n1. **Marketplace model**: Build an App Store-like ecosystem where ISVs build and monetize extensions. High optionality but requires significant ecosystem investment (developer relations, certification, marketplace ops). 18-24 months to meaningful ecosystem.\n\n2. **API-first with SDKs**: Open robust APIs and SDKs for customers' internal developers and Big 4 implementation partners. Less ecosystem investment but less developer leverage.\n\n3. **Embedded AI platform**: Skip the traditional marketplace model, build an AI-native extensibility layer where customers and partners create agents, workflows, and custom logic through natural language. Ambitious, novel, uncertain.\n\n4. **Strategic integrations only**: Focus on 30-40 deep integrations with the most critical systems (Procore, BIM tools, ERPs). Prioritize depth over breadth. Simpler, less ambitious.\n\nContext:\n- Your platform currently has ~120 integrations, all partner-built and maintained in partnership with limited monetization\n- Engineering capacity is finite; the core product still has significant roadmap pressure\n- Customer segmentation matters: enterprise customers (top 200 accounts) want deep customization; mid-market wants working integrations; SMB wants turnkey\n- Your CEO is pressuring for a 'platform narrative' for investor day in 6 months\n- A key competitor just announced marketplace plans with aggressive revenue sharing\n\nYour deliverable includes a recommended strategy, revenue model, engineering investment plan, and an honest assessment of which path you think the company can actually execute given current DNA. The CFO is skeptical that platform strategies historically produce ROI in vertical SaaS without substantial scale.",
+  "materials": [
+    {
+      "label": "Customer Platform Feedback: Quantitative and Qualitative",
+      "url": "https://internal.company.com/research/platform-feedback"
+    },
+    {
+      "label": "Current Integration Ecosystem Performance: 120 Integrations Analyzed",
+      "url": "https://internal.company.com/platform/current-ecosystem-analysis"
+    },
+    {
+      "label": "Competitive Platform Strategies: Procore, Autodesk, Oracle Textura",
+      "url": "https://internal.company.com/competitive/platform-strategies"
+    },
+    {
+      "label": "Platform Business Case Studies: Salesforce AppExchange, Shopify, Slack, HubSpot",
+      "url": "https://internal.company.com/research/platform-case-studies"
+    },
+    {
+      "label": "Engineering Capacity Analysis: Platform vs Core Product Investment",
+      "url": "https://internal.company.com/eng/capacity-analysis"
+    },
+    {
+      "label": "Customer Segmentation: Enterprise vs Mid-Market vs SMB Needs",
+      "url": "https://internal.company.com/product/segment-needs"
+    },
+    {
+      "label": "ISV Interest Survey: 85 Potential Partners Assessed",
+      "url": "https://internal.company.com/bd/isv-survey"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "platform_strategy",
+        "label": "Platform Strategy Recommendation",
+        "type": "enum",
+        "options": [
+          "Marketplace model",
+          "API-first with SDKs",
+          "Embedded AI platform",
+          "Strategic integrations only",
+          "Phased combination"
+        ],
+        "required": true
+      },
+      {
+        "key": "revenue_model",
+        "label": "Revenue model: rev share, listing fees, tiered API pricing, etc.",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "engineering_investment",
+        "label": "Engineering investment plan: headcount, quarters, what's cut to fund",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "segment_strategy",
+        "label": "Differentiated approach by customer segment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "three_year_trajectory",
+        "label": "3-year platform trajectory: partners, integrations, revenue contribution",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "execution_feasibility",
+        "label": "Honest assessment: can this company execute this vs its DNA?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ai_platform_view",
+        "label": "Position on AI-native extensibility (option 3) and its relationship to chosen path",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "investor_narrative",
+        "label": "Platform narrative for investor day that's credible",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cfo_response",
+        "label": "Response to CFO skepticism about platform ROI in vertical SaaS",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_indicators",
+        "label": "What tells you in 12 months that platform strategy is failing",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Strategy choice is specific and shows trade-off literacy, not 'do all four'",
+    "Revenue model has actual pricing architecture, not just concepts",
+    "Engineering investment is honest about what gets deprioritized",
+    "Segment strategy reflects the genuine difference between enterprise and SMB needs",
+    "Execution feasibility section is candid about cultural and capability gaps",
+    "AI platform discussion shows sophistication about what's really different vs marketing",
+    "Investor narrative doesn't oversell; CFOs can detect narrative from strategy",
+    "CFO response engages substantively with the vertical SaaS scale concern",
+    "Failure indicators are specific and would actually trigger strategy revision"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "ML Infrastructure Decision: In-House Training vs Managed Platform at Series C Vertical AI Company",
+  "type": "strategy",
+  "domain": "infra",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the incoming Head of ML Infrastructure at a Series C vertical AI company serving legal research ($48M ARR, 340 employees, just closed a $120M round at $850M valuation). The company has been training its core 13B parameter domain-specific model on a mix of GCP A100s (reserved) and on-demand H100s via a third-party neoclouds. Monthly compute spend is ~$1.4M and growing 8-10% MoM as model refresh cadence increases.\n\nThe CTO has asked you to deliver a recommendation on whether to: (a) continue the current multi-vendor managed approach, (b) commit to a multi-year GPU cluster lease (CoreWeave or Lambda) for ~40% lower effective hourly rate but $30M+ annual commitment, or (c) begin a phased move toward owned infrastructure in a colocation facility (higher upfront, lower unit economics at scale, but 36-month payback at current trajectory).\n\nComplications: (1) the company's next model generation will likely require H200/B200 class hardware that may not be broadly available in 2026, (2) the board has asked for a path to positive gross margin by end of 2026 (current GM is 41% vs public SaaS comps at 72%+), (3) ML team of 22 engineers, only 3 of whom have production infra experience, (4) a regulatory tailwind (EU AI Act, US state-level rules on legal AI) could compress time-to-market for new features.\n\nThis isn't just a cost question. It's a question of organizational capability, strategic flexibility, and capital efficiency. Make a call that accounts for all three. The board materials are due Thursday.",
+  "materials": [
+    {
+      "label": "Current Compute Spend Breakdown by Vendor, Workload, Month",
+      "url": "https://internal.company.com/infra/compute-spend-2025"
+    },
+    {
+      "label": "GPU Market Intelligence: Pricing, Availability, Lead Times (Semianalysis Data)",
+      "url": "https://semianalysis.com/gpu-market-q1-2026"
+    },
+    {
+      "label": "CoreWeave and Lambda Labs Commercial Proposals",
+      "url": "https://internal.company.com/vendor-proposals/neoclouds-2026"
+    },
+    {
+      "label": "Colocation Facility Quotes: Equinix, Digital Realty, QTS",
+      "url": "https://internal.company.com/colo-quotes-2026"
+    },
+    {
+      "label": "ML Team Capacity Assessment and Hiring Pipeline",
+      "url": "https://internal.company.com/hr/ml-team-assessment"
+    },
+    {
+      "label": "Comparable Infrastructure Decisions: Anthropic, Mistral, Character.AI Post-mortems",
+      "url": "https://internal.company.com/research/infra-decisions-benchmarks"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Primary Recommendation",
+        "type": "enum",
+        "options": [
+          "Continue multi-vendor",
+          "Commit to neocloud lease",
+          "Phase toward owned infra",
+          "Hybrid: commit + strategic on-demand"
+        ],
+        "required": true
+      },
+      {
+        "key": "three_year_tco",
+        "label": "3-year TCO comparison across all 4 options with assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "gross_margin_path",
+        "label": "How your choice gets company to positive GM by end 2026",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "hardware_generation_risk",
+        "label": "Exposure to H200/B200 availability and mitigation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "org_capability",
+        "label": "Honest assessment: can our ML team operationalize this? What hires are required?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "reversibility_analysis",
+        "label": "Which parts of your recommendation are reversible within 12 months?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "strategic_flexibility",
+        "label": "How your choice affects time-to-market for regulatory-driven features",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "contract_terms",
+        "label": "Specific contract terms to demand if committing to vendors",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "TCO math is honest about utilization assumptions, not vendor-marketing optimized",
+    "Gross margin path is mechanically connected to the infra decision, not separate storylines",
+    "Treats organizational capability as binding constraint, not afterthought",
+    "Hardware generation risk acknowledges the real supply dynamics of 2026",
+    "Contract terms section shows actual negotiating sophistication (price protection, capacity ramp, exit clauses)",
+    "Avoids the common failure of optimizing unit economics while ignoring strategic flexibility",
+    "Recommendation would survive scrutiny from both a VP Eng and a CFO"
+  ]
+}

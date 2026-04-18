@@ -1,0 +1,107 @@
+{
+  "title": "Seed Stage Investment Memo: AI Voice Agent for Dental Practices",
+  "type": "strategy",
+  "domain": "venture_capital",
+  "difficulty": "L4",
+  "estimated_time": 210,
+  "brief": "You are a partner at an early-stage VC fund ($400M AUM, focused on vertical AI). A founder has pitched you on 'Molar', an AI voice agent that handles inbound/outbound calls for dental practices (appointment scheduling, insurance verification, recall outreach). The founder is a former Ramp PM and ex-dentist's spouse with domain insight. They're raising a $4M seed at $20M post.\n\nEarly traction: 14 paying practices after 5 months, $28K MRR, 97% gross margin, sub-$200 CAC claimed via a referral engine inside practice management software communities. They use Deepgram + GPT-4o + a custom dental ontology. Average practice generates $1.2K/month in subscription revenue.\n\nThe pitch is strong. But vertical AI voice is crowded: you know of at least 6 funded competitors, some by tier-1 firms. The founder claims their wedge is dental-specific insurance verification (a legitimate nightmare) and they're building proprietary data on insurer response patterns. Two questions keep you up: (1) is this a venture-scale business or a good $50M ARR SaaS company that gets stuck, and (2) what happens when ElevenLabs, Retell, or Vapi launch dental-specific templates in 18 months?\n\nProduce a memo that either wins this deal or explains why you're passing. The partnership meeting is Friday. Default decisions are 'pass' at this stage; you need to make the case for yes if you believe it, with clear-eyed treatment of the platform-risk concern.",
+  "materials": [
+    {
+      "label": "Molar Pitch Deck and Financial Model",
+      "url": "https://docsend.com/molar-seed-deck-2026"
+    },
+    {
+      "label": "Founder Call Recording and Written Follow-ups",
+      "url": "https://internal.vc.com/molar/founder-calls"
+    },
+    {
+      "label": "Customer References: 5 Paying Practices, 2 Churned",
+      "url": "https://internal.vc.com/molar/customer-refs"
+    },
+    {
+      "label": "Vertical AI Voice Landscape Map (22 companies tracked)",
+      "url": "https://internal.vc.com/landscape/voice-ai-vertical-2026"
+    },
+    {
+      "label": "Dental Practice Market Report: ADA + Henry Schein Data",
+      "url": "https://ada.org/research/practice-economics-2026"
+    },
+    {
+      "label": "Horizontal Voice Infra Roadmap Intel (ElevenLabs, Retell, Vapi)",
+      "url": "https://internal.vc.com/research/voice-infra-roadmaps"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "decision",
+        "label": "Investment Decision",
+        "type": "enum",
+        "options": [
+          "Invest and lead",
+          "Invest as co-lead",
+          "Pass"
+        ],
+        "required": true
+      },
+      {
+        "key": "ownership_target",
+        "label": "Target ownership %",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "one_line_thesis",
+        "label": "One-line thesis (or reason for pass)",
+        "type": "text",
+        "max_length": 180,
+        "required": true
+      },
+      {
+        "key": "why_now",
+        "label": "Why now for dental voice specifically, vs any other vertical",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "wedge_analysis",
+        "label": "Is insurance verification actually defensible, or a feature?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "tam_path",
+        "label": "Path to $100M ARR with realistic account math",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "platform_risk",
+        "label": "Response to horizontal voice platform commoditization risk",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "founder_assessment",
+        "label": "Founder fit: specific strengths and gaps, not generic praise",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "kill_criteria",
+        "label": "Three observable milestones in next 12 months that would make you write down or double down",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Thesis is sharp and falsifiable, not a collection of positive observations",
+    "Platform risk section engages seriously with the horizontal voice infra threat rather than hand-waving",
+    "TAM math uses practice count, realistic ACV, and penetration curves not top-down percentages",
+    "Founder assessment names specific weaknesses, not just strengths",
+    "Kill criteria are measurable and tied to the actual thesis",
+    "Accounts for seed-stage base rates without using them as an excuse to pass on everything",
+    "Ownership target reflects fund model not just what's being offered"
+  ]
+}

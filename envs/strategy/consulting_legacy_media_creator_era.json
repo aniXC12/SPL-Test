@@ -1,0 +1,114 @@
+{
+  "title": "Consulting: Reinventing a Legacy Media Brand for the Creator Economy Era",
+  "type": "strategy",
+  "domain": "consulting",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are leading a strategy engagement for a 60-year-old consumer media brand ($340M revenue, historically strong in print + web, originally a premium lifestyle magazine, now a digital publisher with a podcast network and occasional events). Revenue is flat. Operating margin has dropped from 14% to 3% over 5 years. The parent company (a publicly traded holding group) has given the CEO 18 months to articulate a credible growth strategy or the brand will be sold or sunset.\n\nThe landscape: traditional advertising is declining 6-8% annually in the category; subscription revenue has grown but plateaued at 680K paid subs; events are profitable but small. Meanwhile, individual creators in the brand's vertical now command audiences and ad budgets that rival the brand itself. One YouTube creator in the space has 8M subscribers and ~$35M in estimated annual revenue, on a 3-person team.\n\nFour strategic directions are on the table:\n\n1. **Platform pivot**: Reposition as a creator platform. Launch creator marketplace, offer production/distribution services to creators in the vertical, monetize through rev-share and services.\n\n2. **Commerce vertical integration**: Leverage the brand's trust to move into affiliate commerce and eventually owned commerce. High margin potential, requires different org DNA.\n\n3. **Premium subscription double-down**: Kill the ad business, go fully subscription + premium events. Smaller but higher margin, more defensible.\n\n4. **AI-native publishing**: Use AI to 10x content output at same headcount, play the scale game in SEO and programmatic.\n\nNone of these is costless. Each requires different talent, different tech, different leadership. The brand has ~380 employees, most of whom are journalists, editors, and legacy ad sales. The CEO is a long-time media executive. The parent company is cash-constrained and won't fund meaningful capex.\n\nYour deliverable is a strategic recommendation, but also an honest assessment of whether this brand can reinvent itself or whether selling/sunsetting is actually the more rational path. The CEO needs to know if you believe in the story.",
+  "materials": [
+    {
+      "label": "Client Financials: Revenue Mix, Margin Trends, Unit Economics",
+      "url": "https://internal.consulting.com/media-client/financials"
+    },
+    {
+      "label": "Audience and Subscriber Data: 10-Year Trends, Demographics, Engagement",
+      "url": "https://internal.consulting.com/media-client/audience-analytics"
+    },
+    {
+      "label": "Creator Economy Landscape: Top 20 Creators in Vertical",
+      "url": "https://internal.consulting.com/research/creator-landscape-vertical"
+    },
+    {
+      "label": "Media Transformation Case Studies: The Atlantic, NYT, Dotdash Meredith, BuzzFeed",
+      "url": "https://internal.consulting.com/research/media-transformation-cases"
+    },
+    {
+      "label": "Employee Capability Audit: Skills, Ages, Transformation Readiness",
+      "url": "https://internal.consulting.com/media-client/workforce-analysis"
+    },
+    {
+      "label": "Parent Company Capital Constraints and Strategic Priorities",
+      "url": "https://internal.consulting.com/media-client/parent-context"
+    },
+    {
+      "label": "AI Publishing Tools Market: Capabilities, Costs, Risks",
+      "url": "https://internal.consulting.com/research/ai-publishing-tools"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "direction",
+        "label": "Strategic Direction",
+        "type": "enum",
+        "options": [
+          "Platform pivot",
+          "Commerce vertical integration",
+          "Premium subscription double-down",
+          "AI-native publishing",
+          "Hybrid (specify)",
+          "Recommend sale/sunset"
+        ],
+        "required": true
+      },
+      {
+        "key": "belief_assessment",
+        "label": "Honest answer: do you believe this brand can reinvent?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "financial_trajectory",
+        "label": "5-year P&L trajectory under recommended direction vs status quo",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capability_gap",
+        "label": "Capability gap analysis: what the org has vs what it needs",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "workforce_transition",
+        "label": "Workforce transition plan including honest acknowledgment of who won't make it",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capital_efficiency",
+        "label": "How to execute without meaningful capex from parent",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_fit",
+        "label": "Assessment of whether current CEO can execute this specific path",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "two_year_milestones",
+        "label": "Specific milestones at 6, 12, 18 months that signal success or failure",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sale_alternative",
+        "label": "If recommending transformation, honest view of what sale would fetch",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Takes a real position on reinvention feasibility rather than presenting options equally",
+    "Financial trajectory is grounded in comparable media company transitions",
+    "Capability gap analysis is specific about roles and skills, not generic 'digital transformation'",
+    "Workforce transition plan is humane but honest about who won't be retained",
+    "Capital efficiency plan shows creativity given the parent constraint",
+    "CEO fit assessment is direct without being unprofessional",
+    "Milestones are observable and would actually trigger a decision",
+    "Sale alternative analysis is done even if transformation is recommended, as a sanity check"
+  ]
+}

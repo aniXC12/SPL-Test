@@ -1,0 +1,112 @@
+{
+  "title": "Marketplace Strategy: Defending a Home Rental Marketplace Against a Meta Platform Entry",
+  "type": "strategy",
+  "domain": "marketplaces",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the Chief Strategy Officer at a $8B public home rental marketplace (short and medium-term stays, strong in urban and leisure markets, growing in APAC). Your company has been the category leader for 7 years but faces a new competitive reality: Meta launched a travel vertical inside Instagram and Facebook 4 months ago, and is aggressively subsidizing both host acquisition and guest bookings. Meta's stated goal is 10M nights booked on-platform by year-end, vs your ~80M annual nights.\n\nMeta's advantages: (1) ~2B+ user base, zero-CAC acquisition for most markets, (2) creator/influencer network already in the travel vertical, (3) infinite capital for subsidy, (4) existing payment rails and identity. Meta's disadvantages: (1) trust and safety infrastructure is immature, (2) host acquisition is much harder than guest acquisition, (3) core business doesn't depend on travel so prioritization is variable.\n\nYour board is debating response. Three strategic options:\n\n1. **Host-side moat deepening**: Pour $250M into host services (insurance, co-host tools, smart pricing, mortgage partnerships) to make it materially harder for hosts to jump platforms. Believes hosts are the real moat.\n\n2. **Vertical specialization**: Exit the long tail and focus on high-value segments (luxury, extended stays, corporate travel) where Meta's generic platform can't compete. Concede volume to preserve margin.\n\n3. **Aggressive M&A**: Acquire 2-3 complementary players (short-term rental insurance platform, property management software, a regional player in a defensible market) to create a vertical stack that Meta would have to replicate end-to-end.\n\nReal constraints: (1) your company just raised operating margin to 20%, any heavy counter-investment risks giving that back, (2) host attrition in Meta's early markets (US, Brazil, Indonesia) is already 4% above plan, (3) your tech platform has accumulated debt from past growth that limits iteration speed.\n\nThe CEO has asked for a strategy that the board can approve at the meeting in 10 days. Analyst sentiment has turned negative on the Meta threat; a failure to articulate a credible response could catalyze a 25-30% stock drawdown.",
+  "materials": [
+    {
+      "label": "Competitive Intelligence: Meta Travel Platform Launch Metrics",
+      "url": "https://internal.company.com/competitive/meta-travel-metrics"
+    },
+    {
+      "label": "Host Retention Analysis: Markets with Meta Presence vs Control",
+      "url": "https://internal.company.com/research/host-retention-meta-markets"
+    },
+    {
+      "label": "Segment P&L: Luxury, Extended Stay, Corporate vs Long Tail",
+      "url": "https://internal.company.com/analytics/segment-pnl"
+    },
+    {
+      "label": "Host Services Benchmarks: Airbnb, Vrbo, Booking.com",
+      "url": "https://internal.company.com/research/host-services-benchmarks"
+    },
+    {
+      "label": "M&A Target Analysis: Property Mgmt, Insurance, Regional Plays",
+      "url": "https://internal.company.com/corporate-dev/ma-targets"
+    },
+    {
+      "label": "Platform Engineering Assessment: Tech Debt Impact on Iteration Speed",
+      "url": "https://internal.company.com/eng/tech-debt-assessment"
+    },
+    {
+      "label": "Wall Street Sentiment: Analyst Notes Post-Meta Launch",
+      "url": "https://internal.company.com/ir/analyst-sentiment"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "strategic_response",
+        "label": "Primary Strategic Response",
+        "type": "enum",
+        "options": [
+          "Host-side moat deepening",
+          "Vertical specialization",
+          "Aggressive M&A",
+          "Hybrid (specify)"
+        ],
+        "required": true
+      },
+      {
+        "key": "moat_analysis",
+        "label": "What's actually your moat against Meta, specifically and honestly",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capital_deployment",
+        "label": "Capital deployment with margin impact and ROI timing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "host_strategy",
+        "label": "Host-side strategy: services, pricing, exclusivity tactics",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "guest_strategy",
+        "label": "Guest-side strategy: acquisition, retention, brand",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "twelve_month_trajectory",
+        "label": "Expected share/nights/margin trajectory over 12 months",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_message",
+        "label": "Key board message and supporting narrative for investor day",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "if_meta_wins",
+        "label": "Scenario: Meta takes 15-20% share. What does this company look like?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "tech_platform_rebuild",
+        "label": "Whether to accelerate platform rebuild given competitive pressure",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Moat analysis is honest about what's actually defensible, not marketing language",
+    "Capital deployment accounts for margin sensitivity, not just top-line impact",
+    "Host strategy addresses the actual mechanics of host switching, not vague loyalty",
+    "Guest strategy shows understanding that brand alone won't protect against zero-CAC",
+    "12-month trajectory includes both optimistic and bear outcomes",
+    "Board message is crisp and survives analyst scrutiny",
+    "'If Meta wins' scenario shows rigor about the actual downside, not denial",
+    "Tech platform rebuild discussion reflects real eng tradeoffs, not a 'rewrite everything' plan"
+  ]
+}

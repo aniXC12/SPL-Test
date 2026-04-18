@@ -1,0 +1,106 @@
+{
+  "title": "Product Analytics: Diagnosing and Fixing Retention at a Fitness App",
+  "type": "strategy",
+  "domain": "product",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are the Head of Product Analytics at a subscription fitness app (8.4M MAU, 1.1M paid subscribers at $14.99/month, $195M ARR). Retention has quietly deteriorated: month-4 retention for new paid users dropped from 68% to 52% over 12 months, and the decline is continuing. The CEO has asked you to diagnose the root causes and propose product interventions.\n\nInitial analysis reveals:\n\n1. **Content consumption patterns have shifted**: Users are completing fewer long-form workouts and more short-form content. Completion rates on 30+ minute workouts dropped from 42% to 28% among new users.\n\n2. **Social features are underutilized**: The friend graph and challenge features introduced 8 months ago have <8% adoption among new users, despite being prominently featured. Retention for users who do engage is materially higher.\n\n3. **Cross-device usage reveals a story**: Users who use both phone and connected hardware (Apple Watch, wearable devices) retain at 74%; phone-only retention is 48%. Your share of users with connected hardware is growing slowly.\n\n4. **Pricing cohorts differ**: $14.99/month monthly users retain at 52%. $99/year annual users retain at 81%. The mix has shifted toward monthly over 18 months.\n\n5. **Competitive context**: Apple Fitness+, Peloton, and several creator-led apps are pulling attention. Your app's ratings have dropped from 4.8 to 4.5 in the last 12 months.\n\nFive potential interventions are being discussed by product leadership:\n\n1. Aggressive push to annual billing via promotional pricing\n2. Content strategy overhaul favoring short-form and personalized programs\n3. Hardware ecosystem push: partnerships, integrations, maybe own device\n4. Social/community rebuild: abandon current approach, ship creator/coach-led model\n5. Pricing re-architecture with tier differentiation\n\nThe CEO wants 2-3 prioritized interventions, clear expected impact, and diagnostic rigor about why retention actually fell. The head of product wants all five. Your deliverable is a data-backed diagnostic and recommendation.",
+  "materials": [
+    {
+      "label": "Retention Cohort Analysis: Monthly Cohorts, 24 Months",
+      "url": "https://internal.app.com/analytics/retention-cohorts"
+    },
+    {
+      "label": "Engagement Deep Dive: Content Type, Duration, Completion",
+      "url": "https://internal.app.com/analytics/engagement-analysis"
+    },
+    {
+      "label": "Social Feature Usage and Retention Impact",
+      "url": "https://internal.app.com/analytics/social-features-analysis"
+    },
+    {
+      "label": "Hardware Ecosystem User Journey: 10M User Dataset",
+      "url": "https://internal.app.com/analytics/hardware-ecosystem"
+    },
+    {
+      "label": "Pricing Cohort Performance and Downgrade/Upgrade Patterns",
+      "url": "https://internal.app.com/analytics/pricing-cohorts"
+    },
+    {
+      "label": "Competitive App Store Analytics and User Reviews Analysis",
+      "url": "https://internal.app.com/research/competitive-landscape"
+    },
+    {
+      "label": "Creator/Coach Partnership Interest Survey (43 Potential Partners)",
+      "url": "https://internal.app.com/research/creator-partnerships"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "root_cause_diagnosis",
+        "label": "Root cause diagnosis: ranked with evidence and % contribution",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "top_interventions",
+        "label": "Top 2-3 interventions with expected retention impact by month",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_not_to_do",
+        "label": "Which proposed interventions to not prioritize and why",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "measurement_plan",
+        "label": "How to measure intervention effectiveness (test design)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "hardware_strategy",
+        "label": "Position on hardware ecosystem investment vs pure-software focus",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "pricing_view",
+        "label": "Pricing architecture recommendation with analytics support",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "org_implications",
+        "label": "Team/org implications of chosen interventions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cohort_trajectory",
+        "label": "Projected retention trajectory over 12 months with interventions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_summary",
+        "label": "One-page executive summary",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Root cause ranking is evidence-backed with proper attribution, not a list of hypotheses",
+    "Top interventions are tied to specific retention lifts with justification",
+    "'What not to do' section shows prioritization discipline, not diplomatic hedging",
+    "Measurement plan uses real experimentation design, not A/B basics",
+    "Hardware strategy takes a position grounded in ecosystem observation, not aspirational",
+    "Pricing view uses cohort data to justify architecture decisions",
+    "Org implications reflect real roadmap and capacity tradeoffs",
+    "Cohort trajectory is defensible, not a hockey stick"
+  ]
+}

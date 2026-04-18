@@ -1,0 +1,114 @@
+{
+  "title": "Operations Crisis: Responding to an FDA Warning Letter at a Contract Manufacturer",
+  "type": "strategy",
+  "domain": "operations",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the new COO at a mid-size pharmaceutical contract manufacturer ($840M revenue, 3 manufacturing sites in US, 1 in Ireland). Six weeks ago, one of your US sites received an FDA Form 483 with 12 observations following an unannounced inspection. Four weeks ago, 5 of those observations escalated into a Warning Letter, with specific concerns about: (1) data integrity in the QC lab, (2) inadequate investigation of deviations, (3) environmental monitoring gaps in the sterile filling area, (4) validation of computer systems, (5) training adequacy for operators.\n\nThe Warning Letter creates immediate pressures:\n\n- 4 major customers (representing $310M in revenue) have paused new product launches at the site pending remediation\n- 2 customers have initiated RFPs to diversify manufacturing, with potential loss of $120M revenue if they move\n- Your stock has fallen 32% since the letter\n- DOJ has opened a preliminary inquiry into QC data practices\n- The FDA Import Alert risk for this site is real (3-5% probability in your counsel's judgment)\n\nYour remediation plan needs to address three horizons:\n\n1. **Immediate (60 days)**: Response to FDA, interim controls, customer communication, leadership accountability decisions\n2. **Medium-term (6 months)**: Comprehensive CAPA execution, re-inspection preparedness, customer confidence rebuilding\n3. **Long-term (12-24 months)**: Quality culture transformation, systemic investments, preventing recurrence at other sites\n\nComplications: (1) the site's QC leadership has been terminated but there's evidence the issues were known and not escalated for 18+ months, (2) the previous COO (who you replaced) was an internal promotion from the site in question, (3) your CEO is under board pressure to 'show strength' through decisive action, (4) the Ireland site has similar systems/processes and may have similar issues.\n\nThe board is meeting in 10 days. You need to present a remediation plan that demonstrates competence without promising certainty you can't deliver. The CEO wants you to avoid 'consultant-speak' and specify real decisions.",
+  "materials": [
+    {
+      "label": "FDA Warning Letter Full Text and 483 Observations",
+      "url": "https://internal.company.com/regulatory/warning-letter"
+    },
+    {
+      "label": "Internal Investigation: QC Data Integrity Findings",
+      "url": "https://internal.company.com/compliance/qc-investigation"
+    },
+    {
+      "label": "Customer Communication History and Status",
+      "url": "https://internal.company.com/commercial/customer-status"
+    },
+    {
+      "label": "Site Quality System Audit: Full Assessment",
+      "url": "https://internal.company.com/quality/site-audit"
+    },
+    {
+      "label": "Remediation Cost Estimates and Resource Requirements",
+      "url": "https://internal.company.com/operations/remediation-estimate"
+    },
+    {
+      "label": "FDA Warning Letter Precedents: Similar Pharma Contract Manufacturers",
+      "url": "https://internal.company.com/regulatory/warning-letter-precedents"
+    },
+    {
+      "label": "Ireland Site Quality System Comparative Assessment",
+      "url": "https://internal.company.com/quality/ireland-site-assessment"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "immediate_actions",
+        "label": "60-day actions: FDA response, leadership decisions, customer comms",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "leadership_accountability",
+        "label": "Leadership accountability decisions including former leadership",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "remediation_plan",
+        "label": "Detailed CAPA plan for each warning letter observation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_retention",
+        "label": "Customer retention strategy for at-risk accounts",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ireland_preemption",
+        "label": "Preemptive assessment and action at Ireland site",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cost_revenue_impact",
+        "label": "Financial impact: remediation cost, revenue at risk, recovery trajectory",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "systemic_culture_change",
+        "label": "Quality culture change beyond technical fixes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "doj_navigation",
+        "label": "How you coordinate remediation with DOJ inquiry",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_communication",
+        "label": "Board messaging that demonstrates competence without overpromising",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "reinspection_readiness",
+        "label": "Plan for re-inspection timing and readiness gates",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Immediate actions reflect FDA response best practices and legitimate urgency",
+    "Leadership accountability section addresses past and present without scapegoating",
+    "Remediation plan is CAPA-rigorous, not a process improvement roadmap",
+    "Customer retention acknowledges that some loss is inevitable and plans accordingly",
+    "Ireland preemption shows systemic thinking, not just fire-fighting one site",
+    "Financial impact is specific and credible to Wall Street analysis",
+    "Culture change goes beyond training to structural change",
+    "DOJ coordination shows legal sophistication without overstating",
+    "Board communication is candid while demonstrating control",
+    "Re-inspection readiness includes realistic timing (usually 12-18 months)"
+  ]
+}

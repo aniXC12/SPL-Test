@@ -1,1 +1,107 @@
-{}
+{
+  "title": "Short Thesis Evaluation: Celsius Holdings (CELH)",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L4",
+  "estimated_time": 180,
+  "brief": "You are a junior analyst at a $4B long/short equity fund. The PM is considering a short position in Celsius Holdings (NASDAQ: CELH) following a sharp deceleration in Pepsi distributor inventory drawdowns reported in the most recent quarter. The stock is down ~55% from its 2024 highs but still trades at roughly 4.8x forward sales, a premium to Monster Beverage at its peak growth phase.\n\nThe PM's concern: the Pepsi partnership optimization story may be masking genuine category saturation in energy drinks, where CELH's shelf velocity in key convenience accounts has flattened per Nielsen scanner data. Bulls counter that international expansion (Alani Nu acquisition, UK/Ireland launch) provides a multi-year runway that the market is ignoring.\n\nYour job is not to write a generic bear memo. Decide whether the short is asymmetric right now, or whether the easy money has been made and risk/reward has deteriorated. The PM specifically wants you to address: (1) is the Pepsi inventory issue a one-time reset or a structural demand signal, (2) does Alani Nu cannibalize or expand the platform, (3) what is the realistic downside if you're right, and (4) what is the squeeze risk given short interest is already above 18%.\n\nConstraint: the PM hates memos that hedge. Take a position. If you recommend passing on the short, say so and explain what would have to change for it to become interesting.",
+  "materials": [
+    {
+      "label": "CELH Q4 2025 Earnings Call Transcript",
+      "url": "https://seekingalpha.com/article/celh-q4-2025-transcript"
+    },
+    {
+      "label": "Nielsen Scanner Data: US Energy Drink Category (Trailing 52 Weeks)",
+      "url": "https://internal.fund.com/research/nielsen-energy-drinks-2026"
+    },
+    {
+      "label": "Alani Nu Acquisition 8-K and Investor Presentation",
+      "url": "https://investors.celsiusholdings.com/sec-filings/alani-nu-deck"
+    },
+    {
+      "label": "Pepsi Bottler Channel Check Notes (3 Distributors, Feb 2026)",
+      "url": "https://internal.fund.com/channel-checks/celh-pepsi-feb26"
+    },
+    {
+      "label": "Short Interest and Borrow Cost Data (S3 Partners)",
+      "url": "https://s3partners.com/reports/celh-short-data-feb26"
+    },
+    {
+      "label": "Monster Beverage 2015-2018 Historical Deceleration Case Study",
+      "url": "https://internal.fund.com/research/mnst-deceleration-analog"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Initiate Short",
+          "Pass",
+          "Monitor"
+        ],
+        "required": true
+      },
+      {
+        "key": "conviction",
+        "label": "Conviction (1-10)",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "price_target",
+        "label": "12-month price target",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "thesis_in_one_sentence",
+        "label": "Thesis in one sentence",
+        "type": "text",
+        "max_length": 240,
+        "required": true
+      },
+      {
+        "key": "pepsi_inventory_call",
+        "label": "Is the Pepsi inventory issue structural or transitory? Why?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "alani_analysis",
+        "label": "Alani Nu: accretive, dilutive, or neutral to the thesis?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "downside_scenario",
+        "label": "Downside case with specific P&L assumptions and implied multiple",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "squeeze_risk",
+        "label": "Squeeze risk assessment and how to size around it",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "kill_switch",
+        "label": "What specific data point would make you cover immediately?",
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Takes a clear, defensible position rather than hedging",
+    "Distinguishes between cyclical and structural signals using the scanner data",
+    "Price target is backed by explicit multiple and earnings assumptions, not vibes",
+    "Demonstrates understanding of beverage category dynamics and bottler economics",
+    "Addresses the Monster analog on its merits rather than treating it as a template",
+    "Kill switch is specific and observable, not a generic 'if thesis breaks'",
+    "Recognizes that short interest above 18% materially changes position sizing"
+  ]
+}

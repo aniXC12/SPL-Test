@@ -1,0 +1,114 @@
+{
+  "title": "Pricing Strategy: Responding to a New Competitor in Surgical Robotics",
+  "type": "strategy",
+  "domain": "healthcare",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the VP of Pricing and Market Access at a mid-size surgical robotics company ($540M revenue, ~$160M in general surgery robotic systems, $380M in disposables and service). Your robotic platform serves as a lower-cost alternative to Intuitive's da Vinci, with an installed base of ~380 systems in the US (list price $1.6M for hardware, $1,400-1,800 per case for instruments and accessories).\n\nA new competitor (a large strategic player, not a startup) is launching a competing system next quarter. Their strategy is aggressive:\n\n- Hardware priced 20% below your list\n- Zero-cost system placements with consumables commitment for 3 years\n- Risk-share contracts tied to surgical volume\n- Extensive training and clinical support bundled\n\nThe competitor is targeting your customer base first: mid-size community hospitals with budget pressure. Intuitive's premium segment is less exposed. You estimate 25-40% of your customer base is at risk over 24 months if you don't respond.\n\nFour strategic responses are in debate:\n\n1. **Match aggressive pricing**: Reduce hardware prices 15-20%, offer zero-cost placements with consumables commitments. Protects market share, destroys ~$45M annual hardware margin.\n\n2. **Shift to consumables-dominant model**: Give hardware away, make money entirely on instruments and service. Long-term model shift, painful P&L transition, hard to reverse.\n\n3. **Focus on clinical differentiation**: Invest heavily in surgical outcome evidence, expand clinical use cases, hold list pricing but add value. Bet on clinical superiority over price.\n\n4. **Segment the market**: Defend key accounts with targeted aggressive offers, hold pricing at the rest. Complex to execute, creates pricing inconsistency risk.\n\nAdditional complications: (1) GPO contracts lock in pricing visibility across 40% of the market, (2) your gross margins on installed base consumables are ~58%, (3) your company has been modeling IPO within 18 months, making P&L disruption strategically costly, (4) real innovation is coming in 24-30 months (new platform generation), but needs bridging.\n\nYour deliverable is a pricing strategy recommendation with tactical specificity, P&L modeling, and explicit trade-off acknowledgment. The CEO needs to brief the board in 3 weeks.",
+  "materials": [
+    {
+      "label": "Customer Segmentation: Flight Risk Analysis by Account",
+      "url": "https://internal.company.com/commercial/customer-segmentation"
+    },
+    {
+      "label": "Pricing Sensitivity Research: Hospital Buyer Behavior",
+      "url": "https://internal.company.com/research/hospital-pricing-sensitivity"
+    },
+    {
+      "label": "Competitor Launch Intelligence: Product, Pricing, Deals",
+      "url": "https://internal.company.com/competitive/new-entrant-intel"
+    },
+    {
+      "label": "P&L Model: 4 Response Scenarios with 3-Year Projections",
+      "url": "https://internal.company.com/finance/pricing-scenarios"
+    },
+    {
+      "label": "GPO Contract Analysis: Flexibility and Modification Options",
+      "url": "https://internal.company.com/contracts/gpo-analysis"
+    },
+    {
+      "label": "Clinical Evidence Portfolio: Published Outcomes and Pipeline",
+      "url": "https://internal.company.com/clinical/evidence-portfolio"
+    },
+    {
+      "label": "IPO Prep Materials: Financial Targets and Constraints",
+      "url": "https://internal.company.com/finance/ipo-prep"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "strategy",
+        "label": "Primary Pricing Strategy",
+        "type": "enum",
+        "options": [
+          "Match aggressive pricing",
+          "Shift to consumables-dominant model",
+          "Clinical differentiation defense",
+          "Segmented market response",
+          "Phased combination"
+        ],
+        "required": true
+      },
+      {
+        "key": "pl_impact",
+        "label": "3-year P&L impact quarterly with margin trajectory",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_retention",
+        "label": "Customer retention strategy by segment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "contract_structure",
+        "label": "New contract structures: risk-share, outcome-based, volume-commit",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "clinical_investment",
+        "label": "Clinical evidence investment plan and messaging",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "gpo_strategy",
+        "label": "Strategy for GPO contract renegotiation or workaround",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ipo_impact",
+        "label": "How strategy works with IPO timing and financial positioning",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "bridge_to_next_gen",
+        "label": "How to bridge 24-30 months to next-gen platform",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitor_counterresponse",
+        "label": "Anticipated competitor counter-response and your reaction",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Strategy shows integration of pricing, product, and commercial levers",
+    "P&L impact is quarterly and shows realistic margin degradation patterns",
+    "Customer retention is segmented, not one-size-fits-all",
+    "Contract structures reflect medical device business sophistication, not just software playbooks",
+    "Clinical investment plan has specific endpoints and trial designs",
+    "GPO strategy acknowledges contract rigidity and finds realistic workarounds",
+    "IPO impact shows how near-term defensive moves affect equity story",
+    "Bridge to next-gen is specific enough to be executable",
+    "Competitor counter-response analysis shows game theory, not just self-focused strategy"
+  ]
+}

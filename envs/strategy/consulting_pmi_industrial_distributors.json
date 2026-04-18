@@ -1,0 +1,113 @@
+{
+  "title": "Post-Merger Integration: Industrial Distributor Merger of Equals",
+  "type": "strategy",
+  "domain": "consulting",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the PMI lead at a major consulting firm working on the integration of two merged industrial distributors. The combined company has $11.2B revenue (5,100 employees, 85 distribution centers, 140,000 SKUs across MRO, construction, and specialty industrial). The merger closed 60 days ago with promised $380M in cost synergies and $150M in revenue synergies over 3 years.\n\nMerger rationale:\n\n- Company A ($6.4B): MRO and construction focus, strong in Southeast and Midwest, aging management, modestly declining market share\n- Company B ($4.8B): Specialty industrial focus, strong in West and Northeast, more tech-forward, younger sales force\n\nPost-close realities:\n\n1. **Customer overlap is messier than modeled**: 22% account overlap (vs 12% pre-announced), customers reacting with RFPs rather than acceptance. Top-50 customer NPS dropped 9 points.\n\n2. **Systems integration is harder than modeled**: Company A uses SAP, Company B uses Oracle. Integration timeline is 24-36 months and costs exceed original estimates by 40%.\n\n3. **Cultural distance is larger than diligence suggested**: Different comp philosophies, different sales methodologies, different views on technology investment. Early attrition in Company B's sales force is running 18% annualized.\n\n4. **Synergy identification has slipped**: Only 35% of $530M in synergies have specific owners and workplans at day 60, vs 60% target.\n\n5. **The board and market are watching**: The deal was announced with specific year-1 EPS accretion promises. Missing these has compound consequences on stock, on future deal-making capacity.\n\nThree possible paths:\n\n1. **Double down on synergies with tactical acceleration**: Bring in more resources, cut deeper and faster on costs, accept higher execution risk\n\n2. **Rebase synergy expectations publicly**: Take the hit to credibility but set achievable targets, focus on sustainable long-term value\n\n3. **Partial integration with hold-separate for specialty segment**: Acknowledge cultural/operational differences, integrate only where value is clear, preserve Company B as distinct unit\n\nYour deliverable is a PMI strategy adjustment recommendation. The CEO (previously Company A CEO) is firmly in camp 1. The COO (previously Company B CEO) favors camp 3. The CFO is privately sympathetic to camp 2. The board wants clarity in 30 days.",
+  "materials": [
+    {
+      "label": "Merger Announcement and Original Synergy Model",
+      "url": "https://internal.consulting.com/client/merger-announcement"
+    },
+    {
+      "label": "60-Day Post-Close Health Check: All Workstreams",
+      "url": "https://internal.consulting.com/client/60-day-health-check"
+    },
+    {
+      "label": "Customer Reaction Analysis: Top 100 Accounts",
+      "url": "https://internal.consulting.com/client/customer-reaction"
+    },
+    {
+      "label": "Systems Integration Deep Dive: Cost, Timeline, Scope",
+      "url": "https://internal.consulting.com/client/systems-integration"
+    },
+    {
+      "label": "Cultural Assessment and Attrition Risk Analysis",
+      "url": "https://internal.consulting.com/client/culture-attrition"
+    },
+    {
+      "label": "Industrial Distribution Peer PMI Cases: Sonepar, Grainger, Fastenal",
+      "url": "https://internal.consulting.com/research/industrial-pmi-cases"
+    },
+    {
+      "label": "Board Deck from Close and Market Expectations",
+      "url": "https://internal.consulting.com/client/board-deck-close"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "path_choice",
+        "label": "PMI Path Recommendation",
+        "type": "enum",
+        "options": [
+          "Double down on synergies",
+          "Rebase synergy expectations",
+          "Partial integration hold-separate",
+          "Phased hybrid (specify)"
+        ],
+        "required": true
+      },
+      {
+        "key": "synergy_recommitment",
+        "label": "Revised synergy plan: what's still achievable, what's being revised, what's new",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_stabilization",
+        "label": "Customer stabilization plan for at-risk top-50 accounts",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "systems_decision",
+        "label": "Systems decision: one ERP, two ERPs, or transition state",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cultural_integration",
+        "label": "Cultural integration approach that's concrete, not a deck",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "talent_retention",
+        "label": "Retention plan for critical Company B sales force",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "public_market_message",
+        "label": "Public market and investor communication strategy",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_coo_alignment",
+        "label": "How you drive CEO-COO alignment given opposing views",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "hundred_day_actions",
+        "label": "Next 100 days: specific actions with owners and gates",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Path recommendation is specific and responsive to the observed 60-day reality",
+    "Synergy recommitment is honest about what won't be achieved rather than double-counting",
+    "Customer stabilization plan reflects industrial distribution account dynamics",
+    "Systems decision engages with the real cost/benefit tradeoff, not 'one ERP eventually'",
+    "Cultural integration approach addresses specific cultural differences with concrete practices",
+    "Talent retention plan handles Company B sales force flight risk concretely",
+    "Public market message is credible to analysts, not corporate-speak",
+    "CEO-COO alignment approach treats the political reality with appropriate diplomacy",
+    "100-day plan is actually executable, not a wishful roadmap"
+  ]
+}

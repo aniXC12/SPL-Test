@@ -1,0 +1,101 @@
+{
+  "title": "Fintech Product Strategy: Block's Cash App vs the Stablecoin Threat",
+  "type": "strategy",
+  "domain": "fintech",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are a Senior Product Manager at Block, assigned to Cash App's core consumer finance team. An internal strategic review has flagged stablecoin-native fintech products (PayPal's PYUSD expansion, Stripe's stablecoin financial accounts, Robinhood's stablecoin launch) as a 3-5 year existential threat to Cash App's interchange and instant-deposit revenue.\n\nThe CEO has asked your team for a product strategy: how does Cash App respond? Three paths have been sketched by different product pods:\n\n1. **Launch Cash App stablecoin**: First-party USD-pegged stablecoin, use it for faster settlement, lower costs, and new revenue from on-chain yield products. Requires full regulatory buildout (MTL expansion, possibly trust charter), 18+ months to launch\n\n2. **Integrate existing stablecoins**: Support USDC/PYUSD as transfer rails and yield-bearing balances. Faster to launch (6-9 months), but doesn't own the economics and sets up potential disintermediation\n\n3. **Defend the existing model**: Double down on Cash App Card, Cash App Pay, and Cash App Borrow; improve instant-deposit economics, treat crypto as niche feature for Bitcoin-only users\n\nComplications: (1) Cash App's user base skews younger and lower-income than PayPal's, with less organic demand for stablecoin features, (2) regulatory overhang (GENIUS Act and state-level frameworks evolving), (3) 34% of Cash App revenue comes from Bitcoin trading/custody, so there's existing crypto infrastructure but also political sensitivity, (4) Jack Dorsey has been publicly bullish on Bitcoin not stablecoins, which is a real strategic tension.\n\nYour deliverable is a product strategy with a 3-year roadmap and an honest assessment of which revenue streams are actually threatened vs which are narrative threat only.",
+  "materials": [
+    {
+      "label": "Block Q4 2025 Investor Letter and Cash App Segment Data",
+      "url": "https://investors.block.xyz/q4-2025"
+    },
+    {
+      "label": "Internal: Cash App Revenue Decomposition by User Cohort",
+      "url": "https://internal.block.com/analytics/cashapp-revenue-breakdown"
+    },
+    {
+      "label": "Stablecoin Regulatory Tracker: Federal + 50 States (Feb 2026)",
+      "url": "https://internal.block.com/regulatory/stablecoin-tracker"
+    },
+    {
+      "label": "Competitor Analysis: PYUSD, USDC, Robinhood Stablecoin Adoption Data",
+      "url": "https://internal.block.com/research/stablecoin-competitor-adoption"
+    },
+    {
+      "label": "Cash App User Survey: Financial Product Preferences (n=12,400)",
+      "url": "https://internal.block.com/research/user-survey-2025"
+    },
+    {
+      "label": "Internal Memo from CEO on Strategic Priorities for 2026",
+      "url": "https://internal.block.com/leadership/ceo-memo-2026"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "product_strategy",
+        "label": "Recommended Product Strategy",
+        "type": "enum",
+        "options": [
+          "Launch first-party stablecoin",
+          "Integrate existing stablecoins",
+          "Defend existing model",
+          "Hybrid approach (specify)"
+        ],
+        "required": true
+      },
+      {
+        "key": "threat_assessment",
+        "label": "Honest threat assessment: which revenue streams are actually at risk?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "three_year_roadmap",
+        "label": "Quarter-by-quarter product roadmap",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "regulatory_dependencies",
+        "label": "Regulatory prerequisites and timing assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "dorsey_tension",
+        "label": "How you navigate the Bitcoin-vs-stablecoin strategic tension with leadership",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "revenue_impact",
+        "label": "Revenue impact model: new streams vs cannibalization",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "user_adoption_thesis",
+        "label": "Why Cash App users would adopt this (not why they should)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_you_wont_do",
+        "label": "Explicit list of things the strategy deprioritizes and why",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Threat assessment is specific about which revenue lines decline by when, not vague 'disruption' framing",
+    "Roadmap is sequenced with real dependencies, not a laundry list of features",
+    "Engages seriously with the internal political reality of the Dorsey-Bitcoin dynamic",
+    "Distinguishes between technology choices and go-to-market choices",
+    "User adoption thesis grounded in Cash App's actual demographic, not PayPal's",
+    "Revenue impact model includes cannibalization, not just additive assumptions",
+    "'What you won't do' list shows real prioritization discipline"
+  ]
+}

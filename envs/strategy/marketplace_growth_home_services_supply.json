@@ -1,0 +1,95 @@
+{
+  "title": "Marketplace Growth: Solving the Supply-Side Freeze at a 2-Sided Home Services Marketplace",
+  "type": "strategy",
+  "domain": "marketplaces",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are the VP of Growth at a home services marketplace ($180M GMV, connecting homeowners with vetted handymen, plumbers, electricians across 42 US metros). You have a supply problem. Provider acquisition has slowed to a crawl in your top 15 metros, which account for 68% of GMV. Meanwhile, demand keeps growing 3-4% MoM, creating a widening match gap: 31% of qualified demand requests are not fulfilled within SLA (down from 18% a year ago).\n\nYour analytics team has surfaced three possible root causes, and the leadership team is split on which to prioritize:\n\n1. **Take-rate perception**: Active providers average ~$68K/year on the platform but churn cite 'fees too high' as top reason (current take rate: 22%). Reducing to 18% would require ~$14M annualized GMV shift from company to providers.\n\n2. **Quality gate friction**: Background check, insurance verification, and onboarding takes 14 days average and has 42% applicant drop-off. Loosening could add ~1,800 providers/quarter but historical data shows looser gates correlate with lower customer NPS.\n\n3. **Geographic density thinness**: In 9 of top 15 metros, active provider count per 10K population is below the threshold where the matching algorithm works efficiently. Fixing this is a boots-on-ground sales/ops problem, not a product fix.\n\nYou have $8M of incremental growth budget and the ability to shift up to 3 PM/eng squads from other priorities. The CEO has given you a 2-quarter window to move the fulfillment SLA number back under 20%, or the board will push for more aggressive action (potentially including a take-rate cut that tanks profitability).\n\nWhich lever(s) do you pull, in what sequence, and why? Be concrete about what you're willing to put your job on.",
+  "materials": [
+    {
+      "label": "Marketplace Health Dashboard: Supply-Demand Ratios by Metro",
+      "url": "https://internal.marketplace.com/dashboards/supply-demand-2026"
+    },
+    {
+      "label": "Provider Churn Exit Survey Data (n=2,847)",
+      "url": "https://internal.marketplace.com/research/provider-churn-2025"
+    },
+    {
+      "label": "Onboarding Funnel Analysis: 180-day Cohort Performance",
+      "url": "https://internal.marketplace.com/analytics/onboarding-funnel"
+    },
+    {
+      "label": "Customer NPS by Provider Onboarding Cohort",
+      "url": "https://internal.marketplace.com/research/nps-by-cohort"
+    },
+    {
+      "label": "Competitive Intel: TaskRabbit, Thumbtack, Angi Take Rates",
+      "url": "https://internal.marketplace.com/research/competitor-take-rates"
+    },
+    {
+      "label": "Metro-Level Unit Economics: CAC, Payback, Lifetime GMV",
+      "url": "https://internal.marketplace.com/analytics/metro-unit-economics"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "primary_lever",
+        "label": "Primary lever(s) to pull",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "budget_allocation",
+        "label": "$8M allocation across initiatives with expected ROI per dollar",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "squad_allocation",
+        "label": "How 3 squads are deployed and on what deliverables",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sla_recovery_math",
+        "label": "How SLA recovers to <20% in 2 quarters with week-by-week targets",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "take_rate_position",
+        "label": "Your position on take rate: defend, adjust, or differentiate by metro",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "quality_tradeoff",
+        "label": "How you handle the quality/onboarding speed tradeoff quantitatively",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "geographic_focus",
+        "label": "Which metros get priority and which are deprioritized temporarily",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_mode",
+        "label": "What you'd do differently if 1 month in, the plan isn't working",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Diagnosis is sharp: separates the actual binding constraint from sympathetic symptoms",
+    "Budget allocation is defensible dollar-by-dollar, not split evenly",
+    "Take-rate position is a real position, not 'test and iterate' evasion",
+    "Quality tradeoff is quantified (acceptable NPS decline, etc.), not waved away",
+    "Geographic focus acknowledges that you can't fix 15 metros equally with finite resources",
+    "Failure mode plan shows the candidate has reasoned about what could go wrong",
+    "SLA math connects mechanically to the interventions proposed"
+  ]
+}

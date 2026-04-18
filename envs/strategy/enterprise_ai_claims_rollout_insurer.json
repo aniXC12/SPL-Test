@@ -1,0 +1,106 @@
+{
+  "title": "Enterprise AI Pilot Evaluation: Should a Fortune 500 Insurer Expand Its Claims AI Rollout?",
+  "type": "strategy",
+  "domain": "enterprise_ai",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are a Director of Strategy at a top-10 US P&C insurer. Six months ago, the company launched an AI-powered first-notice-of-loss (FNOL) triage and claim-handling system from a leading vendor (let's call them Claimtech). The pilot covered 18% of auto claims volume in three states. The IC is deciding whether to expand to 75% of national auto claims volume (requiring $84M in additional vendor fees + $40M in internal integration costs).\n\nResults after 6 months are mixed:\n\n- Cycle time on routine auto claims reduced 38% (target: 30%)\n- Straight-through processing rate: 54% (target: 60%)\n- Loss adjustment expense per claim: down 19% (target: 25%)\n- Customer NPS: -3 points vs control (concerning)\n- Claim accuracy/leakage: +$47 per claim on average (regression)\n- Complex claim escalation rate: 12% higher than expected\n\nThe pilot team argues that further optimization will close gaps on NPS and accuracy. Skeptics in claims operations argue the system is already hitting a ceiling on complex claims and expanding would lock in the leakage problem at scale. The CFO is particularly worried about the loss leakage regression: $47 per claim × ~1.2M claims nationally is ~$56M annual loss cost increase, which overwhelms the LAE savings.\n\nYou need to recommend: expand, expand selectively, extend pilot, or kill. The CEO has a strong prior that 'AI is the future' and has publicly committed to claims automation at the most recent investor day. Your recommendation will be read by the COO, CFO, and CEO before going to IC.",
+  "materials": [
+    {
+      "label": "Pilot Performance Dashboard: All KPIs, 6-Month Detail",
+      "url": "https://internal.insurer.com/claims-ai/pilot-performance"
+    },
+    {
+      "label": "Claim Leakage Deep Dive: Root Cause Analysis of $47/Claim Gap",
+      "url": "https://internal.insurer.com/claims-ai/leakage-rca"
+    },
+    {
+      "label": "Customer NPS Verbatim Responses (n=3,800)",
+      "url": "https://internal.insurer.com/claims-ai/nps-verbatims"
+    },
+    {
+      "label": "Vendor Roadmap: Claimtech 12-Month Product Improvements",
+      "url": "https://internal.insurer.com/claims-ai/vendor-roadmap"
+    },
+    {
+      "label": "Claims Operations Capacity Plan: With and Without AI Expansion",
+      "url": "https://internal.insurer.com/claims-ai/ops-capacity-scenarios"
+    },
+    {
+      "label": "Regulatory Landscape: State AI Use Disclosure Requirements",
+      "url": "https://internal.insurer.com/regulatory/ai-claims-disclosure"
+    },
+    {
+      "label": "Competitor Moves: Progressive, Allstate, State Farm AI Claims Initiatives",
+      "url": "https://internal.insurer.com/competitive/ai-claims-landscape"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Expand nationally",
+          "Expand selectively (specify)",
+          "Extend pilot 6 more months",
+          "Kill and reassess"
+        ],
+        "required": true
+      },
+      {
+        "key": "economic_case",
+        "label": "Full economic case: LAE savings vs loss leakage vs implementation, 3-year NPV",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "leakage_truth",
+        "label": "Is the $47/claim leakage fixable, or structural to current-gen AI?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "selective_scope",
+        "label": "If expanding selectively, which claim types and why specifically",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "nps_treatment",
+        "label": "How you handle the customer experience regression",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_message",
+        "label": "How you recommend this to a CEO publicly committed to automation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "vendor_negotiation",
+        "label": "Contract terms to demand in expanded deal (outcome-based pricing, etc.)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "kill_criteria",
+        "label": "If you proceed, specific 6-month checkpoints that would pause expansion",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Economic case correctly weighs loss cost against LAE cost: these are not equivalent dollars",
+    "Takes a real position on whether leakage is fixable, with evidence from RCA",
+    "Selective expansion (if recommended) names claim segments with data support",
+    "NPS treatment goes beyond 'we'll improve UX', engages with what's actually driving dissatisfaction",
+    "CEO message demonstrates maturity: how to deliver unwelcome recommendations up",
+    "Vendor negotiation shows sophistication about outcome-based and gainshare pricing",
+    "Kill criteria are operationally meaningful",
+    "Avoids both AI-skepticism theater and AI-hype acceptance; judges on evidence"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "Distressed Equity Crossover: WBD-Style Credit-to-Equity Trade",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a PM at a $3B credit-focused fund with equity flex. You're evaluating a classic crossover opportunity on a hypothetical but realistic media conglomerate similar to Warner Bros Discovery (call it 'WBDX'). WBDX's unsecured bonds trade at 58 cents on the dollar, equity trades at $7.50 (down 70% from $25), enterprise value is $62B with $38B in debt, and EBITDA guidance has been cut three times in the last 18 months.\n\nThe analysis:\n\n- **Debt perspective**: Bonds at 58c imply a 14% YTM. Covenant structure allows leakage via asset sales. Next major maturity wall is 2028 ($4.8B). Ratings are high-yield but one notch from fallen angel.\n\n- **Equity perspective**: At $7.50, market cap is $19B vs $62B EV. Equity is trading below consensus NAV of asset-based sum-of-parts ($14-18/share). Market is pricing perpetual underperformance vs intrinsic asset value.\n\n- **Operational context**: Streaming business has scaled to profitability but linear cable is collapsing (20%+ YoY ad revenue decline). DC and HBO IP have produced hits and misses. Management credibility is damaged.\n\n- **Strategic optionality**: Potential spin of cable networks into dedicated MLP or separation of streaming/studio from traditional. Or a strategic acquirer (Comcast, Apple, Amazon) could emerge.\n\nThe crossover setup:\n\n1. **Credit long**: Bonds at 58c with collateral cushion and asset sale optionality\n2. **Equity long**: Torched common with high operational leverage and potential catalyst\n3. **Pair trade**: Long bonds, short equity (if credit recovers but equity has further to fall)\n4. **Cap structure arbitrage**: Long bonds, short convert (if converts are mispriced vs straight debt)\n\nYour deliverable is a trade recommendation with specific position sizing, catalyst analysis, and downside framework. The CIO has asked for a trade that can deliver 20%+ returns if the thesis plays out, not a coupon clip.",
+  "materials": [
+    {
+      "label": "WBDX Capital Structure: Full Debt Stack, Maturity Wall, Covenants",
+      "url": "https://internal.fund.com/research/wbdx-cap-structure"
+    },
+    {
+      "label": "Business Unit Sum-of-Parts Valuation: Studios, Streaming, Linear, IP",
+      "url": "https://internal.fund.com/research/wbdx-sotp"
+    },
+    {
+      "label": "Streaming Competitive Analysis: Netflix, Disney+, Paramount+",
+      "url": "https://internal.fund.com/research/streaming-landscape"
+    },
+    {
+      "label": "Linear Cable Deterioration Analysis and Runway",
+      "url": "https://internal.fund.com/research/linear-cable-analysis"
+    },
+    {
+      "label": "M&A and Strategic Optionality: Potential Acquirer Analysis",
+      "url": "https://internal.fund.com/research/wbdx-ma-optionality"
+    },
+    {
+      "label": "Historical Credit/Equity Crossover Trade Cases: Dish, Sprint, iHeart",
+      "url": "https://internal.fund.com/research/crossover-cases"
+    },
+    {
+      "label": "Current Debt and Equity Technical Setup: Flow, Holders, Short Interest",
+      "url": "https://internal.fund.com/trading/wbdx-technical"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "trade_recommendation",
+        "label": "Trade Recommendation",
+        "type": "enum",
+        "options": [
+          "Credit long only",
+          "Equity long only",
+          "Credit long + equity short pair",
+          "Capital structure arbitrage",
+          "Pass"
+        ],
+        "required": true
+      },
+      {
+        "key": "position_sizing",
+        "label": "Specific sizing, hedges, and gross/net exposure",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "thesis",
+        "label": "Primary thesis with specific economics at expected outcomes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "catalyst_map",
+        "label": "Catalyst map with probability and timing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "credit_analysis",
+        "label": "Credit analysis: recovery scenarios, covenant protections, cushion",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "equity_analysis",
+        "label": "Equity analysis: SOTP, catalyst optionality, downside to zero",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "management_team",
+        "label": "Management assessment and turnaround credibility",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "strategic_scenarios",
+        "label": "Strategic scenarios: separation, acquisition, status quo",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_plan",
+        "label": "Exit plan: when to cover, when to size up, when to cut",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_breaks_it",
+        "label": "Top 3 things that break the trade and observable indicators",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Trade structure shows credit-equity crossover sophistication, not just long/short",
+    "Position sizing accounts for borrow, basis risk, and correlation",
+    "Thesis is specific and mechanical about outcomes",
+    "Catalyst map has real probabilities and timing, not wishes",
+    "Credit analysis engages with recovery waterfall and asset sale mechanics",
+    "Equity analysis shows SOTP discipline, not just 'market too pessimistic'",
+    "Management assessment is direct without being ad hominem",
+    "Strategic scenarios are distinct and produce different P&L",
+    "Exit plan is trigger-based, not discretionary",
+    "What-breaks-it section identifies specific falsifiers"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Venture Capital: Evaluating a Humanoid Robotics Series B",
+  "type": "strategy",
+  "domain": "venture_capital",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a principal at a $2.1B early-stage fund. A humanoid robotics company is raising a $180M Series B at $1.4B post-money. You led the Series A at $160M post 20 months ago. The company's progress: they've moved from teleoperated demonstrations to supervised autonomous operation in 2 pilot customer warehouses, are shipping hardware at ~8 units/month, and have LOIs for ~240 units over 18 months at an ASP of $120K/unit.\n\nThe round is competitive. Three tier-1 crossover investors are engaged. Your firm can either double down with a $60M follow-on (lead the round), take pro-rata (~$18M, still significant), or harvest (let pro-rata drop, effectively scale down exposure).\n\nThe thesis is compelling on paper: (1) labor shortages in warehousing are structural, (2) unit economics at scale (100K+ units) are attractive, (3) the team is elite technically, (4) early autonomy milestones are real.\n\nThe thesis is also terrifying on paper: (1) Figure, Apptronik, 1X, Sanctuary, Unitree and Tesla (Optimus) are all in the field with significant capital, (2) path from 'works in 2 warehouses' to 'works in 1000 warehouses' involves reliability improvements that could take 3-5 years, (3) current gross margins are -40% given fabrication costs, and unit economics positive case assumes Chinese component supply that's increasingly fraught, (4) the $1.4B valuation implicitly assumes a massive outcome, maybe 10x from here in 3-4 years to support target returns.\n\nYour MD has asked you to recommend bid strategy. You have more information than outside investors given your A stake, which both informs your case and biases it. Your deliverable is a recommendation with an explicit address of three questions: (a) is humanoid robotics actually going to be a large market within 5 years, (b) is this specific company differentiated enough to win disproportionate share, (c) is the $1.4B valuation rational in a world where Figure is raising at $39B.",
+  "materials": [
+    {
+      "label": "Portfolio Company Data Room: Financials, Unit Economics, Hardware BOM",
+      "url": "https://dataroom.robotics-co.com/series-b-2026"
+    },
+    {
+      "label": "Pilot Customer Performance Data: 2 Warehouse Deployments",
+      "url": "https://internal.fund.com/portfolio/robotics-pilot-data"
+    },
+    {
+      "label": "Humanoid Robotics Landscape: Technical Benchmarking 8 Companies",
+      "url": "https://internal.fund.com/research/humanoid-robotics-landscape"
+    },
+    {
+      "label": "Warehouse Automation Market: Demand, Labor Replacement Rates, Adoption Curves",
+      "url": "https://internal.fund.com/research/warehouse-automation-market"
+    },
+    {
+      "label": "Component Supply Chain Analysis: Actuators, Sensors, Compute",
+      "url": "https://internal.fund.com/research/humanoid-supply-chain"
+    },
+    {
+      "label": "Competitor Valuation Analysis: Figure, 1X, Apptronik Raises",
+      "url": "https://internal.fund.com/research/humanoid-competitor-valuations"
+    },
+    {
+      "label": "Fund Portfolio Concentration Analysis: Robotics Exposure Overall",
+      "url": "https://internal.fund.com/portfolio/sector-concentration"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "bid_strategy",
+        "label": "Bid Strategy",
+        "type": "enum",
+        "options": [
+          "Lead with $60M",
+          "Co-lead with smaller commit",
+          "Pro-rata $18M",
+          "Below pro-rata (harvest)"
+        ],
+        "required": true
+      },
+      {
+        "key": "market_size_view",
+        "label": "Honest view: will humanoid robotics be a material market in 5 years?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "company_differentiation",
+        "label": "Why this company specifically wins vs Figure, 1X, etc.",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "valuation_justification",
+        "label": "Justification for $1.4B post, with clear-eyed outcome math",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "unit_economics_path",
+        "label": "Path from -40% GM to positive GM with specific cost levers",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "supply_chain_risk",
+        "label": "China component exposure and mitigation reality",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "portfolio_fit",
+        "label": "Fund concentration implications and portfolio construction fit",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "moic_trajectory",
+        "label": "Target MOIC with scenario-weighted outcomes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "bias_check",
+        "label": "How you check your own bias given existing A-round position",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_pattern",
+        "label": "What you'd see in next 24 months if this is going wrong",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Takes a clear position on whether humanoid robotics is real or hype cycle",
+    "Company differentiation goes beyond 'great team', names specific technical advantages",
+    "Valuation justification shows rigor on implied future outcomes, not just comps",
+    "Unit economics path is mechanically specific about cost drivers",
+    "Supply chain analysis acknowledges the realistic scenario range on China components",
+    "Portfolio fit discussion shows fund-construction thinking, not just asset-level analysis",
+    "Bias check section demonstrates self-awareness of existing position affecting judgment",
+    "Failure pattern is concrete and observable, not 'if milestones miss'",
+    "Recommendation would withstand contrary pressure from a skeptical IC"
+  ]
+}

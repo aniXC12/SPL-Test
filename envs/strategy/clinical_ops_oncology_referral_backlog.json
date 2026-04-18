@@ -1,0 +1,95 @@
+{
+  "title": "Clinical Operations: Stratify Referral Backlog at a Multi-Site Oncology Practice",
+  "type": "strategy",
+  "domain": "healthcare",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are a consultant placed inside a large multi-site community oncology practice (17 locations, 210 providers, 42,000 active patients across the Southeast US). The practice has a referral backlog crisis: average time from referral-in to first-visit has grown from 9 days to 27 days over 18 months. The CEO has flagged this as the top operational issue. Lost referrals (patients who never schedule or go elsewhere) have doubled to 14% of inbound.\n\nPreliminary analysis points to several contributors, but the leadership is split on root cause and fix:\n\n1. **Capacity constraint**: New patient slots are genuinely scarce, especially in breast, GI, and hematology. Hiring is slow and current providers are at 93% utilization. Adding capacity takes 6-12 months.\n\n2. **Scheduling inefficiency**: New-patient slots are currently distributed evenly across providers regardless of referral-diagnosis match. Better matching could reduce redundant specialist handoffs and improve effective capacity by an estimated 8-12%.\n\n3. **Referral qualification**: ~22% of incoming referrals are clinically inappropriate or duplicative (patient already being seen elsewhere, non-oncologic finding). Front-end triage could redirect these before scheduling.\n\n4. **Insurance authorization lag**: Average prior auth turnaround is 6.5 days, during which slots are held but patient remains unscheduled. Parallel-tracking auth with scheduling could shave 4-5 days.\n\nThe CMO thinks this is fundamentally a capacity problem requiring hiring. The COO thinks it's a process problem solvable in 90 days. The CFO is worried about the revenue impact of lost referrals (estimated at $14M annualized). Your job is to stage an intervention plan, with honest acknowledgment of which fixes are fast vs structural, and what the first 90 days of impact will realistically look like.",
+  "materials": [
+    {
+      "label": "Referral Funnel Data: 18-Month Trend by Subspecialty and Site",
+      "url": "https://internal.advisory.com/oncology-client/referral-funnel"
+    },
+    {
+      "label": "Provider Utilization and New-Patient Slot Analysis",
+      "url": "https://internal.advisory.com/oncology-client/provider-utilization"
+    },
+    {
+      "label": "Lost Referral Root Cause Study (n=1,450 cases)",
+      "url": "https://internal.advisory.com/oncology-client/lost-referral-study"
+    },
+    {
+      "label": "Insurance Auth Turnaround by Payer",
+      "url": "https://internal.advisory.com/oncology-client/prior-auth-analysis"
+    },
+    {
+      "label": "Peer Practice Benchmarks: Time-to-First-Visit at US Oncology, Flatiron Partners",
+      "url": "https://internal.advisory.com/benchmarks/oncology-ttfv"
+    },
+    {
+      "label": "Hiring Pipeline and Provider Market Data",
+      "url": "https://internal.advisory.com/oncology-client/hiring-pipeline"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "root_cause_diagnosis",
+        "label": "Root cause decomposition with % contribution estimates",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ninety_day_plan",
+        "label": "First 90-day intervention plan with owners and metrics",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "six_month_plan",
+        "label": "Structural fixes requiring 3-6 months",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capacity_truth",
+        "label": "Honest assessment: is this primarily a capacity problem?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "revenue_recovery",
+        "label": "Projected revenue recovery by quarter",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "leadership_alignment",
+        "label": "How to address CMO/COO/CFO disagreement directly",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "patient_impact",
+        "label": "Clinical/patient outcomes impact, not just operational KPIs",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "change_management",
+        "label": "What could kill this plan in execution (people, not process)",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Root cause analysis attributes real % contributions to each factor rather than listing them equally",
+    "90-day plan is executable by current team, not dependent on unsecured hires",
+    "Distinguishes clearly between quick wins and structural fixes",
+    "Revenue recovery math ties to specific referrals preserved, not hand-waved",
+    "Takes a position on the CMO/COO disagreement with evidence",
+    "Patient impact section shows understanding that this is healthcare, not a widget factory",
+    "Change management section names specific people-risks (physician resistance, scheduler turnover)"
+  ]
+}

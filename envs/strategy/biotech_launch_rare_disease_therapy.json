@@ -1,0 +1,106 @@
+{
+  "title": "Biotech Commercial Launch Strategy: First-in-Class Rare Disease Therapy",
+  "type": "strategy",
+  "domain": "biotech",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the Head of Commercial Strategy at a biotech preparing to launch a first-in-class gene therapy for a rare pediatric neuromuscular disease. FDA approval is expected in 10 weeks. The therapy is a one-time treatment with list price expected at $3.4M per patient. Patient population is small (~1,400 diagnosed in US, estimated 1,800-2,000 including undiagnosed).\n\nCommercial launch decisions need to be finalized:\n\n1. **Pricing and access strategy**: $3.4M is below gene therapy peer precedents ($3.5-4.25M) but above levels the ICER framework suggested as cost-effective ($2.6-3.0M). Supports patient access but attracts payor pushback. Outcomes-based contracts are offered but require capability we don't fully have yet.\n\n2. **Distribution model**: Decide between specialty pharmacy network (broader access, less control) vs limited distribution through 5-7 Centers of Excellence (better outcomes, slower ramp).\n\n3. **Field force sizing**: Current proposal is 14 MSLs + 8 sales reps. Some advisors argue for a tighter 6 MSL / 4 rep model given small patient population; others argue for broader reach to support patient finding given known underdiagnosis.\n\n4. **Payor strategy**: Mix of commercial (45% of patients), Medicaid (40%), TRICARE and other (15%). Medicaid dynamics vary wildly by state; CA and NY have established pathways, but 17 states have no precedent for gene therapy coverage at this scale.\n\n5. **Patient identification**: 40-50% of patient population is believed undiagnosed. Launch success depends on newborn screening adoption, which is state-by-state and slow.\n\nThe CEO wants to establish this launch as a playbook for future rare disease assets. The CFO wants to hit $140M revenue in Year 1. Some of these goals are in tension. Your deliverable is a launch strategy with explicit tradeoffs and a set of principles that could transfer to future assets.",
+  "materials": [
+    {
+      "label": "Disease Epidemiology and Patient Identification Analysis",
+      "url": "https://internal.biotech.com/commercial/disease-epi-analysis"
+    },
+    {
+      "label": "Payor Landscape: Commercial, Medicaid by State, TRICARE Engagement",
+      "url": "https://internal.biotech.com/commercial/payor-landscape-state"
+    },
+    {
+      "label": "Competitor Launch Precedents: Zolgensma, Casgevy, Elevidys Playbooks",
+      "url": "https://internal.biotech.com/commercial/peer-launch-analysis"
+    },
+    {
+      "label": "ICER Review and Response Draft",
+      "url": "https://internal.biotech.com/hecon/icer-review-response"
+    },
+    {
+      "label": "HCP Landscape: Centers of Excellence Map and Treatment Capacity",
+      "url": "https://internal.biotech.com/commercial/hcp-landscape"
+    },
+    {
+      "label": "Outcomes-Based Contract Architecture Options (3 Proposals)",
+      "url": "https://internal.biotech.com/market-access/obc-proposals"
+    },
+    {
+      "label": "Newborn Screening Policy: State-Level Adoption Timeline",
+      "url": "https://internal.biotech.com/policy/newborn-screening-map"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "pricing_decision",
+        "label": "Final pricing recommendation with justification",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "distribution_model",
+        "label": "Distribution model with specific COE selection or SP rationale",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "field_force_design",
+        "label": "Field force sizing with territory design and call plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "payor_playbook",
+        "label": "Payor playbook: commercial, Medicaid priority states, TRICARE",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "outcomes_based_contracting",
+        "label": "Stance on outcomes-based contracts: offered, mandated, avoided",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "patient_identification",
+        "label": "Patient identification strategy including NBS advocacy and diagnostic support",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "revenue_forecast",
+        "label": "Y1 revenue build with patient uptake curve and ASP assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "goal_tension",
+        "label": "How you resolve Y1 $140M target vs long-term franchise building",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "playbook_principles",
+        "label": "Transferable principles for future rare disease launches",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Pricing justification engages with ICER realistically, not dismissively",
+    "Distribution recommendation shows understanding of clinical logistics, not just commercial access",
+    "Field force sizing is backed by patient density math and call plan feasibility",
+    "Payor playbook is specific by channel and state, not generic",
+    "Stance on OBCs reflects operational capability honestly, not marketing theater",
+    "Revenue forecast shows sensible uptake curve reflecting gene therapy precedents",
+    "Explicitly addresses the tension between Y1 revenue and franchise building rather than pretending both are achievable simultaneously",
+    "Playbook principles are actually transferable, not platitudes"
+  ]
+}

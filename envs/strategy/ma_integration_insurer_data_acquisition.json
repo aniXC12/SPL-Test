@@ -1,0 +1,120 @@
+{
+  "title": "M&A Integration: Integrating an Acquired Data Company into a Public Insurer's Core Operations",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the VP of Integration at a top-20 US P&C insurer that just closed a $1.4B acquisition of a leading telematics and connected-home data company (~$180M revenue, ~500 employees, previously VC-backed). The deal rationale: the acquired company's driving behavior data and home sensor data can meaningfully improve the insurer's underwriting accuracy and drive a 2-3 point loss ratio improvement over 3 years. Secondary thesis: the acquired company can continue serving OEMs and other insurers as an independent B2B arm.\n\nIntegration is genuinely hard. The acquired company has:\n\n- Radically different culture (Silicon Valley engineering-first) than the insurer (Midwestern, actuarial, process-driven)\n- Compensation structures 30-40% above the insurer's and heavy on equity that now needs to be unwound\n- Tech stack (AWS, modern data platform) that doesn't speak to the insurer's legacy systems (on-prem, mainframe in parts)\n- Revenue concentration: 35% of their revenue is from automakers (Toyota, Ford, Hyundai) who are also potential customers of the insurer's competitors\n\nKey integration tensions:\n\n1. **Data access vs independence**: The insurer needs deep data access for underwriting. The acquired company's existing customers will leave if data is perceived as flowing to a competitor. How do you structure Chinese walls that are real, not cosmetic?\n\n2. **Talent retention**: 60% of the acquired company's engineering team is considered critical. Retention packages can't match what they'd earn at AI startups. Culture mismatch is a daily friction.\n\n3. **Go-to-market cannibalization**: If the acquired company stays independent on sales, they'll compete with the insurer's own direct sales in some segments. If they're consolidated, the B2B thesis dies.\n\n4. **Technology integration pace**: Full tech integration would take 3-4 years. Underwriting wants data now. How much integration is enough to get the loss ratio benefit without destroying the independent business?\n\nYour deliverable is an integration plan with a 3-year trajectory. The board has set specific targets: $30M integration cost run-rate in Year 1, full thesis benefit ($120M annual EBITDA uplift) by Year 3, <20% critical talent attrition. The acquired company's CEO reports to your insurer's CEO and is skeptical of integration timelines.",
+  "materials": [
+    {
+      "label": "Deal IC Memo and Synergy Detail",
+      "url": "https://internal.insurer.com/ma/deal-memo-synergies"
+    },
+    {
+      "label": "Acquired Company Financials, Customer Concentration, Contract Terms",
+      "url": "https://internal.insurer.com/ma/target-detail"
+    },
+    {
+      "label": "Culture Assessment: Both Sides, Gaps, Integration Risk Hotspots",
+      "url": "https://internal.insurer.com/ma/culture-assessment"
+    },
+    {
+      "label": "Tech Stack Integration Analysis: Data Flows, Security, Timing",
+      "url": "https://internal.insurer.com/ma/tech-integration-analysis"
+    },
+    {
+      "label": "Talent Retention Analysis: Critical Roles, Comp Gaps, Flight Risk",
+      "url": "https://internal.insurer.com/ma/talent-analysis"
+    },
+    {
+      "label": "OEM Customer Sentiment: Risk of Flight Post-Deal",
+      "url": "https://internal.insurer.com/ma/oem-customer-sentiment"
+    },
+    {
+      "label": "Comparable Integrations: Progressive-Snapshot, Metromile-Lemonade, Roost-Assurant",
+      "url": "https://internal.insurer.com/ma/integration-precedents"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "integration_model",
+        "label": "Integration Model",
+        "type": "enum",
+        "options": [
+          "Full integration",
+          "Hold separate with data access agreement",
+          "Phased integration over 3 years",
+          "Hybrid with permanent separation of B2B arm"
+        ],
+        "required": true
+      },
+      {
+        "key": "data_architecture",
+        "label": "Data architecture: Chinese walls, access controls, OEM protection",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "retention_plan",
+        "label": "Critical talent retention plan with specific roles and packages",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "gtm_decision",
+        "label": "Go-to-market: consolidated, separate, or hybrid by segment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "tech_integration_pace",
+        "label": "Tech integration roadmap with underwriting data access milestones",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "culture_plan",
+        "label": "Culture integration plan that's realistic, not a culture deck",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "synergy_bridge",
+        "label": "Synergy bridge: $0 to $120M annual EBITDA by Year 3, quarterly",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "oem_strategy",
+        "label": "Strategy to retain OEM customers despite competitive implications",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_relationship",
+        "label": "How you work with acquired CEO who's skeptical of integration",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_early_warnings",
+        "label": "Specific early warning indicators that integration is failing",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Integration model reflects realistic tradeoffs between data access and customer trust",
+    "Data architecture goes beyond legal Chinese walls to operational separation",
+    "Retention plan addresses comp gap without promising parity with AI startups",
+    "GTM decision is concrete about channel conflict, not a punt to 'figure it out'",
+    "Tech integration paces data access thoughtfully against full integration timeline",
+    "Culture plan is specific actions not aspirational statements",
+    "Synergy bridge is mechanically broken down, not a straight-line ramp",
+    "OEM strategy shows understanding of automotive industry relationship dynamics",
+    "Acquired CEO relationship approach is mature and realistic",
+    "Early warning indicators are specific numbers with specific triggers"
+  ]
+}

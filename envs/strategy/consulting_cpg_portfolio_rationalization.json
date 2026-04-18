@@ -1,0 +1,113 @@
+{
+  "title": "Consulting: CPG Portfolio Rationalization at a Struggling Food Conglomerate",
+  "type": "strategy",
+  "domain": "consulting",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are leading a case team for a $14B publicly-traded food conglomerate (center-of-plate and snacks categories, 45 brands across 8 operating divisions). The company has underperformed peers for 5 years: operating margin is 14.2% vs peer median of 18.5%, revenue growth is 0-2% vs peer median of 3-5%, and stock has lagged the consumer staples ETF by 28% over 3 years. A new CEO was installed 9 months ago and has commissioned a comprehensive portfolio review.\n\nYour team's analysis of the 45 brands reveals:\n\n- 6 brands ('Power Brands', $6.8B revenue, 48% of total) have strong market positions, above-peer margins, growing at 3-4%\n- 12 brands ('Steady Brands', $3.8B revenue) are category-competitive, generating 15-18% margins, flat to slightly growing\n- 18 brands ('Subscale Brands', $2.6B revenue) are smaller positions in fragmented categories, margin ranges 8-16%, declining or flat\n- 9 brands ('Orphan Brands', $0.8B revenue) have limited strategic rationale: 4-6% margins, declining, management attention minimal\n\nFour structural options are on the table:\n\n1. **Divest Orphan Brands only**: Clean up the tail, expected proceeds ~$1.2B, use for buyback or Power Brand M&A\n\n2. **Divest Orphan + Subscale**: Broader cleanup, proceeds ~$4.5-5.5B, materially smaller company but higher-quality mix\n\n3. **Strategic separation**: Split into two public companies: Center-of-Plate Co (traditional, declining, cash-flow) and Snacks Co (growth, premium multiple). Complex but potential for meaningful valuation unlock\n\n4. **Hold and operate better**: Accept current portfolio, drive operational turnaround via pricing, efficiency, innovation. Lower risk, slower results\n\nThe CEO's inclination is option 3 (separation) based on peer precedents (Kraft Heinz, Conagra, J&J/Kenvue). The CFO prefers option 2 (divest broad cleanup). The board is split. Your deliverable is a recommendation with honest acknowledgment of execution complexity and valuation uplift math.\n\nComplication: the company's history of separations is terrible. The last major divestiture (2019) underperformed meaningfully, and the board is gun-shy. You need to address that reality rather than repeating it.",
+  "materials": [
+    {
+      "label": "Portfolio Brand Analysis: 45 Brands Across All Financial Dimensions",
+      "url": "https://internal.consulting.com/cpg-client/brand-analysis"
+    },
+    {
+      "label": "Peer Separation Case Studies: Kraft Heinz, Kellogg Split, J&J/Kenvue Outcomes",
+      "url": "https://internal.consulting.com/research/cpg-separations"
+    },
+    {
+      "label": "Divestiture Market Analysis: Strategic and PE Appetite for Categories",
+      "url": "https://internal.consulting.com/corporate-dev/divestiture-market"
+    },
+    {
+      "label": "Client's 2019 Divestiture Post-Mortem",
+      "url": "https://internal.consulting.com/cpg-client/2019-divestiture-pm"
+    },
+    {
+      "label": "Valuation Analysis: SOTP, Trading Multiples, Control Premium",
+      "url": "https://internal.consulting.com/cpg-client/sotp-valuation"
+    },
+    {
+      "label": "Operational Improvement Potential: Margin Benchmarking",
+      "url": "https://internal.consulting.com/cpg-client/margin-opportunity"
+    },
+    {
+      "label": "Board Discussion Materials: Prior Portfolio Reviews",
+      "url": "https://internal.consulting.com/cpg-client/board-history"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Portfolio Strategy Recommendation",
+        "type": "enum",
+        "options": [
+          "Divest Orphans only",
+          "Divest Orphans + Subscale",
+          "Strategic separation (two public cos)",
+          "Hold and operate better",
+          "Phased combination"
+        ],
+        "required": true
+      },
+      {
+        "key": "valuation_uplift",
+        "label": "SOTP valuation uplift with realistic execution assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "divestiture_sequencing",
+        "label": "Specific brand divestitures in sequence with likely buyers and prices",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "separation_feasibility",
+        "label": "If separation, operational and tax feasibility analysis",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "operational_improvements",
+        "label": "Operational improvements needed regardless of structural choice",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "past_failure_lesson",
+        "label": "Lessons from 2019 divestiture failure and how they shape this plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_alignment",
+        "label": "How you bring CEO, CFO, and split board into alignment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "three_year_trajectory",
+        "label": "3-year stock/financial trajectory under recommended vs alternative paths",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "execution_risks",
+        "label": "Top execution risks specific to chosen path",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Recommendation engages with valuation math rigorously, not directionally",
+    "Divestiture sequencing is specific about likely buyers and realistic pricing",
+    "Separation feasibility addresses tax structure, shared services, brand overlap",
+    "Operational improvements required section prevents 'structure solves all' thinking",
+    "Past failure section integrates lessons rather than acknowledging them as boilerplate",
+    "Board alignment strategy reflects real political dynamics, not 'build consensus'",
+    "3-year trajectory has defensible assumptions on peer multiples and execution",
+    "Execution risks are path-specific, not generic divestiture risks"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Public Equity: Evaluating the Palantir Premium After a 40% Drawdown",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 240,
+  "brief": "You are a senior analyst at a large-cap tech-focused mutual fund. Palantir (PLTR) has drawn down 40% over the past 3 months after a long run that took the stock from $20 to $150 and back to $90. Valuation remains rich: ~55x forward revenue, ~140x forward earnings. Commercial revenue growth has decelerated from 54% YoY to 33%, while government growth has reaccelerated to 40%+ driven by DoD AI adoption and the new OT (Other Transaction) authority contracts.\n\nThe PM is asking for a view on whether this drawdown is a buying opportunity or the beginning of a multiple re-rating that goes much further. Three bear arguments deserve serious treatment:\n\n1. **Commercial deceleration is the real story**: The US commercial business grew 71% a year ago, 54% two quarters ago, 33% now. Unit-economics in commercial are weaker than government. If the AIP moat is being commoditized by OpenAI Enterprise and Databricks Agents, the whole re-rating thesis breaks.\n\n2. **Government revenue is lumpy, not linear**: DoD/IC wins reflect the current administration's posture. Concentration risk is real (top 5 contracts = 22% of revenue). Budget continuing resolutions could delay material recognition.\n\n3. **Stock-based compensation is masking margin reality**: GAAP operating margin is ~12% but excludes SBC at ~22% of revenue. Real free cash flow margins are closer to 30%, but the dilution story is a material overhang.\n\nCounter-arguments: (1) Rule-of-40 performance remains strong, (2) AIP is showing real customer outcomes in case studies that competitors aren't matching, (3) DoD AI adoption is a 5-10 year tailwind that's barely begun.\n\nYour PM wants a clear call: Buy, Hold, or Sell with specific position sizing vs benchmark (benchmark weight: 0.8%). The fund's investment committee is skeptical of any tech position trading above 20x sales.",
+  "materials": [
+    {
+      "label": "PLTR Q4 2025 Earnings Transcript and Letter to Shareholders",
+      "url": "https://investors.palantir.com/financial-info/q4-2025"
+    },
+    {
+      "label": "Commercial vs Government Segment Deep Dive: Internal Research",
+      "url": "https://internal.fund.com/research/pltr-segment-analysis"
+    },
+    {
+      "label": "AIP Customer Case Study Analysis: Real Outcomes vs Marketing",
+      "url": "https://internal.fund.com/research/aip-customer-validation"
+    },
+    {
+      "label": "Competitive Intel: OpenAI Enterprise, Databricks Mosaic AI, Snowflake Cortex",
+      "url": "https://internal.fund.com/research/ai-enterprise-landscape"
+    },
+    {
+      "label": "SBC Analysis: Dilution History, Forward Projection, Peer Comparison",
+      "url": "https://internal.fund.com/research/pltr-sbc-analysis"
+    },
+    {
+      "label": "DoD AI Budget Tracker and OT Authority Contract Pipeline",
+      "url": "https://internal.fund.com/research/dod-ai-spending"
+    },
+    {
+      "label": "Sell-Side Divergence: Wedbush Bull vs Jefferies Bear",
+      "url": "https://internal.fund.com/sellside/pltr-divergent-views"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "rating",
+        "label": "Rating",
+        "type": "enum",
+        "options": [
+          "Buy - overweight vs benchmark",
+          "Buy - benchmark weight",
+          "Hold",
+          "Sell - underweight",
+          "Sell - zero weight"
+        ],
+        "required": true
+      },
+      {
+        "key": "position_size",
+        "label": "Specific active weight vs benchmark (bps)",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "price_target_range",
+        "label": "Bull / Base / Bear price targets with probability weights",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "commercial_growth_view",
+        "label": "Take: is commercial deceleration cyclical or structural?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "aip_moat_analysis",
+        "label": "Is AIP defensible against OpenAI Enterprise and Databricks?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "government_durability",
+        "label": "Sustainability of government growth: lumpy vs durable",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sbc_treatment",
+        "label": "How you value the company accounting for SBC and dilution",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "valuation_framework",
+        "label": "Justified multiple: what would make 55x forward revenue defensible",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "asymmetry_analysis",
+        "label": "Risk/reward: specific upside vs downside from here",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ic_pushback",
+        "label": "Response to 20x-sales hard rule from committee",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Takes a clear call with position sizing, not a wishy-washy 'attractive but expensive'",
+    "Commercial deceleration analysis distinguishes mix effects, sales motion changes, and competitive pressure",
+    "AIP moat assessment engages with specific competitive offerings, not just 'AI is crowded'",
+    "SBC treatment reflects proper finance: doesn't claim it's 'non-cash' but also doesn't ignore FCF reality",
+    "Valuation framework shows what would have to be true for the multiple to rate, not just DCF output",
+    "Asymmetry analysis quantifies upside/downside, doesn't just assert risk/reward",
+    "IC pushback response shows sophistication: hard rules often miss context but rule-breaking needs justification",
+    "Demonstrates investor maturity: willing to disagree with consensus in either direction with evidence"
+  ]
+}

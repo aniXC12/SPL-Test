@@ -1,0 +1,108 @@
+{
+  "title": "Enterprise SaaS: Usage-Based Pricing Transition at a $220M ARR Platform",
+  "type": "strategy",
+  "domain": "enterprise_saas",
+  "difficulty": "L5",
+  "estimated_time": 240,
+  "brief": "You are the Chief Revenue Officer at a vertical SaaS company ($220M ARR, 3,400 customers, observability and monitoring for logistics operators). Your company has been per-seat since founding. Competitors are migrating to hybrid per-seat + consumption pricing, and your largest enterprise customers are pressuring you on unit economics: 'we pay for 2,200 seats but most are monitoring a dashboard once a week; we'd rather pay for actual data ingested.' Conversely, your cheapest plan has customers running enormous data volumes and paying very little.\n\nYour CEO is sold on the need to evolve pricing but is cautious about execution. The board has watched Datadog and Snowflake scale successfully on consumption; they've also watched companies like SumoLogic and multiple Series C startups suffer through ugly pricing transitions that crushed NRR and slowed new logos for 2-4 quarters. Your transition plan needs to avoid becoming a cautionary tale.\n\nKey decisions:\n\n1. **Model design**: Pure consumption? Hybrid per-seat + consumption? Tiered thresholds? Committed-use discounts?\n\n2. **Grandfather strategy**: Force all existing customers onto new model at renewal, offer choice, or grandfather forever on current plans?\n\n3. **Pricing levels**: Initial consumption rates must balance unit economics and customer reaction. Too low and you cannibalize revenue; too high and you create sticker shock.\n\n4. **Sales motion changes**: Your account executives are conditioned on per-seat deal mechanics. Consumption selling requires different discovery, different negotiation, different comp plans. Enablement and comp redesign are non-trivial.\n\n5. **Rollout timing**: All-at-once creates clean break but concentrated risk. Phased by segment creates complexity but reduces blast radius.\n\nYour deliverable is a pricing transition strategy with specific commercial architecture and a 12-month rollout plan. The CFO wants to see the financial implications modeled quarterly, with honest acknowledgment of likely revenue choppiness during transition.",
+  "materials": [
+    {
+      "label": "Customer Usage and Seat Utilization Analysis: 3,400 Accounts",
+      "url": "https://internal.company.com/analytics/usage-and-seat-analysis"
+    },
+    {
+      "label": "Peer Transition Case Studies: Datadog, SumoLogic, Twilio, Snowflake",
+      "url": "https://internal.company.com/research/pricing-transition-cases"
+    },
+    {
+      "label": "Competitor Current Pricing Model Analysis",
+      "url": "https://internal.company.com/competitive/pricing-landscape"
+    },
+    {
+      "label": "Customer Interviews on Pricing Preferences (50 Accounts)",
+      "url": "https://internal.company.com/research/pricing-interviews"
+    },
+    {
+      "label": "Financial Model: Per-Seat vs Hybrid vs Consumption Scenarios",
+      "url": "https://internal.company.com/finance/pricing-scenarios"
+    },
+    {
+      "label": "Sales Team Readiness Assessment for Consumption Selling",
+      "url": "https://internal.company.com/sales/consumption-readiness"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "pricing_model",
+        "label": "Recommended Pricing Model",
+        "type": "enum",
+        "options": [
+          "Pure consumption",
+          "Hybrid per-seat + consumption",
+          "Tiered consumption with committed-use",
+          "Hybrid with optional consumption add-ons"
+        ],
+        "required": true
+      },
+      {
+        "key": "pricing_architecture",
+        "label": "Detailed pricing architecture with specific units and rates",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "grandfather_policy",
+        "label": "Grandfather policy and migration incentive design",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "twelve_month_rollout",
+        "label": "12-month rollout plan with segment-level sequencing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "financial_trajectory",
+        "label": "Quarterly revenue and NRR trajectory through transition",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sales_transformation",
+        "label": "Sales enablement and comp plan changes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_communication",
+        "label": "Customer communication strategy for different segments",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_mitigation",
+        "label": "Top 3 risks and specific mitigations",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ic_metrics",
+        "label": "Investor-facing metrics evolution (ARR, NRR, unit economics disclosure)",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Pricing architecture is concrete with real unit rates, not a framework",
+    "Grandfather policy balances customer relationship with revenue discipline",
+    "12-month plan is segment-specific and realistic about rollout complexity",
+    "Financial trajectory shows honest choppiness, not a clean ramp",
+    "Sales transformation addresses comp plan realities, not just training",
+    "Customer communication differentiates segments appropriately",
+    "Risk mitigation addresses peer failure modes specifically",
+    "IC metrics evolution shows thoughtfulness about analyst narrative during transition"
+  ]
+}

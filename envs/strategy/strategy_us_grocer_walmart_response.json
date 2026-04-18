@@ -1,0 +1,101 @@
+{
+  "title": "Strategy Case: US Grocer's Response to Walmart + Instacart Encroachment",
+  "type": "strategy",
+  "domain": "consulting",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are leading a case team at a top-tier strategy consultancy. The client is the CEO of a top-10 US regional grocery chain (430 stores, $14B revenue, strong in Mid-Atlantic and Southeast, private/family-owned). Comp sales have been flat to -2% for six consecutive quarters. Walmart has accelerated remodels in 60% of the client's overlapping trade areas, and Instacart's partnership with Aldi and Costco is eating share in the high-income customer segment the client has historically dominated.\n\nThe CEO has asked for a strategic response in 5 weeks. Board members are divided. One faction wants to invest aggressively in private label (currently 19% penetration vs 28% at peers) and price reinvestment. Another wants to double down on prepared foods and fresh as a differentiator. A third argues the real answer is accepting a smaller footprint, closing 40-60 weakest stores, and using the capital for a meaningful e-commerce build.\n\nYou cannot recommend all three. Resources are finite. The client can fund roughly $400M in incremental strategic investment over three years without going to external capital (which the family will not accept). Your team has store-level P&L, customer segmentation data from their loyalty program (8M members), competitive pricing intelligence, and three weeks of customer interviews.\n\nThe work product is a recommendation with a clear sequencing of investments and a defense against the two strategies you're not choosing. The CEO is a former CFO who will immediately challenge any number that looks round or rounded.",
+  "materials": [
+    {
+      "label": "Client Store-Level P&L and Trade Area Overlap Analysis",
+      "url": "https://internal.consulting.com/client-alpha/store-pnl"
+    },
+    {
+      "label": "Loyalty Program Customer Segmentation (8M members, RFM analysis)",
+      "url": "https://internal.consulting.com/client-alpha/loyalty-segments"
+    },
+    {
+      "label": "Competitive Pricing Index: Weekly Basket Study vs Walmart, Aldi, Publix",
+      "url": "https://internal.consulting.com/client-alpha/pricing-index"
+    },
+    {
+      "label": "Customer Interviews: 147 Respondents Across 6 Markets",
+      "url": "https://internal.consulting.com/client-alpha/voc-study"
+    },
+    {
+      "label": "Industry Report: US Grocery Share Shifts 2020-2025 (Numerator)",
+      "url": "https://numerator.com/reports/grocery-share-2025"
+    },
+    {
+      "label": "Peer Benchmark: Private Label Economics at Kroger, Ahold Delhaize, HEB",
+      "url": "https://internal.consulting.com/benchmarks/grocery-private-label"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "primary_recommendation",
+        "label": "Primary Strategic Recommendation",
+        "type": "enum",
+        "options": [
+          "Private label + price reinvestment",
+          "Fresh/prepared differentiation",
+          "Footprint rationalization + e-commerce",
+          "Hybrid with explicit sequencing"
+        ],
+        "required": true
+      },
+      {
+        "key": "capital_allocation",
+        "label": "Capital allocation across 3 years ($M by initiative by year)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "expected_impact",
+        "label": "Expected comp sales, margin, and share impact with math",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sequencing_logic",
+        "label": "Why this sequence, and what breaks if you reorder",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "rejected_strategies",
+        "label": "Why you're not pursuing the other two paths (steelman them first)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "execution_risks",
+        "label": "Top 3 execution risks and specific leading indicators to watch",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_objections",
+        "label": "Anticipated objections from each board faction and your responses",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "first_90_days",
+        "label": "First 90-day action plan with owners",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Recommendation is a real choice with real tradeoffs, not a 'do everything' hedge",
+    "Capital allocation adds to $400M and reflects realistic phasing",
+    "Impact math ties to segment-level customer data, not industry averages",
+    "Steelmans the rejected strategies before dismissing them",
+    "Board objection responses are specific to each faction's stated concern",
+    "Acknowledges that private family ownership changes the calculus vs public peers",
+    "First 90-day plan is executable, not aspirational"
+  ]
+}

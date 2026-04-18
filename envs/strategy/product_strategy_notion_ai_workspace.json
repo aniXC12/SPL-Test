@@ -1,0 +1,119 @@
+{
+  "title": "Product Strategy: Notion's Response to AI-Native Workspace Competitors",
+  "type": "strategy",
+  "domain": "product",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are a VP of Product at Notion. Over 24 months, AI-native productivity tools (Glean, Mem, Hebbia, Cursor for knowledge work) have created a new category threat: they're designed around LLM interaction patterns from day one, while Notion's architecture was designed around composable blocks and databases. Notion has shipped AI features (Q&A, writing assistant, automations) but internal NPS among power users shows AI features rated substantially below competitors, even though core product satisfaction remains high.\n\nThe company is at a fork. Three product strategies have internal champions:\n\n1. **Deep AI retrofit**: Rebuild the Notion app from the inside out with AI at the core. Agents, natural language database queries, workspace-wide chat that actually works, memory across work. 12-18 months of heavy investment, risk of disrupting the 85M+ active users. High ceiling.\n\n2. **AI layer on top**: Focus AI investment on specific high-value workflows (meeting notes, project status, knowledge retrieval) and integrate them into existing surfaces. Faster to ship, lower disruption risk, lower ceiling.\n\n3. **Acquire or partner**: Acquire a Glean or a Mem-type company to bolt on AI capabilities. Inorganic path. Cultural integration risk.\n\nInternal tensions: (1) Notion's engineering culture is oriented around craft and consistency; rapid AI iteration feels culturally awkward, (2) Notion's data model is uniquely powerful but also uniquely hard to use for AI applications, (3) the monetization model is per-seat; AI-native tools are moving to hybrid consumption models that might be strategically incompatible, (4) Notion has brand permission for workspace AI but the AI narrative has been getting away from them.\n\nYour deliverable is a product strategy paper for the CPO and CEO covering 18-month direction. Assume resources are finite: you cannot do all three paths simultaneously. The CEO has been vocal that 'Notion wants to be the AI workspace' but the product reality hasn't matched the rhetoric; your strategy needs to close that gap credibly.",
+  "materials": [
+    {
+      "label": "Internal NPS Analysis: AI Features vs Core Product, by User Segment",
+      "url": "https://internal.notion.com/product/ai-nps-analysis"
+    },
+    {
+      "label": "Competitor Teardown: Glean, Mem, Hebbia, Cursor for Knowledge",
+      "url": "https://internal.notion.com/research/ai-workspace-competitors"
+    },
+    {
+      "label": "Power User Research: 40 Interviews on AI Expectations vs Reality",
+      "url": "https://internal.notion.com/research/power-user-ai-study"
+    },
+    {
+      "label": "Notion Data Model Architecture: Strengths and AI Friction Points",
+      "url": "https://internal.notion.com/tech/data-model-architecture"
+    },
+    {
+      "label": "Current AI Feature Telemetry: Usage, Retention, Churn Correlation",
+      "url": "https://internal.notion.com/analytics/ai-feature-telemetry"
+    },
+    {
+      "label": "Monetization Model Analysis: Per-Seat vs Hybrid Consumption",
+      "url": "https://internal.notion.com/revenue/monetization-model-analysis"
+    },
+    {
+      "label": "M&A Landscape: AI Workspace Acquisition Targets",
+      "url": "https://internal.notion.com/corp-dev/ai-acquisition-targets"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "strategy_choice",
+        "label": "Primary Strategy",
+        "type": "enum",
+        "options": [
+          "Deep AI retrofit",
+          "AI layer on top",
+          "Acquire/partner",
+          "Hybrid (specify)"
+        ],
+        "required": true
+      },
+      {
+        "key": "product_vision",
+        "label": "What the product looks like in 18 months under this strategy",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "data_model_decision",
+        "label": "How Notion's data model becomes an advantage, not a friction, for AI",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "user_disruption",
+        "label": "How you protect 85M users from disruption while transforming",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "monetization_evolution",
+        "label": "Monetization model evolution: per-seat, consumption, or hybrid",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "eng_culture_fit",
+        "label": "How the strategy works with/reshapes engineering culture",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "acquisition_play",
+        "label": "If applicable, specific acquisition thesis with integration approach",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "six_month_proof",
+        "label": "What ships in 6 months that proves the strategy is working",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "narrative_recovery",
+        "label": "How you recover the AI workspace narrative credibly",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "honest_tradeoffs",
+        "label": "What you're giving up in this strategy and why it's the right call",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Strategy choice is defensible in detail, not just plausible in summary",
+    "Product vision is specific enough to be falsifiable in 18 months",
+    "Data model discussion shows technical depth: how blocks become useful context windows",
+    "User disruption approach shows deep respect for Notion's existing user base",
+    "Monetization evolution is concrete, not vague 'we'll test consumption'",
+    "Engineering culture section doesn't pretend that shipping faster is easy",
+    "6-month proof points are observable, not 'key milestones'",
+    "Narrative recovery addresses market perception alongside product reality",
+    "Tradeoff honesty shows strategic maturity, not 'we can have it all'"
+  ]
+}

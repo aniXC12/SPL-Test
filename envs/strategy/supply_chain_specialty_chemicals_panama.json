@@ -1,0 +1,95 @@
+{
+  "title": "Supply Chain Redesign: Specialty Chemicals Distributor Facing Panama Canal Drought Risk",
+  "type": "strategy",
+  "domain": "operations",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a senior consultant at a supply chain advisory firm. Your client is a $2.8B specialty chemicals distributor serving North American industrial customers (coatings, adhesives, personal care ingredients). They import 62% of inbound volume from Asian suppliers, historically routed via Panama Canal to Gulf and East Coast ports.\n\nOngoing drought-driven canal transit restrictions have caused three consecutive quarters of landed cost increases, with Q4 landed costs up 14% YoY. The CFO is exploring a structural response. Options being considered:\n\n1. Shift 30-40% of Asian imports to West Coast ports with rail/truck to inland distribution centers\n2. Near-shore 15-20% of SKU volume to Mexican suppliers (higher unit cost, lower transit risk)\n3. Build inventory buffer by increasing safety stock 25-30% (working capital impact: ~$95M)\n4. Renegotiate supplier contracts with landed-cost pass-through clauses\n\nEach option has real tradeoffs. The client is already at ~94% warehouse utilization, so West Coast shift requires either new leased space or significant changes to network flow. Near-shoring is attractive but actual Mexican supplier capacity for specialty inputs is limited and quality-qualified suppliers are scarce. Safety stock increases hit the working capital metric the PE sponsor watches monthly. Contract renegotiation is slow and not all suppliers will agree.\n\nYour deliverable is a recommendation with a 3-year network design and an explicit view on which risks the client should absorb vs mitigate vs transfer. The PE sponsor wants a ~15% reduction in landed cost volatility within 18 months while maintaining ROIC above current 14.2%.",
+  "materials": [
+    {
+      "label": "Client Inbound Logistics Data: SKU-level Origin, Weight, Value, Transit Time",
+      "url": "https://internal.advisory.com/client-beta/inbound-logistics"
+    },
+    {
+      "label": "Panama Canal Authority: Transit Restriction Forecast 2026-2028",
+      "url": "https://pancanal.com/operations/transit-forecast-2026"
+    },
+    {
+      "label": "Port Capacity and Dwell Time Analysis: LA/LB, Oakland, Houston, Charleston",
+      "url": "https://internal.advisory.com/ports/capacity-dwell-2026"
+    },
+    {
+      "label": "Mexican Specialty Chemical Supplier Qualification Database",
+      "url": "https://internal.advisory.com/sourcing/mexico-spec-chem-suppliers"
+    },
+    {
+      "label": "Client Warehouse Network and Current Utilization by Facility",
+      "url": "https://internal.advisory.com/client-beta/warehouse-network"
+    },
+    {
+      "label": "PE Sponsor Quarterly Operating Review Template and KPI Thresholds",
+      "url": "https://internal.advisory.com/client-beta/sponsor-kpis"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "network_design",
+        "label": "Recommended 3-year network design with volume splits by route",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capex_opex",
+        "label": "Capex and opex requirements by year with source of funds",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_taxonomy",
+        "label": "Risks categorized as absorb / mitigate / transfer with rationale",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "landed_cost_model",
+        "label": "Landed cost volatility reduction math, baseline vs target state",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "working_capital_impact",
+        "label": "Net working capital impact and ROIC trajectory",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "implementation_sequencing",
+        "label": "Quarter-by-quarter implementation plan with dependencies",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "supplier_strategy",
+        "label": "Supplier concentration and contract restructuring approach",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "scenario_stress_test",
+        "label": "How plan performs under: (a) canal normalization, (b) US-China tariff escalation, (c) Mexican labor disruption",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Network design is specific about volume splits, not directional",
+    "Explicitly addresses warehouse capacity constraint rather than ignoring it",
+    "Risk taxonomy shows the consultant understands what 'transfer' actually requires contractually",
+    "ROIC impact is calculated, not asserted",
+    "Scenario stress tests reveal real differentiation between strategies",
+    "Supplier qualification realism reflects actual specialty chemical industry dynamics",
+    "Acknowledges which recommendations are contingent on sponsor approval vs operational"
+  ]
+}

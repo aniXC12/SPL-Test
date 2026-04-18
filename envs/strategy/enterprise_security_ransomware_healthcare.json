@@ -1,0 +1,113 @@
+{
+  "title": "Enterprise Security: Ransomware Readiness Audit for a Mid-Market Healthcare System",
+  "type": "strategy",
+  "domain": "security",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a senior consultant at a cybersecurity advisory firm. Your client is a regional healthcare system (11 hospitals, 230 clinics, $4.1B revenue, 32,000 employees). Over the past 18 months, similar-sized healthcare systems have been crippled by ransomware: Change Healthcare's $2.9B+ impact, Ascension's 30-day outage, two regional systems forced into layoffs after attacks. Your client's CIO has commissioned a readiness audit focused on ransomware specifically, not general security posture.\n\nYour preliminary findings after 3 weeks of diligence:\n\n- **Detection and response**: MDR provider in place but average mean-time-to-detection is 52 hours vs peer best-in-class of 8 hours. SIEM has meaningful gaps in clinical systems coverage.\n\n- **Identity and access**: 28% of privileged accounts lack MFA. Service accounts with non-rotated credentials span mission-critical clinical applications. Admin credential sprawl is severe.\n\n- **Backup and recovery**: Backups exist but only 41% are tested quarterly. Immutability coverage is uneven. Recovery time objectives documented but unvalidated at scale.\n\n- **Network segmentation**: Flat network between clinical and corporate environments. No microsegmentation. EHR systems share VLANs with administrative systems.\n\n- **Vendor/third-party risk**: 340+ third parties with network access. Vendor security reviews are manual and incomplete; 60+ vendors last reviewed >18 months ago.\n\n- **OT/medical device security**: 14,000+ connected medical devices with limited patching, outdated firmware, default credentials in some cases.\n\n- **Incident response**: Plan exists, last tabletop was 14 months ago, no technical IR runbook validated for ransomware specifically.\n\nThe CIO has a budget of $14M to remediate (meaningful but insufficient to fix everything) and 12 months to show material risk reduction. She's asked you to recommend a prioritized remediation plan with honest acknowledgment that some risks will remain unmitigated.\n\nThe board will ask: 'could this happen to us tomorrow, and if it did, what would it cost?' Answer that directly.",
+  "materials": [
+    {
+      "label": "Technical Audit Findings: Detailed Vulnerability Inventory",
+      "url": "https://internal.advisory.com/health-client/audit-findings"
+    },
+    {
+      "label": "Peer Incident Case Studies: Change, Ascension, Hollywood Presbyterian",
+      "url": "https://internal.advisory.com/research/ransomware-case-studies"
+    },
+    {
+      "label": "Current Security Stack: Tools, Coverage Gaps, Integration Issues",
+      "url": "https://internal.advisory.com/health-client/security-stack"
+    },
+    {
+      "label": "Business Impact Analysis: RTO/RPO Validation Results by System",
+      "url": "https://internal.advisory.com/health-client/bia-results"
+    },
+    {
+      "label": "Third-Party Risk Registry and Access Review",
+      "url": "https://internal.advisory.com/health-client/third-party-risk"
+    },
+    {
+      "label": "Medical Device Fleet Assessment: 14,000 Devices Categorized",
+      "url": "https://internal.advisory.com/health-client/medical-device-assessment"
+    },
+    {
+      "label": "Cyber Insurance Policy and Coverage Analysis",
+      "url": "https://internal.advisory.com/health-client/cyber-insurance"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "exposure_summary",
+        "label": "Direct answer: could ransomware happen tomorrow and what would it cost?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "prioritized_remediation",
+        "label": "$14M prioritized remediation plan by workstream and quarter",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_accepted",
+        "label": "Risks being accepted as unmitigated and rationale",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "identity_controls",
+        "label": "Identity/access controls specific actions including MFA, PAM, service accounts",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "backup_recovery",
+        "label": "Backup and recovery architecture to assume breach",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "segmentation_roadmap",
+        "label": "Network/OT segmentation roadmap with clinical continuity considerations",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "third_party_program",
+        "label": "Third-party and medical device risk program design",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "incident_response",
+        "label": "IR readiness: tabletops, runbooks, retainer, comms playbook",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_reporting",
+        "label": "Quarterly board reporting metrics that matter",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "insurance_alignment",
+        "label": "How remediation improves insurability and may reduce premiums",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Exposure summary is direct and specific, not hedged cybersecurity vagueness",
+    "Remediation plan adds to $14M with defensible priority order",
+    "Accepted risk section shows intellectual honesty rather than promising 100% coverage",
+    "Identity controls are specific and sequenced (MFA first, PAM next, service accounts with plan)",
+    "Backup architecture assumes breach scenarios (immutability, offline copies, tested recovery)",
+    "Segmentation roadmap acknowledges clinical continuity cost of aggressive isolation",
+    "Medical device approach is realistic given patching constraints, not aspirational",
+    "Board reporting metrics are leading indicators, not just incident counts",
+    "Insurance alignment shows awareness that cyber insurance is reshaping healthcare security economics"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "AI Infrastructure: Evaluating the Switch from GPUs to TPUs at a Vertical AI Company",
+  "type": "strategy",
+  "domain": "infra",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the Head of ML Engineering at a Series D vertical AI company in legal discovery ($95M ARR, 24 month growth trajectory). Your team has been running inference at scale on H100 GPUs through a mix of reserved GCP capacity and on-demand capacity from Lambda and Together. Monthly inference spend is $2.3M and growing ~12% MoM. A Google Cloud rep has pitched you on switching your inference workload to TPU v5e or v5p, claiming 35-50% cost reduction on comparable throughput for your model size (13B params fine-tuned, mostly short-context inference).\n\nThe pitch is compelling on unit economics but comes with complications:\n\n1. **Model migration effort**: Moving from PyTorch/vLLM on GPU to JAX or XLA-compiled PyTorch on TPU is a 2-4 month eng effort with real risk of regression. Your team has no TPU experience. Google offers migration support but the reality is dependent on your team.\n\n2. **Inference quality considerations**: TPU inference with current compilers sometimes produces slightly different outputs than GPU inference due to numerical precision differences. For legal discovery where output determinism matters, this requires careful validation.\n\n3. **Ecosystem lock-in**: GPU infrastructure is portable across clouds and on-prem. TPUs lock you into GCP. Your fund's experience with cloud lock-in at other portfolio companies has been mixed.\n\n4. **Capacity risk**: TPU capacity is constrained and Google allocates preferentially to internal Gemini workloads and strategic customers. Your lock-in also means capacity risk is concentrated.\n\n5. **Vendor diversification value**: Your fund has explicitly recommended multi-vendor infrastructure as a risk-management practice post-CoreWeave-IPO-volatility.\n\nQuantitative projection:\n- Year 1 savings (assuming successful migration): ~$8-10M\n- Migration cost: ~$800K in eng time + $500K in parallel running during transition\n- Switching cost if relationship sours: $2-3M and 3-4 months\n\nYour CEO is pushing to do this. Your CTO is skeptical. The board is watching gross margin. Your deliverable is a recommendation with an honest cost-benefit that accounts for soft factors (lock-in, capacity risk, team capability), not just spreadsheet savings.",
+  "materials": [
+    {
+      "label": "Current GPU Infrastructure: Workload Profile, Utilization, Costs",
+      "url": "https://internal.company.com/infra/gpu-baseline"
+    },
+    {
+      "label": "TPU Technical Deep-Dive: Benchmarks for Your Specific Workload",
+      "url": "https://internal.company.com/infra/tpu-benchmarks"
+    },
+    {
+      "label": "Migration Effort Estimate: Technical Scope, Team Capacity, Timeline",
+      "url": "https://internal.company.com/eng/tpu-migration-scope"
+    },
+    {
+      "label": "Inference Quality Validation Plan and Preliminary Tests",
+      "url": "https://internal.company.com/ml/inference-quality-tpu"
+    },
+    {
+      "label": "Google Cloud Proposal: Pricing, SLAs, Capacity Commitments",
+      "url": "https://internal.company.com/vendor/gcp-tpu-proposal"
+    },
+    {
+      "label": "Vendor Diversification Policy and Board Guidance",
+      "url": "https://internal.company.com/governance/vendor-policy"
+    },
+    {
+      "label": "Comparable Migration Case Studies: Cohere, Character.AI, Anthropic TPU Use",
+      "url": "https://internal.company.com/research/tpu-migration-cases"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Full TPU migration",
+          "Hybrid GPU+TPU with split workload",
+          "Deeper negotiation with GCP on commitments",
+          "Stay on GPUs"
+        ],
+        "required": true
+      },
+      {
+        "key": "economic_case",
+        "label": "3-year economic case with realistic assumptions on savings realization",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "migration_plan",
+        "label": "Specific migration plan with phases and gates",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "quality_validation",
+        "label": "Inference quality validation methodology for legal use case",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "lock_in_mitigation",
+        "label": "How to mitigate lock-in risk while capturing savings",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capacity_risk",
+        "label": "TPU capacity risk analysis and contractual protections to demand",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "team_capability",
+        "label": "Honest team capability assessment and hiring/training plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "gross_margin_impact",
+        "label": "Quarterly gross margin impact trajectory",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_cto_alignment",
+        "label": "How you bridge CEO-CTO disagreement with data",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "rollback_criteria",
+        "label": "Specific criteria for rolling back to GPU if migration fails",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Economic case accounts for migration cost, parallel running, and probability-weighted savings",
+    "Migration plan is honest about 2-4 month timeline, not optimistic assumption",
+    "Quality validation methodology is rigorous for a legal use case",
+    "Lock-in mitigation is creative (e.g., committed but parallel GPU capacity, etc.)",
+    "Capacity risk section demands specific contractual protections",
+    "Team capability assessment is honest about what you don't know yet",
+    "Gross margin impact is quarterly and accounts for transition costs",
+    "CEO-CTO alignment section uses data to bridge disagreement, not authority",
+    "Rollback criteria are specific and pre-committed, not 'if things go bad'"
+  ]
+}

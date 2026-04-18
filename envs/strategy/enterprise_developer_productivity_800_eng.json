@@ -1,0 +1,112 @@
+{
+  "title": "Engineering Leadership: Developer Productivity Program for an 800-Engineer Org",
+  "type": "strategy",
+  "domain": "infra",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are a new VP of Platform Engineering at a public enterprise SaaS company (~$1.3B ARR, 800 engineers across 11 product domains). The CEO has charged you with launching a developer productivity initiative. Historical state of the engineering org:\n\n- Deployment frequency averages 2.4/week per team (bottom quartile for similar-scale SaaS)\n- Time to first PR for new engineers: 14 days (target: 3-5)\n- Change failure rate: 18% (target: <8%)\n- Engineer-reported friction at 'above painful' levels in recent surveys, especially around build times and environment parity\n- CI wait times at 25th percentile across comparable companies\n\nThe tension: the CEO wants measurable improvements in 6 months with a $16M budget. The CTO wants a 2-year platform re-architecture that would create sustainable improvements but requires patience. The engineering org is skeptical of 'productivity programs' that have historically produced dashboards without material improvements.\n\nYou have four substantive areas to consider:\n\n1. **Build and CI infrastructure**: Migrate to modern build tools (Bazel/Buck), improve cache hit rates, parallelize builds. Technical, high-impact, 6-12 month effort.\n\n2. **Developer environment modernization**: Remote dev environments (Coder, Gitpod, custom), fast iteration loops, better dev containers. Hygiene but high friction reduction.\n\n3. **Internal developer platform (IDP)**: Self-service provisioning, golden paths, paved roads for common use cases. Longer build but broader leverage.\n\n4. **Measurement and culture**: DORA metrics, SPACE framework, shipping visibility. Low-cost but limited impact in isolation.\n\nYou can't do all four well simultaneously with 14 platform engineers plus the $16M. You need to choose and sequence. The CEO is a former engineering leader, so platitudes won't land. The CTO is suspicious of any plan that doesn't include the architecture work.\n\nYour deliverable is a 6-month and 2-year productivity roadmap with explicit measurement and a credible theory of change. The CEO has asked you to be specific about what gets better, by when, for which teams.",
+  "materials": [
+    {
+      "label": "Engineering Metrics Baseline: DORA, Cycle Time, PR Metrics",
+      "url": "https://internal.company.com/eng-prod/metrics-baseline"
+    },
+    {
+      "label": "Engineering Survey Results: Friction, Satisfaction, Tool Perception",
+      "url": "https://internal.company.com/eng-prod/engineer-survey"
+    },
+    {
+      "label": "Infrastructure Assessment: Build Times, CI Wait, Env Parity",
+      "url": "https://internal.company.com/infra/infrastructure-assessment"
+    },
+    {
+      "label": "Tool Landscape: Bazel, Buck2, Gitpod, Coder, Backstage Evaluations",
+      "url": "https://internal.company.com/eng-prod/tool-evaluations"
+    },
+    {
+      "label": "Peer Company Case Studies: Shopify, Airbnb, LinkedIn IDP Programs",
+      "url": "https://internal.company.com/research/peer-idp-programs"
+    },
+    {
+      "label": "Platform Team Capacity and Staffing Plan",
+      "url": "https://internal.company.com/eng-prod/platform-team-capacity"
+    },
+    {
+      "label": "Historical Productivity Program Post-Mortems",
+      "url": "https://internal.company.com/eng-prod/historical-programs"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "six_month_priority",
+        "label": "6-month priority: primary area of investment and sequencing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "measurement_framework",
+        "label": "Measurement framework: what, how measured, target changes by month",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "build_ci_plan",
+        "label": "Build/CI infrastructure specific plan if prioritized",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "dev_environment_plan",
+        "label": "Developer environment plan if prioritized",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "idp_plan",
+        "label": "Internal developer platform plan if prioritized",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "two_year_architecture",
+        "label": "2-year architecture trajectory including CTO's rearchitecture concerns",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "team_structure",
+        "label": "Platform team structure to execute the plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "rollout_strategy",
+        "label": "How improvements roll out across 11 domains without chaos",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "change_management",
+        "label": "How you build engineer trust in a 'productivity program'",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_fails",
+        "label": "What tells you in 90 days this isn't working and you need to pivot",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "6-month priority is specific and sequenced, not 'all four in parallel'",
+    "Measurement framework is quantitative with specific month-by-month targets",
+    "Technical plans show familiarity with specific tools and their tradeoffs",
+    "2-year architecture acknowledges CTO's concerns without capitulating to scope creep",
+    "Team structure addresses capacity realistically against 14 platform engineers",
+    "Rollout strategy handles 11 domains with differentiated approach, not big-bang",
+    "Change management treats engineer skepticism as legitimate not obstacle",
+    "Failure indicators are specific, observable, and trigger-oriented"
+  ]
+}

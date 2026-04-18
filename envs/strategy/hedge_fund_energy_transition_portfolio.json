@@ -1,0 +1,113 @@
+{
+  "title": "Hedge Fund: Constructing a Concentrated Portfolio Around Three Energy Transition Theses",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a portfolio manager at a $800M concentrated long/short equity fund focused on industrials, materials, and energy transition. You have conviction across three related but distinct theses and need to construct a portfolio that expresses them without concentration that your fund can't withstand. Your fund is typically 15-25 positions, top 10 is usually 70% of gross.\n\n**Thesis 1: Grid Enablers are Underpriced**\nUS electricity demand is growing 2-3% annually for the first time in 20 years, driven by data centers, electrification, and manufacturing reshoring. Transmission capacity is the binding constraint. Companies providing transformers, switchgear, cables, and grid software are priced for modest growth but face 5-7 year capacity bottlenecks. Candidates: Hubbell, Eaton, Prysmian, GE Vernova, Bloom Energy, Quanta Services.\n\n**Thesis 2: Traditional Power Generation Still Has Legs**\nNatural gas power generation has been left for dead but is essential for baseload in the energy transition. Nuclear is having a renaissance. Certain IPPs, turbine manufacturers, and uranium producers could see multi-year earnings tailwinds. Candidates: Vistra, Constellation, Talen, GE Vernova (overlap with Thesis 1), Cameco, Uranium Energy.\n\n**Thesis 3: Solar/Battery Equity Is Structurally Challenged**\nOverbuilding in solar modules, battery storage commoditization, policy uncertainty, and tariff wars create a difficult investment environment for much of the downstream solar/battery value chain. The sector is still expensive for the unit economics and demand trajectory. Candidates for shorts or avoidance: residential solar, certain battery storage names, some solar module makers.\n\nComplications: (1) These theses have overlap (GE Vernova benefits from both 1 and 2) and also contradiction (solar buildout requires grid investment, so shorting solar while long grid enablers may be inconsistent if solar really fails), (2) Some positions are crowded (Vistra, Constellation) and others are illiquid (some grid component makers), (3) Your LPs expect 15%+ returns with drawdown management; concentrated bets need position sizing discipline.\n\nYour deliverable is a portfolio construction plan: which specific names, sizing, hedging, and what breaks the thesis. The CIO has asked that you not hedge everything away into index neutrality; conviction is the product.",
+  "materials": [
+    {
+      "label": "Grid Demand Growth Analysis: Data Center, Electrification, Manufacturing",
+      "url": "https://internal.fund.com/research/grid-demand-analysis"
+    },
+    {
+      "label": "Transmission Capacity and Equipment Lead Time Data",
+      "url": "https://internal.fund.com/research/transmission-bottleneck"
+    },
+    {
+      "label": "Natural Gas and Nuclear Power Economics: Updated Thesis",
+      "url": "https://internal.fund.com/research/gas-nuclear-thesis"
+    },
+    {
+      "label": "Solar and Battery Value Chain: Unit Economics by Sub-Segment",
+      "url": "https://internal.fund.com/research/solar-battery-economics"
+    },
+    {
+      "label": "Candidate Company Analysis: Fundamentals, Valuation, Positioning",
+      "url": "https://internal.fund.com/research/energy-transition-candidates"
+    },
+    {
+      "label": "Policy Scenarios: IRA Modifications, Tariffs, Interconnect Reform",
+      "url": "https://internal.fund.com/research/policy-scenarios"
+    },
+    {
+      "label": "Portfolio Attribution and Risk Factor Analysis",
+      "url": "https://internal.fund.com/portfolio/attribution-analysis"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "portfolio_construction",
+        "label": "Portfolio: 15-25 positions with specific sizing and side (long/short)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "thesis_linking",
+        "label": "How the three theses connect and where they contradict",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "top_five_longs",
+        "label": "Top 5 long positions with detailed thesis, price target, sizing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "short_book",
+        "label": "Short book design: specific names or thematic ETF shorts with rationale",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "crowding_management",
+        "label": "How you handle crowded Constellation/Vistra vs alpha opportunity",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "hedging_strategy",
+        "label": "Hedging strategy that preserves conviction, not neutralizes it",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "policy_scenarios",
+        "label": "Portfolio behavior under: (a) IRA extension, (b) IRA rollback, (c) major grid reform",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "drawdown_management",
+        "label": "How you size for 15%+ returns while managing 10-15% drawdown expectations",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_breaks_it",
+        "label": "Top 3 things that could invalidate the overall portfolio thesis",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "position_reevaluation",
+        "label": "Triggers for repositioning or exiting specific positions",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Portfolio construction is specific about sizing, not a watchlist",
+    "Thesis linking shows sophistication about internal consistency and hedging",
+    "Top 5 longs are defensible at individual thesis, price target, and portfolio level",
+    "Short book is constructed thoughtfully rather than a grab-bag of solar names",
+    "Crowding management shows awareness that crowded names need different sizing discipline",
+    "Hedging strategy preserves alpha rather than neutralizing into factor exposure",
+    "Policy scenarios are distinct and produce genuinely different portfolio outcomes",
+    "Drawdown management shows portfolio construction rigor, not position-level analysis only",
+    "What-breaks-it section identifies truly thesis-invalidating events, not noise"
+  ]
+}

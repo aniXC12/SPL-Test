@@ -1,0 +1,102 @@
+{
+  "title": "Post-Mortem: A Failed Product Launch at a Series B Fintech",
+  "type": "strategy",
+  "domain": "product",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are the incoming VP of Product at a Series B consumer fintech ($35M ARR, 1.8M users, personal finance management). Three months before you joined, the team launched 'Autopilot', an AI-powered automated savings and investment feature positioned as the company's hero product for 2026. It was supposed to drive ARR growth from $35M to $60M by year-end.\n\nIt has flopped. After 3 months:\n- 4.2% of active users have enabled it (target: 15%)\n- Median balance at 30 days: $62 (target: $500+)\n- NPS from enrolled users: -8 (vs +34 for core product)\n- Retention of enrolled users at day 60: 11% (vs 48% for control)\n\nThe CEO and CTO are divided. The CEO believes the product concept is sound and execution was weak: positioning, onboarding friction, initial behavioral nudges all fixable. The CTO believes the core thesis (users want AI to auto-allocate savings) was wrong and they should kill it. The head of product who led the launch has already left.\n\nYou've been asked to conduct a post-mortem and recommend one of three paths: (a) major v2 rebuild, (b) pivot the feature's purpose, (c) kill it and reallocate resources. The CEO wants your recommendation in 3 weeks. You inherit a team of 14 across PM, design, engineering, and data science that was working on Autopilot full-time.\n\nThe post-mortem itself is part of the deliverable: you need to accurately diagnose what went wrong without throwing the departed team under the bus in a way that damages morale. And you need to do it without having been in the room when the decisions were made.",
+  "materials": [
+    {
+      "label": "Autopilot Product Analytics: Funnel, Cohort, Feature Usage",
+      "url": "https://internal.fintech.com/analytics/autopilot-deep-dive"
+    },
+    {
+      "label": "User Research: 42 Interviews with Enrolled, Abandoned, Never-Enrolled Users",
+      "url": "https://internal.fintech.com/research/autopilot-user-study"
+    },
+    {
+      "label": "Original Autopilot PRD and Launch Plan",
+      "url": "https://internal.fintech.com/docs/autopilot-prd-original"
+    },
+    {
+      "label": "Team Retro Notes and 1:1 Feedback from Autopilot Team",
+      "url": "https://internal.fintech.com/team/autopilot-retro-notes"
+    },
+    {
+      "label": "Competitive Landscape: Digit/Oportun, Acorns, Wealthfront Autopilot Features",
+      "url": "https://internal.fintech.com/competitive/autopilot-features"
+    },
+    {
+      "label": "Company OKRs and Resource Allocation for 2026",
+      "url": "https://internal.fintech.com/strategy/2026-okrs"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "primary_diagnosis",
+        "label": "What actually went wrong: top 3 root causes with evidence",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "concept_vs_execution",
+        "label": "Is the CEO or CTO right? Concept fail or execution fail?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "recommendation",
+        "label": "Path Forward",
+        "type": "enum",
+        "options": [
+          "Major v2 rebuild",
+          "Pivot the feature",
+          "Kill and reallocate",
+          "Limited continuation with kill criteria"
+        ],
+        "required": true
+      },
+      {
+        "key": "resource_reallocation",
+        "label": "What the 14-person team does going forward",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "arr_gap",
+        "label": "How the company recovers the missing ~$25M ARR target this year",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "team_morale",
+        "label": "How you deliver the post-mortem without destroying morale",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "decision_process_fix",
+        "label": "What process change prevents the next Autopilot",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ninety_day_rebuild_plan",
+        "label": "Concrete 90-day plan for whichever path you chose",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Diagnosis is specific and evidence-backed, not a list of generic product failures",
+    "Takes a side on concept vs execution rather than the consultant-safe 'both'",
+    "ARR gap recovery is numerate: shows math of how the hole gets filled",
+    "Team morale approach is a real playbook, not platitudes",
+    "Decision process fix names a specific change, not 'better PRDs'",
+    "90-day plan is tied mechanically to the chosen path",
+    "Post-mortem doesn't scapegoat the departed product head",
+    "Recommendation reflects a VP-level decision, not a PM-level analysis"
+  ]
+}

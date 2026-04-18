@@ -1,0 +1,120 @@
+{
+  "title": "Public Equity Short: Evaluating a De-SPAC Company as a Structural Short",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 240,
+  "brief": "You are a short-biased analyst at a $1.2B hedge fund known for thoughtful thematic shorts. You're evaluating a shorter-term short on a post-de-SPAC EV charging infrastructure company (ticker 'EVCI' for this case) currently trading at $4.20 (market cap ~$580M, down from IPO at $10 and a post-merger peak of $23). The bear case feels obvious but the stock has been stubborn.\n\nThe setup:\n\n- **De-SPAC'd in 2021** with revenue projections of $240M by 2024 and $640M by 2026\n- **Actual results**: $62M revenue in 2024, guiding to $75-90M in 2026\n- **Cash runway**: ~14 months at current burn without additional financing or capital raise\n- **Debt**: $145M convertible notes maturing 2027, trading at 54 cents on the dollar\n- **Product**: EV charging hardware (Level 2 and DC fast charging), plus network services. Competitors include ChargePoint, EVgo, Blink, Tesla Supercharger, Electrify America\n- **Recent news**: Loss of two major charging network partnerships, CFO departure, Section 220 shareholder demand letter filed\n\nThe short thesis:\n\n1. Cash will run out before meaningful revenue ramp; capital raise will be highly dilutive\n2. Product is not differentiated; larger players have better unit economics\n3. Partnership losses signal broader commercial distress\n4. Convert debt overhang creates forced selling pressure as maturity approaches\n\nThe complications:\n\n1. **Stock is already heavily shorted**: 35% short interest, borrow is expensive (22% annual), squeeze risk is real\n2. **EV infrastructure is a thematic winner**: Any inflection in EV charging narrative could send stock much higher temporarily\n3. **Potential for strategic acquisition**: A larger strategic (utility, major charging player) could acquire at a premium\n4. **Management has signaled willingness to sell assets**: Could create asset-sale optionality\n\nYour fund has a history of being early on de-SPAC shorts that took 12-18 months to materialize. The PM is asking for position sizing, hedging, and trigger-based exit strategy. Your PM has specifically asked you to avoid the classic retail bear-thesis PDF and deliver the kind of analysis a sophisticated IC would want: where you could be wrong, what catalysts you actually need, and how you manage the position in the interim.",
+  "materials": [
+    {
+      "label": "EVCI Financials: Quarterly Reports, Cash Runway, Debt Structure",
+      "url": "https://internal.fund.com/research/evci-financials"
+    },
+    {
+      "label": "EV Charging Industry Analysis: Market Share, Unit Economics, Trajectory",
+      "url": "https://internal.fund.com/research/ev-charging-industry"
+    },
+    {
+      "label": "Competitor Analysis: ChargePoint, EVgo, Blink, Tesla Supercharger",
+      "url": "https://internal.fund.com/research/ev-charging-competitors"
+    },
+    {
+      "label": "Short Setup Technicals: Borrow, Days-to-Cover, Options Flow",
+      "url": "https://internal.fund.com/trading/evci-short-setup"
+    },
+    {
+      "label": "De-SPAC Short Case Studies: Successful and Failed Historical Shorts",
+      "url": "https://internal.fund.com/research/despac-short-cases"
+    },
+    {
+      "label": "Partnership Announcements and Losses Timeline",
+      "url": "https://internal.fund.com/research/evci-partnership-timeline"
+    },
+    {
+      "label": "Convertible Note Market Analysis and Maturity Wall Dynamics",
+      "url": "https://internal.fund.com/research/convert-maturity-analysis"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Initiate short at ~1.5% position",
+          "Initiate short at smaller position",
+          "Initiate short with options structure",
+          "Pass, too crowded",
+          "Pass, wrong setup"
+        ],
+        "required": true
+      },
+      {
+        "key": "thesis_hierarchy",
+        "label": "Thesis hierarchy: primary driver, supporting drivers, timing catalysts",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "catalyst_path",
+        "label": "Specific catalysts expected with timing and probability",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "what_im_wrong_about",
+        "label": "Where you could be wrong: realistic scenarios for stock higher",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "position_structure",
+        "label": "Position structure: equity short, puts, ratio spread, call overwrite",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "sizing_and_hedging",
+        "label": "Sizing and hedging approach given squeeze risk",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "borrow_cost_impact",
+        "label": "Borrow cost analysis and impact on holding period math",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_triggers",
+        "label": "Exit triggers: profit take, stop loss, thesis invalidation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "interim_management",
+        "label": "How you manage the position if thesis plays out slowly",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ic_summary",
+        "label": "One-paragraph IC summary that a cynical PM would respect",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Thesis hierarchy is substantive, not a list of generic de-SPAC complaints",
+    "Catalyst path is time-bound and probability-weighted",
+    "Where-I'm-wrong section is genuine and specific, not defensive",
+    "Position structure choice reflects short-selling mechanics, not just 'short the stock'",
+    "Sizing/hedging addresses borrow cost and squeeze risk concretely",
+    "Borrow cost math is incorporated into position P&L expectations",
+    "Exit triggers are specific and pre-committed, not discretionary",
+    "Interim management addresses the 12-18 month historical pattern",
+    "IC summary is crisp and avoids retail bear-thesis rhetoric"
+  ]
+}

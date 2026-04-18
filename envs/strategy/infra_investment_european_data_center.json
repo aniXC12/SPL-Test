@@ -1,0 +1,118 @@
+{
+  "title": "Infrastructure Investment Committee: European Data Center Platform Acquisition",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a VP at a $40B infrastructure fund. A platform investment is on the IC agenda: acquiring a European data center operator (8 facilities, 180MW contracted, 240MW permitted, concentrated in Frankfurt, Amsterdam, Dublin, Paris). Asking price is €4.2B enterprise value, implying ~22x 2026E EBITDA, or ~$23M per contracted MW.\n\nThe seller is a family office that built the platform over 15 years. Growth has been strong but capex needs are accelerating: the permitted-but-unbuilt 60MW pipeline requires ~€900M incremental capex over 3 years. Tenant concentration is a concern: top 3 hyperscalers account for 58% of contracted capacity with lease expirations clustered in 2030-2032.\n\nTwo strategic narratives are in tension:\n\n1. **AI tailwind**: Hyperscaler demand for European capacity remains well above supply. FLAP-D markets are power-constrained, permitted capacity is scarce, and existing permits have material option value. Implied EV/MW could rationalize at 25-28x forward.\n\n2. **Cyclical caution**: Hyperscaler capex is starting to show signs of digestion, power availability may improve by 2028 as grid expansions come online, and the 22x multiple already reflects a lot of good news. Tenant concentration creates meaningful rollover risk at a potentially worse moment in cycle.\n\nAdditional factors: (1) regulatory headwinds in Ireland (moratorium extensions), (2) German Energy Efficiency Act compliance costs, (3) the family office has refused to consider a minority deal; it's full buyout or walk, (4) two other infra funds are also in the process.\n\nYour IC memo needs to recommend bid strategy: what price, what structure, what conditions. The MD you report to has instructed you to 'actually make a call and defend it' rather than produce a balanced risk assessment.",
+  "materials": [
+    {
+      "label": "Target Financials, Contract Waterfall, Capex Plan",
+      "url": "https://dataroom.target.com/financials-2026"
+    },
+    {
+      "label": "European Data Center Market Report: JLL + Cushman (Q1 2026)",
+      "url": "https://internal.fund.com/research/eu-dc-market-q1-2026"
+    },
+    {
+      "label": "Hyperscaler Capex Trackers: Hyperion, Synergy Research",
+      "url": "https://internal.fund.com/research/hyperscaler-capex"
+    },
+    {
+      "label": "Tenant Contract Abstracts with Term, Rate, Renewal Options",
+      "url": "https://internal.fund.com/diligence/tenant-contracts-summary"
+    },
+    {
+      "label": "Regulatory Analysis: IE, DE, NL, FR Data Center Policies",
+      "url": "https://internal.fund.com/regulatory/eu-dc-policies-2026"
+    },
+    {
+      "label": "Comparable Transactions: Global Switch, Stack EMEA, Data4",
+      "url": "https://internal.fund.com/comps/eu-dc-transactions"
+    },
+    {
+      "label": "Debt Market Term Sheet: Private Credit Financing Package",
+      "url": "https://internal.fund.com/financing/target-debt-package"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "IC Recommendation",
+        "type": "enum",
+        "options": [
+          "Bid at ask price",
+          "Bid below ask with specific conditions",
+          "Bid above ask to win",
+          "Pass"
+        ],
+        "required": true
+      },
+      {
+        "key": "bid_price",
+        "label": "Specific bid EV (€B)",
+        "type": "number",
+        "required": true
+      },
+      {
+        "key": "target_irr_moic",
+        "label": "Target IRR / MOIC / hold period",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "valuation_framework",
+        "label": "Valuation framework: per-MW, EV/EBITDA, DCF reconciliation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "demand_case",
+        "label": "Take a position: is AI demand structural or cyclical for EU DC?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "tenant_concentration_play",
+        "label": "How you handle tenant concentration/renewal risk in underwriting",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capex_plan",
+        "label": "Capex deployment plan and power/permit execution risk",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capital_structure",
+        "label": "Capital structure: equity check, debt quantum, rate assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitive_bid_dynamic",
+        "label": "How you win at this price without overpaying",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "downside_case",
+        "label": "Bear case: AI capex digestion + power availability + rate shock",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Valuation framework reconciles EV/MW, EV/EBITDA, and DCF without hiding behind one method",
+    "Demand case is a position, not a both-sides hedge",
+    "Tenant concentration analysis addresses specific contract terms, not just stats",
+    "Capex plan is linked to permit execution reality, not a straight-line spreadsheet",
+    "Capital structure reflects actual debt market conditions, not assumed 55% LTV",
+    "Bid strategy shows sophistication: winning vs overpaying is a real distinction",
+    "Downside case reveals which assumptions are load-bearing",
+    "Recommendation would be defensible if the cycle turns within 24 months"
+  ]
+}

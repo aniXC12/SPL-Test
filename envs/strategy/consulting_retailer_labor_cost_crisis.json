@@ -1,0 +1,106 @@
+{
+  "title": "Consulting: Navigating a Retailer's Labor Cost Crisis Without Damaging the Customer Experience",
+  "type": "strategy",
+  "domain": "consulting",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are leading a rapid-response engagement at a national specialty retailer (1,200 stores, $4.2B revenue, mid-market positioning, apparel and home goods). Wage inflation and minimum wage changes across multiple states have pushed store labor costs from 11.2% of revenue (baseline) to 13.8% over 24 months. EBIT margin has collapsed from 7.1% to 2.3%. The CEO has given you 6 weeks to recommend an intervention that restores 300 basis points of margin.\n\nThe context is unforgiving. The retailer has already:\n\n- Run two rounds of store-level staff reductions (unpopular, measurable NPS impact)\n- Rolled out self-checkout in 38% of stores (modest labor savings, theft increase)\n- Reduced store operating hours in underperforming locations (revenue impact visible)\n\nFive further options are in play:\n\n1. **Store network optimization**: Close 150-200 underperforming stores. Saves ~$140M labor, $90M other OpEx, but involves ~$80M one-time costs and is a visible signal of retreat.\n\n2. **Labor model redesign**: Shift from heavy associate/light manager to lean associate/strong manager-in-a-box. Requires retraining, technology for task automation, and 12-18 months to land.\n\n3. **Technology investments**: AI-powered scheduling, RFID inventory tracking, task automation. ~$85M capex, 18-24 months to benefit.\n\n4. **Price action**: Raise prices ~2.5% average across key categories. Potentially recovers margin but tests price elasticity in a mid-market segment where value is core to positioning.\n\n5. **Vendor concession campaign**: Extract margin from suppliers via renegotiation. Historically fractious relationships, limited leverage.\n\nThe CEO has explicit priors: she doesn't want to close more than 100 stores, and she's particularly protective of the customer experience that she considers the brand's differentiation. The CFO privately thinks closing 200 stores is actually the right answer. The board wants a plan this month.\n\nYour deliverable is a 6-week plan with actions, expected margin recovery, and an honest assessment of where the CEO's constraints are binding vs where they should be challenged.",
+  "materials": [
+    {
+      "label": "Store-Level P&L: 1,200 Stores, 3-Year Trends",
+      "url": "https://internal.consulting.com/retail-client/store-pnl"
+    },
+    {
+      "label": "Labor Cost Decomposition: Wage, Hours, Mix Changes",
+      "url": "https://internal.consulting.com/retail-client/labor-decomposition"
+    },
+    {
+      "label": "Customer Experience Metrics by Staffing Level",
+      "url": "https://internal.consulting.com/retail-client/cx-staffing-correlation"
+    },
+    {
+      "label": "Price Elasticity Studies by Category",
+      "url": "https://internal.consulting.com/retail-client/price-elasticity"
+    },
+    {
+      "label": "Technology Vendor Proposals: Scheduling, RFID, Task Automation",
+      "url": "https://internal.consulting.com/retail-client/tech-vendor-evaluation"
+    },
+    {
+      "label": "Peer Retailer Labor Models: Ross, TJX, Target Sample",
+      "url": "https://internal.consulting.com/benchmarks/retail-labor-models"
+    },
+    {
+      "label": "Store Closure Cost Analysis and Lease Exit Opportunities",
+      "url": "https://internal.consulting.com/retail-client/closure-economics"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Intervention plan: ranked combination of actions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "margin_bridge",
+        "label": "300bps margin bridge: specific basis points by action by quarter",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "store_closures",
+        "label": "Store closure recommendation with CEO constraint acknowledged",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "labor_model",
+        "label": "New labor model design: roles, ratios, tech-enabled tasks",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "price_strategy",
+        "label": "Price strategy with category-level elasticity assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_constraint_test",
+        "label": "Which CEO constraints are binding vs should be challenged",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cx_protection",
+        "label": "How the plan protects the customer experience the CEO values",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "executional_risk",
+        "label": "Top executional risks and mitigation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "six_week_deliverable_schedule",
+        "label": "6-week engagement schedule with specific weekly outputs",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Margin bridge is specific: ties each basis point to a specific action and timing",
+    "Store closure section respects CEO constraint but explains tradeoff cost honestly",
+    "Labor model is operationally detailed, not conceptual",
+    "Price strategy uses elasticity data to justify decisions, not vibes",
+    "CEO constraint challenge is delivered with diplomacy but clarity",
+    "CX protection is woven into the plan, not a separate slide",
+    "Executional risks include people, tech, and market variables",
+    "6-week schedule shows disciplined consulting engagement design"
+  ]
+}

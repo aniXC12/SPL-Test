@@ -1,0 +1,121 @@
+{
+  "title": "Corporate Development: Evaluating an AI Document Processing Acquisition",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the VP of Corporate Development at a legacy enterprise software company ($6.5B revenue, 45% gross margins, stable but slow-growing document management and workflow automation suite). The board has mandated aggressive AI-native strategy. A target has been identified: a Series C AI document processing company (~$42M ARR growing 180% YoY, modern stack, strong customer references in financial services and insurance). The target's founders are receptive to a strategic acquisition; their VCs are pushing for either an IPO path or a $900M+ exit.\n\nThe acquisition economics are in debate:\n\n- Target asking: $1.2B (28x forward revenue, 15x forward 2-year revenue)\n- Your strategic value: potentially $1.5B+ if integration accelerates core product AI narrative and enables ~$40M in revenue synergies\n- Comparable M&A: Docusign/Lexion, UiPath/Robocorp, Snowflake/Applica priced at 25-40x forward revenue\n\nStrategic rationale:\n\n1. Target's technology accelerates your AI product narrative by 18-24 months\n2. Target's customer base (insurance, banking) overlaps 40% with your enterprise base, enabling cross-sell\n3. Target's engineering team (85 engineers, mostly ML/systems) is elite relative to your internal talent\n4. Acquiring removes a rising competitive threat in your core market\n\nIntegration realities:\n\n1. **Product integration**: Target's architecture is API-first; your product is a monolith. Integration is years of work or permanent parallel products.\n\n2. **Talent retention**: Target's engineers have 4-year vesting cycles; your RSU structure is vastly less attractive. Expected 35-50% departure within 18 months without aggressive retention.\n\n3. **Customer reaction**: Target's customers are buying explicitly because it's NOT legacy. Acquisition by you risks flight to alternatives.\n\n4. **Cultural match**: Your company has 4,200 employees, structured processes, quarterly release cycles. Target ships to production multiple times daily.\n\n5. **Dilution and financial impact**: $1.2B at current share price is 3% dilution; financing mix (cash/debt/stock) affects EPS accretion materially.\n\nYour deliverable is a recommendation to the CEO and CFO: bid, don't bid, or restructure approach. If bidding, price, deal structure, retention package, and integration model. The board has been burned on past AI acquisitions that underdelivered (two in 2023), so they need to see specific differentiation.",
+  "materials": [
+    {
+      "label": "Target Company Data Room: Financials, Customer List, Team",
+      "url": "https://dataroom.target.com/ai-doc-company"
+    },
+    {
+      "label": "Product Integration Assessment: Architecture, API, Data Flow",
+      "url": "https://internal.company.com/corp-dev/product-integration-assessment"
+    },
+    {
+      "label": "Customer Overlap and Cross-Sell Modeling",
+      "url": "https://internal.company.com/corp-dev/customer-overlap-analysis"
+    },
+    {
+      "label": "Talent and Retention Risk Assessment",
+      "url": "https://internal.company.com/corp-dev/talent-assessment"
+    },
+    {
+      "label": "Competitive M&A Landscape: Precedent Transactions 2023-2025",
+      "url": "https://internal.company.com/corp-dev/ai-ma-precedents"
+    },
+    {
+      "label": "Past Acquisition Post-Mortems (2023 AI Acquisitions)",
+      "url": "https://internal.company.com/corp-dev/past-ma-postmortems"
+    },
+    {
+      "label": "Financial Impact Model: Accretion/Dilution by Financing Mix",
+      "url": "https://internal.company.com/finance/accretion-dilution-model"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Bid at $1.2B ask",
+          "Bid at lower price ($900M-$1.1B)",
+          "Bid with creative structure (earnout, talent retention)",
+          "Pursue partnership/license instead",
+          "Pass"
+        ],
+        "required": true
+      },
+      {
+        "key": "bid_price_structure",
+        "label": "Specific price and structure with financing mix",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "strategic_value",
+        "label": "Strategic value quantification beyond standalone synergy math",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "integration_model",
+        "label": "Integration model: full, hold-separate, hybrid",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "talent_retention_package",
+        "label": "Talent retention package design for target engineering",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_protection",
+        "label": "How to protect target's customer base post-close",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "cultural_plan",
+        "label": "Realistic cultural integration plan without destroying target velocity",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "past_failure_lessons",
+        "label": "How this differs from past failed AI acquisitions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "board_narrative",
+        "label": "Board narrative positioning this as different this time",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "alternative_paths",
+        "label": "Alternative paths if this doesn't work: partnership, build, or wait",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Recommendation is clear and reasoned, not a both-sides analysis",
+    "Bid price/structure shows M&A sophistication: earnouts, caps, retention tied to execution",
+    "Strategic value quantification is defensible, not 'synergies will materialize'",
+    "Integration model is concrete about product architecture and organizational boundaries",
+    "Talent retention package addresses the vesting gap specifically",
+    "Customer protection plan is substantive, not 'communicate continuity'",
+    "Cultural plan is realistic about speed differences and doesn't pretend they'll merge",
+    "Past failure lessons show specific differentiation, not generic 'we'll do it better'",
+    "Board narrative survives scrutiny from burned directors",
+    "Alternative paths section is serious, not a fallback token"
+  ]
+}

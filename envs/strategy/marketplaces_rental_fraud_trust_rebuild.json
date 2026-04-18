@@ -1,0 +1,114 @@
+{
+  "title": "Marketplace Trust Crisis: Addressing a Fraud Wave on a Car Rental Marketplace",
+  "type": "strategy",
+  "domain": "marketplaces",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are the Head of Trust & Safety at a peer-to-peer car rental marketplace (similar to Turo, $240M GMV, operating in the US and Canada). Over the past 4 months, organized fraud networks have exploited multiple weaknesses in your platform: synthetic identity creation, account takeovers, and stolen vehicles being relisted. Monthly fraud losses have grown from ~$200K to $1.4M, and the trajectory is worsening.\n\nSpecific fraud patterns:\n\n1. **Synthetic identity ring**: Accounts created with stolen/synthetic identities completing 5-8 rentals before vanishing. Average loss per ring account: $18K. Currently ~35-50 active rings identified.\n\n2. **Vehicle owner fraud**: Listing stolen vehicles with fake documentation. 27 known cases in 3 months, with law enforcement now involved.\n\n3. **Damage fraud**: Coordinated false damage claims between renters and fraudulent hosts to extract insurance payouts.\n\n4. **Identity takeover**: Legitimate host accounts being compromised and used for high-value fraudulent rentals.\n\nThe business impact extends beyond the direct loss:\n\n- Trust score metrics (NPS, host retention) falling\n- Insurance premiums quoted 35% higher at renewal\n- Major city partnerships (SFO, LAX parking deals) at risk\n- Two class action lawsuits filed by defrauded users\n- Press coverage starting, with your CEO quoted in a bad TechCrunch article\n\nResponse options:\n\n1. **Aggressive identity verification**: Mandatory hard ID verification (driver's license, biometric match) for all users. Expected 20-30% signup friction increase, fraud reduction 60-75%.\n\n2. **Transaction limits and patterns**: Tighter transaction limits, velocity controls, pattern detection. Less friction, less fraud reduction (40-55%).\n\n3. **Deep AI/ML investment**: Build ML-based fraud detection leveraging transaction, device, network, and image data. 6-9 months for meaningful impact.\n\n4. **Human review and insurance partnerships**: More manual review for flagged transactions, stronger insurance product partnerships to shift some risk.\n\nYour deliverable is a trust rebuild plan that (a) demonstrably reduces fraud losses to <0.5% of GMV within 6 months, (b) preserves growth, (c) handles the reputation damage, (d) improves insurability. The CEO has said 'you have what you need' but budget and team scaling need to be justified.",
+  "materials": [
+    {
+      "label": "Fraud Loss Analysis: Monthly Breakdown by Type, Network, Geography",
+      "url": "https://internal.company.com/trust/fraud-loss-analysis"
+    },
+    {
+      "label": "Specific Ring Analysis: 35 Identified Synthetic Identity Networks",
+      "url": "https://internal.company.com/trust/ring-analysis"
+    },
+    {
+      "label": "Detection System Current State and Capability Gaps",
+      "url": "https://internal.company.com/trust/detection-capability"
+    },
+    {
+      "label": "Peer Marketplace Response: Airbnb, Turo, Getaround Trust Programs",
+      "url": "https://internal.company.com/research/peer-trust-programs"
+    },
+    {
+      "label": "Insurance Carrier Requirements and Pricing Impact",
+      "url": "https://internal.company.com/insurance/carrier-requirements"
+    },
+    {
+      "label": "Legal Exposure Assessment: Class Actions, Regulatory",
+      "url": "https://internal.company.com/legal/exposure-assessment"
+    },
+    {
+      "label": "Identity Verification Vendor Evaluation: Persona, Socure, Onfido",
+      "url": "https://internal.company.com/vendors/kyc-evaluation"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "combined_strategy",
+        "label": "Integrated trust rebuild strategy across all four dimensions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "friction_growth_balance",
+        "label": "How you balance fraud reduction with signup/growth friction",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "identity_verification_plan",
+        "label": "Identity verification implementation with vendor choice",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ml_roadmap",
+        "label": "ML/AI fraud detection roadmap with specific milestones",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "insurance_partnership",
+        "label": "Insurance partnership strategy and risk transfer structure",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "reputation_recovery",
+        "label": "Reputation recovery plan addressing press and user perception",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "team_resource_case",
+        "label": "Budget and team scaling case for CEO/board",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "legal_mitigation",
+        "label": "Class action and regulatory mitigation approach",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "six_month_targets",
+        "label": "Specific 6-month fraud loss and trust metric targets",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "escalation_triggers",
+        "label": "Triggers for escalating to more aggressive measures",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Strategy is integrated, not a menu of disconnected initiatives",
+    "Friction/growth balance reflects genuine understanding of marketplace dynamics",
+    "Identity verification plan includes specific vendor choice with justification",
+    "ML roadmap has realistic milestones, not 'ML solves it'",
+    "Insurance partnership shows understanding of reinsurance and risk transfer",
+    "Reputation recovery addresses press narrative and user perception separately",
+    "Budget case connects to specific loss reduction and ROI",
+    "Legal mitigation shows sophistication about class action dynamics",
+    "Targets are quantitative and accountability-bearing",
+    "Escalation triggers exist in case initial measures are insufficient"
+  ]
+}

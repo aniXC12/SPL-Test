@@ -1,0 +1,111 @@
+{
+  "title": "Public Equity Short: Evaluating a Long-Only Fund's Entry into Thematic Shorts",
+  "type": "strategy",
+  "domain": "finance",
+  "difficulty": "L5",
+  "estimated_time": 240,
+  "brief": "You are a strategist at a $14B long-only US equity fund. The CIO is considering launching a small dedicated short book (~5% of AUM) focused on thematic structural shorts rather than tactical or pair-trade shorts. The motivation: several of the fund's best-researched negative theses (commercial real estate, certain retail concepts, specific fintech models) have played out correctly but the fund has had no way to monetize them while being long-only.\n\nYou've been asked to build a framework for this, not recommend individual shorts. The framework must address:\n\n1. **What makes a good structural short in a long-only culture?** The fund's research edge is in fundamental analysis and patience; short idiosyncratic event-driven trades don't fit. What shorts fit the fund's existing research DNA?\n\n2. **Risk management for structural shorts**: Short squeezes, borrow cost spikes, and momentum risk are categorically different from long-only position risk. What position-sizing, monitoring, and exit rules should govern?\n\n3. **Team integration**: The existing analysts are wired to find businesses to own. Shorting requires a different mental model (knowing when you're wrong, sizing into doubt). Do you hire dedicated short analysts, cross-train existing team, or partner with external experts?\n\n4. **LP communication**: The fund's LPs are pensions and endowments that have specifically chosen long-only for risk reasons. Announcing a short book could be perceived as style drift, even at 5%.\n\n5. **Performance attribution**: If the short book breaks even but prevents larger long losses, how do you credit it in attribution, and how do you pay for it?\n\nThe CIO is undecided. She asked specifically: 'tell me what's good and bad about this idea, and what framework makes this work if we do it, or makes clear it shouldn't be done.' Consider both the intellectual case and the operational reality of turning long-only researchers into effective shorts.",
+  "materials": [
+    {
+      "label": "Fund's Historical Negative Thesis Research: 5 Case Studies",
+      "url": "https://internal.fund.com/research/historical-negative-theses"
+    },
+    {
+      "label": "Industry Benchmarks: Long-only Funds that Launched Short Books (Baupost, Tweedy)",
+      "url": "https://internal.fund.com/research/lo-short-book-case-studies"
+    },
+    {
+      "label": "Short Selling Mechanics Primer: Borrow, Locate, Squeeze Dynamics",
+      "url": "https://internal.fund.com/research/short-selling-mechanics"
+    },
+    {
+      "label": "Dedicated Short-Biased Fund Performance Analysis (Kynikos, Muddy Waters)",
+      "url": "https://internal.fund.com/research/dsb-fund-analysis"
+    },
+    {
+      "label": "LP Communication Templates: Style Drift Announcement Precedents",
+      "url": "https://internal.fund.com/ir/lp-communication-templates"
+    },
+    {
+      "label": "Fund's Internal Research Process Documentation",
+      "url": "https://internal.fund.com/internal/research-process"
+    },
+    {
+      "label": "Risk Management Systems Capability Assessment",
+      "url": "https://internal.fund.com/risk/systems-capability"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "go_no_go",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Launch the short book",
+          "Launch in limited pilot",
+          "Do not launch"
+        ],
+        "required": true
+      },
+      {
+        "key": "short_framework",
+        "label": "What qualifies as a good structural short for this fund specifically",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_framework",
+        "label": "Risk management: position sizing, stop losses, squeeze management",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "team_approach",
+        "label": "Staffing decision: dedicated, cross-trained, or external",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "research_process_changes",
+        "label": "Specific changes to research process to support short theses",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "lp_communication",
+        "label": "LP communication strategy and drafted key messages",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "attribution_model",
+        "label": "Performance attribution and economics of the short book",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "eighteen_month_milestones",
+        "label": "Observable milestones that determine whether to scale, maintain, or wind down",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "honest_downside",
+        "label": "Honest case for why this could fail and damage the franchise",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Short framework reflects deep understanding of different short strategies (structural vs tactical vs pair)",
+    "Risk framework takes squeeze and borrow dynamics seriously, not just price stops",
+    "Team approach considers cultural fit, not just capability",
+    "LP communication is thoughtful about messaging rather than generic",
+    "Attribution model addresses the real challenge of compensating short work that 'prevents' losses",
+    "Milestones are genuine go/no-go gates, not vanity metrics",
+    "Honest downside section engages seriously with reputational and franchise risks",
+    "Recommendation reflects institutional-investor-level sophistication, not retail trader thinking"
+  ]
+}

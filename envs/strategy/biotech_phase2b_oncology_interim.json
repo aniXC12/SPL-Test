@@ -1,0 +1,101 @@
+{
+  "title": "Biotech Go/No-Go: Phase 2b Oncology Asset Interim Analysis",
+  "type": "strategy",
+  "domain": "biotech",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a Director of Corporate Strategy at a mid-cap biotech ($3.8B market cap, two marketed products, four pipeline assets). The lead pipeline asset is a Phase 2b candidate in second-line non-small cell lung cancer. An unplanned interim futility analysis was triggered by the DSMB based on prespecified criteria. Top-line results: ORR of 22% (vs 28% target), median PFS of 5.1 months (vs 6.0 target), but a clear signal in a PD-L1 high biomarker-positive subset (n=84) with ORR of 41% and median PFS of 9.2 months.\n\nYou need to make a recommendation to the executive team and board on three options:\n\n1. **Continue as planned**: Full ITT Phase 3 at original endpoint and population, accept the likely risk of missing primary endpoint\n2. **Population enrichment amendment**: Amend protocol to enroll only PD-L1 high subset, restart Phase 3 design discussions with FDA, accept 9-12 month delay and ~$180M additional cost\n3. **Terminate and reallocate**: Discontinue the program, take the ~$420M impairment, redirect resources to the earlier-stage bispecific antibody program\n\nComplications: (1) the company raised $200M last year specifically signaling this asset to investors, (2) the bispecific program is promising but 2 years behind, (3) competitive landscape: two other sponsors have PD-L1 high enrichment strategies ahead in development, (4) a potential pharma partnership/outlicensing offer is outstanding at a valuation that implicitly assumes the broad indication works.\n\nThe CMO favors Option 2. The CFO is leaning Option 3. The CEO has not signaled. Your recommendation will substantially shape the decision. Board meeting is in 10 days.",
+  "materials": [
+    {
+      "label": "Interim Analysis Report: Full Topline and Subgroup Data",
+      "url": "https://internal.biotech.com/clinical/asset-x-interim-analysis"
+    },
+    {
+      "label": "Original Phase 2b Protocol and Statistical Analysis Plan",
+      "url": "https://internal.biotech.com/clinical/asset-x-protocol-sap"
+    },
+    {
+      "label": "Competitive Landscape: 2L NSCLC Development Pipeline",
+      "url": "https://internal.biotech.com/research/2l-nsclc-landscape-2026"
+    },
+    {
+      "label": "Regulatory Precedent: FDA Subgroup-Based Approvals 2020-2025",
+      "url": "https://internal.biotech.com/regulatory/subgroup-approval-precedents"
+    },
+    {
+      "label": "Partnership Term Sheet from Pharma Co. X",
+      "url": "https://internal.biotech.com/bd/pharma-x-termsheet"
+    },
+    {
+      "label": "Bispecific Program Data Package and Development Plan",
+      "url": "https://internal.biotech.com/pipeline/bispecific-program-update"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "Recommendation",
+        "type": "enum",
+        "options": [
+          "Continue as planned",
+          "Population enrichment amendment",
+          "Terminate and reallocate",
+          "Pursue partnership at revised terms"
+        ],
+        "required": true
+      },
+      {
+        "key": "clinical_rationale",
+        "label": "Clinical rationale: is the biomarker signal real or subgroup fishing?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "regulatory_path",
+        "label": "Realistic regulatory path with FDA engagement plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "financial_impact",
+        "label": "Impact on P&L, balance sheet, and financing runway for each option",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "partnership_play",
+        "label": "How you play the pharma partnership offer under each scenario",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitive_timing",
+        "label": "Competitive timing analysis: can you still be first or best in class?",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capital_reallocation",
+        "label": "If redirecting resources, specific allocation and milestones",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "communication_strategy",
+        "label": "How to communicate decision to Street without destroying trust for next raise",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Distinguishes between legitimate biomarker enrichment and post-hoc subgroup fishing with statistical rigor",
+    "Regulatory plan is specific about Type B meeting timing, endpoint negotiation, and SPA risk",
+    "Financial impact accurately reflects impairment accounting and cash runway math",
+    "Acknowledges that sunk cost ($200M raise) is not a clinical argument",
+    "Partnership playbook is sophisticated: understands how disclosure timing affects leverage",
+    "Communication strategy treats investors as adults, not a PR problem",
+    "Recommendation would withstand scrutiny from a skeptical biotech investor"
+  ]
+}

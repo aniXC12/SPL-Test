@@ -1,0 +1,114 @@
+{
+  "title": "Enterprise Strategy: Generative AI Strategy at a Top-15 US Commercial Bank",
+  "type": "strategy",
+  "domain": "enterprise_ai",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the Chief Strategy Officer at a top-15 US commercial bank ($280B in assets, $11B revenue, focused on middle-market commercial banking plus select consumer). The CEO has tasked you with developing a genAI strategy that matches the ambition the board has set: 'leadership position in AI among US commercial banks within 3 years, with quantifiable productivity and customer experience improvements.' Your competitors (JPM, Goldman, Citi) are publicly touting major AI investments.\n\nYou inherit a landscape of scattered AI efforts:\n\n- ~30 active AI/ML initiatives across 12 business units\n- $45M in annual AI/ML spend, mostly on point solutions\n- A partnership with a major LLM provider (Anthropic, OpenAI, or Google - pick one for your strategy)\n- An internal 'AI center of excellence' that's more committee than center\n- Regulatory constraints: OCC guidance on model risk management, CFPB guidance on AI fairness in consumer lending, plus model risk management (SR 11-7) expectations\n\nThe opportunity space is vast but needs prioritization:\n\n1. **Employee productivity**: Copilot-style tools for relationship managers, credit analysts, customer service, ops\n2. **Customer experience**: AI-powered servicing, personalized digital experiences, chatbots done well\n3. **Risk and compliance**: AML/fraud detection improvements, model risk management automation\n4. **Credit and underwriting**: AI-assisted underwriting, portfolio monitoring\n5. **New revenue**: AI-native products (automated treasury management, predictive cash flow, industry-specific advisory)\n\nResource constraints: $120M incremental AI budget over 3 years, 85 new AI-adjacent hires targeted, existing 240-person data/analytics team, competing priorities across the bank.\n\nCEO priorities (sometimes contradictory): (1) move fast enough to not be left behind, (2) maintain conservative risk culture, (3) produce measurable ROI that can be communicated to investors, (4) avoid reputational AI failures.\n\nYour deliverable is a 3-year genAI strategy with explicit prioritization, organizational design, risk framework, and measurable milestones. The CEO wants you to make real choices about what the bank will and won't do.",
+  "materials": [
+    {
+      "label": "Current AI Initiative Inventory: 30 Projects Mapped by Value and Risk",
+      "url": "https://internal.bank.com/strategy/ai-initiative-inventory"
+    },
+    {
+      "label": "Peer Bank AI Strategy Analysis: JPM, Goldman, Citi, BofA",
+      "url": "https://internal.bank.com/research/peer-bank-ai"
+    },
+    {
+      "label": "Regulatory Framework: OCC, CFPB, SR 11-7 on AI",
+      "url": "https://internal.bank.com/regulatory/ai-regulatory-framework"
+    },
+    {
+      "label": "Employee Productivity Baseline: Relationship Manager, Credit Analyst Studies",
+      "url": "https://internal.bank.com/hr/productivity-baseline"
+    },
+    {
+      "label": "Customer Experience Research and AI Appetite",
+      "url": "https://internal.bank.com/research/customer-ai-research"
+    },
+    {
+      "label": "Vendor Landscape: Enterprise LLM Providers, Banking AI Specialists",
+      "url": "https://internal.bank.com/vendors/ai-vendor-landscape"
+    },
+    {
+      "label": "Model Risk Management Framework Assessment",
+      "url": "https://internal.bank.com/risk/mrm-framework"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "strategic_framework",
+        "label": "Strategic framework with explicit priorities and non-priorities",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "primary_bet",
+        "label": "Primary bet: which 2-3 workstreams get majority of investment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "llm_partner_stance",
+        "label": "LLM partnership strategy: single vendor, multi-vendor, build some",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "org_design",
+        "label": "Organizational design: center of excellence, embedded teams, or hybrid",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_framework",
+        "label": "Risk framework: what's in scope, what's not, how safety is ensured",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "employee_productivity_plan",
+        "label": "Employee productivity rollout with expected ROI and measurement",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "customer_experience_plan",
+        "label": "Customer experience initiatives with risk-appropriate staging",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "investor_narrative",
+        "label": "Investor-facing narrative with measurable milestones",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "first_year_plan",
+        "label": "Year-1 specific deliverables with owners and metrics",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_scenarios",
+        "label": "Failure scenarios and how you'd know, how you'd respond",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Framework makes real choices, not comprehensive coverage",
+    "Primary bet commits majority of investment to defensible 2-3 workstreams",
+    "LLM partnership choice reflects real trade-offs about vendor concentration",
+    "Org design is specific about reporting, accountability, and budget ownership",
+    "Risk framework integrates model risk management with new AI-specific risks",
+    "Employee productivity plan has measurable hypotheses, not aspirational targets",
+    "Customer experience plan respects regulatory constraints without paralysis",
+    "Investor narrative is credible under analyst scrutiny",
+    "Year-1 deliverables are specific and accountable",
+    "Failure scenarios reflect understanding of how these programs actually fail in banks"
+  ]
+}

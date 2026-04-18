@@ -1,0 +1,121 @@
+{
+  "title": "Private Equity: PT Clinic Roll-Up Thesis Evaluation",
+  "type": "strategy",
+  "domain": "private_equity",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are a principal at a $3B lower-middle-market PE fund evaluating a platform investment in a physical therapy roll-up thesis. The seed acquisition candidate is a 28-clinic PT operator in the Southeast ($68M revenue, $14M EBITDA, 7.5x multiple). Thesis: (1) PT is fragmented with ~40K independent or small-group clinics, (2) roll-up can drive multiple expansion (7x to 11x+ at scale), (3) operational improvements (revenue cycle, staffing, scheduling) can drive 300-500bps of margin improvement, (4) value-based care arrangements with payors create additional monetization, (5) exit to a strategic or larger sponsor at 2-3x money in 5 years.\n\nThe thesis has merit but sector realities need scrutiny:\n\n1. **PT reimbursement headwinds**: CMS has proposed MPPR expansion that reduces per-visit reimbursement. Commercial rates face pressure as payors consolidate.\n\n2. **Staffing crisis is real**: PT and PTA wages up 14-18% over 2 years, turnover running 22%, locum/travel PT costs rising. Wage pressure could offset other efficiency gains.\n\n3. **Competitor dynamics**: Large strategic (US Physical Therapy), PE-backed platforms (ATI Physical Therapy, Select Rehab), and growing vertical tech players (Hinge Health, Sword Health, SpringHealth PT). Roll-up window may be closing.\n\n4. **Technology disruption**: Virtual PT and hybrid models are taking share in certain demographics, especially employer-sponsored populations. Traditional brick-and-mortar PT needs a digital strategy.\n\n5. **Operational complexity**: Multi-site healthcare roll-ups have a checkered history (dental, urgent care, dermatology, vet). Integration pain is consistently underestimated.\n\nThe IC is split. Some partners see this as a classic mid-market healthcare roll-up with known mechanics. Others see this as a 'been there before' thesis where the alpha is gone. Your MD wants a real recommendation: commit to the platform, pass, or approach differently (different entry point, different sector adjacent to PT).\n\nYour deliverable is a go/no-go with a plan to address the real risks if you proceed. Prior fund investments in similar rollups (one urgent care, one dental) have produced mixed results, and IC memory is long.",
+  "materials": [
+    {
+      "label": "Platform Target Financials and Operating Metrics",
+      "url": "https://dataroom.target.com/pt-platform-financials"
+    },
+    {
+      "label": "PT Industry Analysis: Market Size, Fragmentation, Growth",
+      "url": "https://internal.fund.com/research/pt-industry-analysis"
+    },
+    {
+      "label": "Reimbursement Environment: CMS Proposed Rules, Commercial Trends",
+      "url": "https://internal.fund.com/research/pt-reimbursement-trends"
+    },
+    {
+      "label": "Labor Market Data: PT Wage, Turnover, Staffing Dynamics",
+      "url": "https://internal.fund.com/research/pt-labor-market"
+    },
+    {
+      "label": "Competitor Landscape: Strategics, PE Platforms, Digital Disruptors",
+      "url": "https://internal.fund.com/research/pt-competitive-landscape"
+    },
+    {
+      "label": "Prior Fund Roll-Up Case Studies: Urgent Care and Dental Outcomes",
+      "url": "https://internal.fund.com/portfolio/rollup-retrospectives"
+    },
+    {
+      "label": "Operational Benchmarks: Clinic Economics, Per-Visit Revenue, Productivity",
+      "url": "https://internal.fund.com/research/pt-operational-benchmarks"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "IC Recommendation",
+        "type": "enum",
+        "options": [
+          "Commit to platform investment",
+          "Commit with structural conditions",
+          "Pursue different entry point in PT",
+          "Approach adjacent sector",
+          "Pass on thesis"
+        ],
+        "required": true
+      },
+      {
+        "key": "underwriting_case",
+        "label": "Full underwriting case: revenue, margin, multiple expansion trajectory",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "reimbursement_thesis",
+        "label": "How you underwrite reimbursement pressure in base/downside cases",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "staffing_strategy",
+        "label": "Platform's answer to staffing crisis and wage inflation",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ma_strategy",
+        "label": "Acquisition strategy: volume, geographic density, pricing discipline",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "digital_strategy",
+        "label": "Position on virtual PT and digital investment",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "operational_lever",
+        "label": "Top 3 operational levers with expected basis point impact",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "prior_rollup_lessons",
+        "label": "Specific lessons from prior fund roll-ups incorporated",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_path",
+        "label": "Exit path: likely buyers, multiple range, timing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "moic_scenarios",
+        "label": "MOIC scenarios with probability weights",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Underwriting case is mechanically detailed, not directional",
+    "Reimbursement thesis is honest about headwinds rather than assuming flat rates",
+    "Staffing strategy goes beyond wage increases to structural solutions",
+    "M&A strategy shows discipline on pace and price, not just volume ambition",
+    "Digital strategy takes a position rather than a both-sides view",
+    "Operational levers are specific with realistic impact estimates",
+    "Prior roll-up lessons are integrated into plan, not acknowledged separately",
+    "Exit path names realistic buyers and market conditions",
+    "MOIC scenarios are probability-weighted and reflect the real range",
+    "Recommendation survives challenge from skeptics in IC"
+  ]
+}

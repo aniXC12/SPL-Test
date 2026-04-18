@@ -1,0 +1,108 @@
+{
+  "title": "Healthcare Payor Contract Negotiation: Regional Health System vs National BCBS Plan",
+  "type": "strategy",
+  "domain": "healthcare",
+  "difficulty": "L5",
+  "estimated_time": 270,
+  "brief": "You are a Senior Director of Managed Care at a regional non-profit health system ($3.2B revenue, 7 hospitals, 1,800 employed physicians). Your contract with the state's largest BCBS plan (representing 34% of the health system's commercial revenue) is up for renewal in 6 months. The payor's opening position: 2.0% rate increase per year for 3 years, with expansion of their narrow network product (which excludes 3 of your hospitals) into the remainder of the state.\n\nYour CFO wants you to demand 5.5% annual increases, citing: (1) labor cost inflation at 7.2% YoY, (2) your system's market share and quality metrics, (3) BCBS's own premium increases of 8.1% in this market. The payor has signaled it will terminate rather than go above 3%.\n\nComplications: (1) your system is financially stressed with a 0.5% operating margin, (2) termination would push ~480K member lives out-of-network and trigger a public relations storm your CEO wants to avoid, (3) a smaller competitor (15% market share) has already signed a 3.25% deal with BCBS, setting a market precedent, (4) state regulators are watching consolidation/negotiation dynamics and have in the past stepped in on 'undue disruption'.\n\nYou have three plausible strategies:\n\n1. **Prepare to terminate**: Demand 5.5%, prepare consumer communications, use termination leverage hard\n2. **Find middle ground with structure**: Target 3.75-4.25% with value-based carveouts and shared savings components\n3. **Trade rate for volume**: Accept 3.0% but win concessions on network expansion, prior auth, and denial rates\n\nDeliver a negotiation strategy with a specific opening position, walk-away, and fallback. Include a realistic game-theoretic read on what the payor will actually accept vs its public position.",
+  "materials": [
+    {
+      "label": "Contract Analysis: Rate Changes, DRG Weights, Utilization Review Terms",
+      "url": "https://internal.healthsystem.com/managed-care/bcbs-contract-analysis"
+    },
+    {
+      "label": "System Financial Performance and Payor Mix Analysis",
+      "url": "https://internal.healthsystem.com/finance/payor-mix-margin-analysis"
+    },
+    {
+      "label": "Competitive Intelligence: Recent Regional BCBS Contract Settlements",
+      "url": "https://internal.healthsystem.com/managed-care/market-benchmarks-2026"
+    },
+    {
+      "label": "Quality and Market Share Data: HEDIS, Consumer Reports, MSA Share",
+      "url": "https://internal.healthsystem.com/quality/market-position-data"
+    },
+    {
+      "label": "Previous Termination Case Studies: 2018 Aetna, 2022 UHC Precedents",
+      "url": "https://internal.healthsystem.com/history/termination-case-studies"
+    },
+    {
+      "label": "State DOI Regulatory Framework on Network Adequacy",
+      "url": "https://internal.healthsystem.com/regulatory/doi-network-adequacy"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "strategy",
+        "label": "Primary Negotiation Strategy",
+        "type": "enum",
+        "options": [
+          "Prepare to terminate",
+          "Middle ground with structure",
+          "Trade rate for volume",
+          "Sequenced approach"
+        ],
+        "required": true
+      },
+      {
+        "key": "opening_ask",
+        "label": "Opening position: rate, structure, non-price terms",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "walk_away",
+        "label": "Walk-away position with specific numbers and trigger events",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "payor_read",
+        "label": "Assessment of what BCBS will actually accept vs signal",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "financial_implications",
+        "label": "P&L impact of each scenario with sensitivity to utilization changes",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "termination_playbook",
+        "label": "If termination becomes real, specific 90-day plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "non_rate_levers",
+        "label": "Non-rate concessions to pursue (utilization management, network design, etc.)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "political_regulatory",
+        "label": "State DOI and press engagement strategy",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_communication",
+        "label": "How you brief the CEO on realistic outcomes vs stated ask",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Opening ask is a real negotiating position with supporting justification, not a wish",
+    "Walk-away is tied to financial math, not just a round number",
+    "Payor read shows sophisticated game theory: accounts for BCBS's own incentives and competing obligations",
+    "Financial implications include realistic utilization impact, not just rate x volume",
+    "Termination playbook is specific enough to actually execute",
+    "Non-rate levers show understanding that rate is often not the highest-value term",
+    "Political/regulatory section treats state DOI as a real actor, not a footnote",
+    "CEO communication reflects senior-level judgment about what to promise"
+  ]
+}

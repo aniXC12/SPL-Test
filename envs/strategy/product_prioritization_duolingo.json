@@ -1,0 +1,95 @@
+{
+  "title": "Product Prioritization: Duolingo's Next Revenue Lever",
+  "type": "strategy",
+  "domain": "product",
+  "difficulty": "L4",
+  "estimated_time": 210,
+  "brief": "You are a Group PM at Duolingo reporting to the CPO. DAU growth has decelerated from 45% YoY to 18% YoY, and the Street is increasingly focused on ARPU expansion as the next leg of the story. The CFO wants a credible path to growing ARPU from ~$8 to $12 over 24 months without sacrificing the free-to-paid conversion funnel that got the company here.\n\nYou have been asked to make a recommendation across four competing proposals from different PM pods:\n\n1. **Duolingo Max expansion**: Push the AI-powered premium tier ($30/month) harder. Currently 2.1% of learners. PM pod believes 5% is achievable with better upsell surfaces.\n\n2. **Family Plan optimization**: Restructure pricing to drive multi-seat adoption. Current attach is 8% of paid subs at 2.3 seats average. Proposal would raise single-seat price 15% and lower family plan effective per-seat price.\n\n3. **B2B/Duolingo for Schools**: Launch paid institutional tier. TAM modeling suggests $200M+ ARR opportunity but requires 30-40 new FTEs and a 12-18 month build.\n\n4. **Ads within paid tier**: Introduce low-intrusion native ads for non-Super/Max users who've hit daily free limit (currently ads only on free tier). Estimated $0.80 ARPU uplift with unclear retention impact.\n\nYou cannot fund all four. The CFO has approved headcount for at most two of these to be true bets; others must be deprioritized or run as small tests. Historical data suggests every previous monetization push has had some retention cost, and the famous 'streak' mechanic has been the north star the company has protected religiously.\n\nDeliver your prioritization and explain your confidence levels. The CEO will push back hard on any proposal that he thinks puts the streak/engagement flywheel at risk.",
+  "materials": [
+    {
+      "label": "DUOL Q4 2025 Investor Letter and Earnings Call",
+      "url": "https://investors.duolingo.com/q4-2025-letter"
+    },
+    {
+      "label": "Internal: Monetization Experiment History (2022-2025)",
+      "url": "https://internal.duolingo.com/experiments/monetization-retro"
+    },
+    {
+      "label": "Internal: Cohort Retention by Paywall Exposure",
+      "url": "https://internal.duolingo.com/analytics/paywall-retention"
+    },
+    {
+      "label": "Duolingo Max Adoption Analysis by Market and Cohort",
+      "url": "https://internal.duolingo.com/max/adoption-deepdive"
+    },
+    {
+      "label": "B2B Market Scan: Rosetta Stone Enterprise, Babbel for Business",
+      "url": "https://internal.duolingo.com/research/edu-b2b-landscape"
+    },
+    {
+      "label": "Competitor Teardown: Headway, Speak, Elsa Speak Monetization",
+      "url": "https://internal.duolingo.com/research/competitor-monetization"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "ranked_priorities",
+        "label": "Ranked priority order of all 4 proposals",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "fund_vs_test",
+        "label": "Which 2 get real investment, which get small tests, which get killed",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "arpu_path",
+        "label": "Quarterly ARPU trajectory to $12 with which bet drives what",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "retention_guardrails",
+        "label": "Specific retention metrics and thresholds that would pause each initiative",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "streak_defense",
+        "label": "How you protect the streak/engagement flywheel while monetizing harder",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ceo_pushback_response",
+        "label": "Response to predicted CEO objection on each of your top 2 bets",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "confidence_levels",
+        "label": "Confidence % on each ARPU contribution and why",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "reversibility",
+        "label": "Which decisions are reversible vs one-way doors, and how that affects sequencing",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Prioritization reflects real tradeoffs, not all four funded in a diluted form",
+    "ARPU path math is decomposed into actual drivers, not a single growth rate",
+    "Retention guardrails are specific numbers tied to existing cohort behavior",
+    "Treats reversibility as a first-class decision criterion",
+    "CEO pushback responses address the actual engagement concern, not just cite data",
+    "B2B analysis acknowledges that it's a different company/GTM motion, not just a checkbox",
+    "Ads-in-paid-tier recommendation takes brand risk seriously"
+  ]
+}

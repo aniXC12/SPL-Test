@@ -1,0 +1,106 @@
+{
+  "title": "Supply Chain: Semiconductor Allocation Strategy at a Defense-Aerospace OEM",
+  "type": "strategy",
+  "domain": "operations",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the Chief Procurement Officer at a mid-size defense-aerospace OEM ($6.8B revenue, prime contractor on two major programs, sub on several more). You are facing a semiconductor allocation crisis unlike previous cycles: specialized radiation-hardened and high-reliability chips (rad-hard memory, specific FPGAs, qualified power management) are constrained not by fabs alone but by qualification pipelines and export controls. Lead times have extended from 26 weeks (baseline) to 68-80 weeks for critical SKUs.\n\nYour forward demand through 2028 is at risk across three programs:\n\n- Program A ($1.2B annual revenue, fixed-price): needs ~12,000 units of a specific rad-hard FPGA that's been single-sourced from a vendor now prioritizing other customers\n- Program B ($780M annual revenue, cost-plus): has technical flexibility but budget sensitivity from the prime contractor\n- Program C ($450M annual revenue, development phase): could be redesigned now with limited cost impact, but program management resists any design change\n\nYou have four interventions available:\n\n1. **Multi-year purchase commitments**: Commit to 2-3 year supply agreements with vendors, prepaying for allocation. Costs ~$180M in tied-up working capital. Secures supply, accepts concentration risk.\n\n2. **Design-for-supply-chain redesigns**: Work with engineering to qualify alternate parts. 9-15 month engineering effort per SKU, with qualification costs ~$3-8M per chip. Reduces future risk structurally.\n\n3. **Strategic stockpile**: Build 18-24 months of safety stock for top 20 SKUs. Requires $95M working capital, creates obsolescence risk, but provides pure insurance.\n\n4. **Vendor consolidation / upstream investment**: Enter joint-venture or minority investment with a specialized semi supplier to secure preferred access. Significant capex and integration work, potential competitive intelligence concerns.\n\nThe CEO wants you to recommend the right combination within a $280M total capital envelope. The board is sensitive to working capital (you're already at 18% WC/revenue vs peers at 14%) but also sensitive to program execution risk (Program A late delivery triggers liquidated damages up to $145M annually).",
+  "materials": [
+    {
+      "label": "Semiconductor Bill of Materials: Criticality, Lead Time, Single-Source Analysis",
+      "url": "https://internal.oem.com/procurement/semi-bom-analysis"
+    },
+    {
+      "label": "Program Demand Forecast: 3-Year Rolling by SKU",
+      "url": "https://internal.oem.com/planning/program-demand"
+    },
+    {
+      "label": "Vendor Allocation Commitments and Proposals",
+      "url": "https://internal.oem.com/vendors/allocation-proposals"
+    },
+    {
+      "label": "Engineering Capacity Assessment for Qualification Work",
+      "url": "https://internal.oem.com/eng/qualification-capacity"
+    },
+    {
+      "label": "Comparable Industry Response: Boeing, Lockheed, Northrop Supply Actions",
+      "url": "https://internal.oem.com/research/peer-supply-responses"
+    },
+    {
+      "label": "Working Capital and Cash Flow Constraints",
+      "url": "https://internal.oem.com/finance/wc-cash-constraints"
+    },
+    {
+      "label": "Program-Level Risk Registers and Penalty Exposure",
+      "url": "https://internal.oem.com/programs/risk-registers"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "allocation_strategy",
+        "label": "Primary allocation strategy with $280M capital split",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "program_prioritization",
+        "label": "How you prioritize across Programs A, B, C given constraints",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "vendor_concentration",
+        "label": "Vendor concentration trade-offs and risk/reward",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "qualification_investment",
+        "label": "Specific SKUs to invest in alternate-part qualification",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "stockpile_design",
+        "label": "Stockpile policy: what, how much, where, refresh cadence",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "wc_impact",
+        "label": "Working capital impact trajectory over 36 months",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "risk_quantification",
+        "label": "Quantified exposure reduction from baseline scenario",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "contract_strategy",
+        "label": "Contract restructuring with primes to share supply risk",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "twenty_four_month_plan",
+        "label": "24-month execution plan with key milestones and decision gates",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Allocation strategy adds to $280M and reflects real tradeoffs, not even splits",
+    "Program prioritization acknowledges that penalty risk on Program A changes the math",
+    "Qualification recommendations are specific to SKUs, not categorical",
+    "Stockpile design addresses obsolescence risk rather than treating it as free insurance",
+    "Working capital impact is precise and connects to peer benchmarks",
+    "Risk quantification shows probability-weighted exposure reduction",
+    "Contract strategy with primes reflects actual DoD contracting reality (cost-plus vs fixed-price)",
+    "Recommendation survives scrutiny from both COO (execution) and CFO (capital discipline)"
+  ]
+}

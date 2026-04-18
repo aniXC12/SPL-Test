@@ -1,0 +1,112 @@
+{
+  "title": "Enterprise SaaS: Customer Success Re-Architecture After a Large Logo Loss",
+  "type": "strategy",
+  "domain": "enterprise_saas",
+  "difficulty": "L4",
+  "estimated_time": 240,
+  "brief": "You are the Chief Customer Officer at a $140M ARR vertical SaaS company serving logistics and freight brokers. Last quarter, your largest customer ($3.2M ARR, 8% of total, reference customer in 3 case studies) gave notice and will churn at renewal in 60 days. Root cause: they've built internal tooling that replicates 70% of your functionality, and the remaining 30% isn't worth the price. The departure has exposed structural issues in your CS motion.\n\nAnalysis of the last 18 months reveals patterns:\n\n- Gross retention at 88%, down from 93% two years ago\n- Net retention at 108%, down from 121%\n- Your top 20 customers (60% of ARR) have all reduced usage on legacy modules while adopting new AI-driven features at uneven rates\n- Your CSM-to-ARR ratio is 1:$8M, well below peers at 1:$4-5M for enterprise\n- Customers cite 'I don't know what's new' and 'nobody asks about our roadmap' as top friction\n- Your CS team is structured by portfolio size, not by product line or vertical expertise\n\nThe CEO has empowered you to rebuild the CS org in 90 days. Three approaches are on the table:\n\n1. **Scale up CSM coverage**: Hire 14 new CSMs to get to 1:$5M ratio, invest in account-level playbooks and EBRs. Cost: ~$2.8M annual, impact in 6-9 months.\n\n2. **Specialize by vertical/product**: Restructure into vertical CS pods (freight brokers, LTL, last-mile) with deeper domain knowledge. Requires 6-month transition, some CSM attrition risk.\n\n3. **Digital-first CS transformation**: Invest in automated health scoring, in-product adoption guidance, lightweight CSM coverage for long tail, deep partner for top accounts. 9-12 month build, more complex, higher potential.\n\nThe board is meeting in 3 weeks. You need to commit to a plan. Your GRR target for next year is 92%, NRR 118%. Your budget is $4.2M incremental. Head of CS reports to you and is personally invested in option 1.",
+  "materials": [
+    {
+      "label": "Retention Analysis: Gross/Net by Segment, Product, Vintage",
+      "url": "https://internal.company.com/cs/retention-analysis"
+    },
+    {
+      "label": "Customer Health Score Performance vs Actual Churn",
+      "url": "https://internal.company.com/cs/health-score-validation"
+    },
+    {
+      "label": "Lost Customer Post-Mortem: 7 Churned Accounts Last 12 Months",
+      "url": "https://internal.company.com/cs/churn-postmortems"
+    },
+    {
+      "label": "CSM Team Capacity and Skills Assessment",
+      "url": "https://internal.company.com/cs/team-assessment"
+    },
+    {
+      "label": "Peer Benchmarks: Pavilion CS Ops Report, OpenView Metrics",
+      "url": "https://internal.company.com/research/cs-benchmarks-2026"
+    },
+    {
+      "label": "Product Adoption Data by Account: Module-Level Usage Trends",
+      "url": "https://internal.company.com/product/adoption-by-account"
+    },
+    {
+      "label": "Customer Interviews: 28 Top-50 Account Conversations Last Quarter",
+      "url": "https://internal.company.com/cs/top-account-interviews"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "cs_architecture",
+        "label": "Recommended CS Architecture",
+        "type": "enum",
+        "options": [
+          "Scale up coverage",
+          "Specialize by vertical/product",
+          "Digital-first transformation",
+          "Hybrid (specify structure)"
+        ],
+        "required": true
+      },
+      {
+        "key": "org_design",
+        "label": "Specific org structure with headcount by role and tier",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "budget_allocation",
+        "label": "$4.2M budget allocation with expected ROI by line item",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "retention_math",
+        "label": "Path from 88% GRR to 92% GRR: specific saves that have to happen",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "large_account_strategy",
+        "label": "Specific strategy for top 20 customers (60% of ARR)",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ninety_day_actions",
+        "label": "First 90-day concrete actions with owners",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "head_of_cs_handling",
+        "label": "How you handle Head of CS's preference for Option 1 if you're choosing differently",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ai_cs_stance",
+        "label": "Position on AI in CS: augment, replace, or augment-then-replace",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "failure_scenario",
+        "label": "What it looks like if retention hasn't improved in 6 months",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "Org design is concrete (headcount, titles, reporting) not philosophical",
+    "Budget allocation ties to specific retention outcomes, not cost categories",
+    "Retention math accounts for large-account concentration, not just average rates",
+    "Large-account strategy treats these customers as fundamentally different, not just 'more attention'",
+    "Handles internal political reality (Head of CS preference) maturely",
+    "Takes a real position on AI's role in CS, rather than 'also AI'",
+    "90-day plan is executable within current team plus known hires",
+    "Failure scenario shows rigor about what disconfirms the approach"
+  ]
+}

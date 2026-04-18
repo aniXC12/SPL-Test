@@ -1,0 +1,119 @@
+{
+  "title": "Biotech BD: Evaluating a $500M Oncology Asset In-License Opportunity",
+  "type": "strategy",
+  "domain": "biotech",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the VP of Business Development at a mid-cap oncology biotech ($2.4B market cap, one marketed product, four pipeline assets). A Chinese biotech has offered to out-license a Phase 2 TROP2 ADC asset to you for ex-China rights. Terms: $120M upfront, $380M in development/regulatory/commercial milestones, tiered royalties (8-15%). The asset has shown compelling early Phase 2 data in 2L NSCLC: ORR 42%, median PFS 8.9 months in a small cohort (n=68).\n\nThe deal is attractive on paper but complicated by context:\n\n1. **Competitive landscape**: Datopotamab (Daiichi-Sankyo/AstraZeneca) and sacituzumab govitecan (Gilead) are established TROP2 ADCs. Multiple next-gen TROP2 ADCs are in development. First-mover advantage is gone.\n\n2. **Chinese biotech data acceptance**: FDA has signaled increasing scrutiny of China-only clinical data, particularly for oncology. You may need to replicate Phase 2 results in US/EU before Phase 3, adding 12-18 months and $60M+ cost.\n\n3. **Your development capability**: You've never run a pivotal oncology trial in NSCLC. Your team has developed expertise in breast cancer and hematology. Building NSCLC development infrastructure is meaningful.\n\n4. **Strategic fit**: TROP2 ADC in NSCLC is tangential to your current focus. Justifying this to investors requires a narrative that holds together. The CEO wants to expand into solid tumors; the CSO is lukewarm.\n\n5. **Financial position**: You have $480M in cash, burn rate of $95M/year, Phase 3 investment for your lead asset will be ~$280M. Adding this deal would require either a capital raise or program prioritization.\n\nTwo competing bidders are rumored: one is a large oncology biotech (better fit, deeper pockets) and one is a generalist pharma (less strategic, but significant resources). The Chinese biotech has given you 3 weeks.\n\nYour deliverable is a BD recommendation: bid, don't bid, or propose restructured terms. The board has asked specifically whether this is a 'we should definitely pursue' or a 'nice if we can get it at the right price'.",
+  "materials": [
+    {
+      "label": "Asset Data Package: Phase 2 Results, Preclinical, CMC",
+      "url": "https://dataroom.target.com/trop2-adc-asset"
+    },
+    {
+      "label": "TROP2 ADC Competitive Landscape: Dato-DXd, Sacituzumab, Next-Gen Pipeline",
+      "url": "https://internal.biotech.com/research/trop2-landscape"
+    },
+    {
+      "label": "FDA Guidance and Precedent on China-Only Oncology Data",
+      "url": "https://internal.biotech.com/regulatory/fda-china-data-precedent"
+    },
+    {
+      "label": "Internal Development Capability Assessment: NSCLC Build-Out Requirements",
+      "url": "https://internal.biotech.com/development/nsclc-capability"
+    },
+    {
+      "label": "Financial Capacity: Runway, Pipeline Funding, Capital Raise Options",
+      "url": "https://internal.biotech.com/finance/capital-capacity"
+    },
+    {
+      "label": "Comparable In-License Deals: Terms, Outcomes 2023-2025",
+      "url": "https://internal.biotech.com/bd/comparable-deals"
+    },
+    {
+      "label": "Pipeline Prioritization: Current Programs and Capital Allocation",
+      "url": "https://internal.biotech.com/strategy/pipeline-prioritization"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "recommendation",
+        "label": "BD Recommendation",
+        "type": "enum",
+        "options": [
+          "Bid at proposed terms",
+          "Bid with restructured terms",
+          "Bid at significantly reduced terms",
+          "Do not bid"
+        ],
+        "required": true
+      },
+      {
+        "key": "proposed_terms",
+        "label": "Your proposed terms: upfront, milestones, royalty, structure",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "rnpv_analysis",
+        "label": "Risk-adjusted NPV analysis with PoS and commercial assumptions",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitive_positioning",
+        "label": "How this asset competes vs Dato-DXd and sacituzumab",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "regulatory_path",
+        "label": "Realistic regulatory path including FDA China-data scrutiny",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "capability_gap",
+        "label": "NSCLC development capability: buy, build, or partner",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "financial_impact",
+        "label": "P&L and balance sheet impact including necessary capital raise",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "strategic_fit_narrative",
+        "label": "How you frame this strategically for investors",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "competitive_bid_dynamic",
+        "label": "How you read the other bidders and what it implies for your bid",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "walk_away_conditions",
+        "label": "Specific terms or findings that would make you walk",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "rNPV analysis uses defensible PoS assumptions by phase, not optimism",
+    "Competitive positioning engages with specific TROP2 data rather than generic 'first-in-class' claims",
+    "Regulatory path is informed by actual recent FDA precedent on China data",
+    "Capability gap section proposes specific hires/partnerships, not 'we'll build capability'",
+    "Financial impact shows balance sheet implications, not just P&L optics",
+    "Strategic fit narrative is credible for the fund/investor audience",
+    "Competitive bid dynamics show BD sophistication: knowing when to walk if another bidder is better-fit",
+    "Walk-away conditions are specific, not 'if terms don't improve'",
+    "Recommendation survives challenge from a CSO who's lukewarm on the strategic direction"
+  ]
+}

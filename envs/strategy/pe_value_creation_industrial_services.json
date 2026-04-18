@@ -1,0 +1,114 @@
+{
+  "title": "Private Equity Value Creation: Year-2 Plan for a Struggling Industrial Services Buyout",
+  "type": "strategy",
+  "domain": "private_equity",
+  "difficulty": "L5",
+  "estimated_time": 300,
+  "brief": "You are the Operating Partner assigned to a portfolio company your mid-market PE fund acquired 14 months ago: a $420M revenue industrial services company (commercial HVAC and refrigeration maintenance, 1,400 technicians, 38 branches across the Midwest and South). Purchase price was 9.5x EBITDA on $56M TTM, with a thesis centered on (a) pricing optimization, (b) technician productivity improvement, (c) tuck-in M&A to add density in existing metros.\n\nYear 1 results are disappointing:\n- Revenue +4% vs plan of +9%\n- EBITDA $58M vs plan of $68M\n- Technician billable utilization: 64% vs target 72%\n- Two attempted tuck-ins fell through on price; one closed but is underperforming\n- Management team turnover: CFO and VP Ops departed\n- Customer NPS steady, churn up 2 pts\n\nThe GP is under pressure. The fund is 75% deployed and needs this deal to clear target returns to support the next fundraise. Your mandate is to deliver a revised 3-year value creation plan that gets the deal to a 2.5x MOIC exit in year 5, vs current trajectory suggesting 1.6x.\n\nThree interventions are on the table:\n\n1. **Full management replacement**: Bring in new CEO, CFO, VP Ops. Cost: 9-12 month productivity drag, ~$6M retention/severance. High risk, high potential upside.\n\n2. **Operational transformation without leadership change**: Deploy specialized consulting to drive pricing, routing, labor productivity. Cost: $4M engagement, requires current team to execute.\n\n3. **Strategic acceleration via M&A**: Buy 2-3 troubled competitors at distressed multiples to achieve scale advantages. Requires $90M additional equity from fund.\n\nYou need to recommend one path (or a specific combination), including honest assessment of MOIC trajectory, fund-level implications, and your personal confidence.",
+  "materials": [
+    {
+      "label": "Portfolio Company Financials: Monthly P&L, Branch-Level Detail",
+      "url": "https://internal.pe.com/portco-gamma/financials"
+    },
+    {
+      "label": "Original Deal IC Memo and Value Creation Plan",
+      "url": "https://internal.pe.com/portco-gamma/original-ic-memo"
+    },
+    {
+      "label": "Technician Productivity Analysis by Branch and Service Line",
+      "url": "https://internal.pe.com/portco-gamma/productivity-analysis"
+    },
+    {
+      "label": "Customer Churn Deep Dive: Reasons, Accounts, Revenue Concentration",
+      "url": "https://internal.pe.com/portco-gamma/customer-churn-analysis"
+    },
+    {
+      "label": "M&A Target List: 8 Candidates with Preliminary Valuations",
+      "url": "https://internal.pe.com/portco-gamma/ma-target-list"
+    },
+    {
+      "label": "Industry Benchmarks: Service Nation, Private Comparables",
+      "url": "https://internal.pe.com/benchmarks/industrial-services"
+    },
+    {
+      "label": "Fund-Level Cash Flow and Return Requirements",
+      "url": "https://internal.pe.com/fund-level/deployment-requirements"
+    }
+  ],
+  "output_schema": {
+    "fields": [
+      {
+        "key": "intervention_choice",
+        "label": "Intervention Recommendation",
+        "type": "enum",
+        "options": [
+          "Full management replacement",
+          "Operational transformation",
+          "M&A acceleration",
+          "Management change + operational transformation",
+          "Management change + M&A",
+          "All three"
+        ],
+        "required": true
+      },
+      {
+        "key": "revised_moic_path",
+        "label": "Revised MOIC bridge: current 1.6x to target 2.5x with specific levers",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "management_assessment",
+        "label": "Honest assessment of current CEO's ability to execute the plan",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "operational_levers",
+        "label": "Top 3 operational levers with expected EBITDA impact and timing",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "ma_thesis",
+        "label": "If M&A recommended, specific targets and deal theses",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "additional_equity_case",
+        "label": "If requesting more equity, case for fund committee",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "exit_planning",
+        "label": "Revised exit strategy, timing, and buyer universe",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "fund_level_implication",
+        "label": "Implication for fund returns and next fundraise narrative",
+        "type": "markdown",
+        "required": true
+      },
+      {
+        "key": "honest_downside",
+        "label": "What happens if this deal ends up a 1.2x instead of 2.5x",
+        "type": "markdown",
+        "required": true
+      }
+    ]
+  },
+  "evaluation_criteria": [
+    "MOIC bridge is mechanical: specific EBITDA and multiple assumptions, not narrative",
+    "Management assessment is specific and defensible, not generic praise or condemnation",
+    "Operational levers are ranked with realistic impact, not a wish list",
+    "M&A thesis (if included) names targets with specific deal theses, not a bucket",
+    "Additional equity ask (if made) is honest about dilution and fund-level implications",
+    "Exit planning includes named potential buyers and realistic multiple ranges",
+    "Fund-level implication shows awareness that operating partners are also managing narrative for LPs",
+    "Honest downside section doesn't duck the reality that this deal may not clear fund hurdles"
+  ]
+}
